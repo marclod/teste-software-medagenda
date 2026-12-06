@@ -1,0 +1,82 @@
+name: Testes MedAgenda
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  TZ: America/Sao_Paulo
+  IA_API_KEY: ""
+
+jobs:
+  testes:
+    name: Suíte ${{ matrix.suite }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [api, bdd]
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+
+      - name: Registrar o ambiente
+        run: |
+          mkdir -p ci-evidencias
+          {
+            printf 'Commit: %s\n' "$GITHUB_SHA"
+            date --iso-8601=seconds
+            node --version
+            docker compose version
+          } | tee ci-evidencias/ambiente.txt
+
+      - name: Instalar dependências da suíte
+        working-directory: tests/${{ matrix.suite }}
+        run: npm ci --no-audit --no-fund
+
+      - name: Subir o MedAgenda
+        run: docker compose -f medagenda/docker-compose.yml up --build -d
+
+      - name: Aguardar a API
+        run: node tests/utils/aguardar-api.cjs
+
+      - name: Carregar os dados fictícios
+        run: docker compose -f medagenda/docker-compose.yml exec -T api npm run seed | tee ci-evidencias/seed.txt
+        shell: bash
+
+      - name: Executar a suíte
+        working-directory: tests/${{ matrix.suite }}
+        run: npm test
+
+      - name: Coletar logs do MedAgenda
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p ci-evidencias
+          docker compose -f medagenda/docker-compose.yml ps -a > ci-evidencias/servicos.txt
+          docker compose -f medagenda/docker-compose.yml logs --no-color --tail=300 > ci-evidencias/compose.log 2>&1
+
+      - name: Publicar relatórios e evidências
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: medagenda-${{ matrix.suite }}
+          path: |
+            ci-evidencias/
+            tests/${{ matrix.suite }}/reports/
+          if-no-files-found: error
+
+      - name: Encerrar o ambiente da suíte
+        if: ${{ always() }}
+        run: docker compose -f medagenda/docker-compose.yml down -v
