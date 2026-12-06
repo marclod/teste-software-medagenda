@@ -1,0 +1,13 @@
+{
+  "name": "medagenda-testes-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "^20.16.0 || ^22.3.0 || >=24.0.0" },
+  "scripts": {
+    "test": "cucumber-js --config cucumber.cjs"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "12.2.0",
+    "supertest": "7.1.4"
+  }
+}

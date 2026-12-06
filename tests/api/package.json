@@ -1,0 +1,16 @@
+{
+  "name": "medagenda-testes-api",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "^20.16.0 || ^22.3.0 || >=24.0.0" },
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:smoke": "jest --runInBand --runTestsByPath ambiente.test.cjs"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "jest-junit": "16.0.0",
+    "pdf-parse": "2.4.5",
+    "supertest": "7.1.4"
+  }
+}
