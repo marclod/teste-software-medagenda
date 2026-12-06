@@ -149,9 +149,9 @@ Quando implementado, a cada push o workflow `.github/workflows/testes.yml` dever
 | ----------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
 | Caso de teste     | `CT-xxx` com requisito e técnica                                                 | CT-021 · RN07 · partição de equivalência                         |
 | Defeito           | issue `DEF-xxx · o quê + onde + quando`                                          | DEF-004 · Paciente cancela consulta a 13h do horário pelo portal |
-| Labels de defeito | `severidade:critica/alta/media/baixa`, `prioridade:alta/media/baixa`, `req:RNxx` | `severidade:alta` `req:RN12`                                     |
+| Labels de defeito | `severidade: critica/alta/media/baixa`, `prioridade: alta/media/baixa`, `req: RNxx` | `severidade: alta` `req: RN12`                                     |
 | Branches          | `tipo/descricao`                                                                 | `testes/api-agendamento`                                         |
-| Commits           | verbo no presente + escopo                                                       | `adiciona casos de valor limite da RN12`                         |
+| Commits           | Conventional Commits (`tipo(escopo): descrição`)                                 | `adiciona casos de valor limite da RN12`                         |
 
 Toda falha de execução vira uma issue seguindo a seção 7.2 (Relatório de defeito) do modelo oficial disponibilizado pelo professor, com passos, resultado esperado (citando a regra), resultado obtido, frequência e evidência.
 
