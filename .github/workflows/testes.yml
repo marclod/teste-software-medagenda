@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [api, bdd, e2e]
+        suite: [api, bdd, e2e, a11y]
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v7
@@ -47,8 +47,8 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Instalar navegadores do Playwright
-        if: ${{ matrix.suite == 'e2e' }}
-        working-directory: tests/e2e
+        if: ${{ matrix.suite == 'e2e' || matrix.suite == 'a11y' }}
+        working-directory: tests/${{ matrix.suite }}
         run: npx playwright install --with-deps chromium firefox
 
       - name: Subir o MedAgenda
