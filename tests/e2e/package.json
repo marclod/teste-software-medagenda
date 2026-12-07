@@ -1,0 +1,13 @@
+{
+  "name": "medagenda-e2e",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test --project=chromium-1280",
+    "test:ui": "playwright test --ui",
+    "relatorio": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
