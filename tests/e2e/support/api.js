@@ -38,10 +38,22 @@ async function criarPaciente(ctx, nome) {
   return resp.json();
 }
 
-async function consultaConfirmadaDeHoje(ctxMedico) {
-  const resp = await ctxMedico.get(`consultas?data=${hojeISO()}&status=CONFIRMADA`);
-  const lista = await resp.json();
-  return lista.find(c => new Date(c.inicio) > new Date()) || null;
+async function criarConsultaConfirmadaDeHoje(ctxRecepcao, nomeMedico) {
+  const medicos = await (await ctxRecepcao.get("medicos")).json();
+  const medico = medicos.find(m => m.nome.includes(nomeMedico));
+  const resp = await ctxRecepcao.get(`medicos/${medico._id}/horarios?data=${hojeISO()}`);
+  const { horarios } = await resp.json();
+  if (!horarios.length) return null;
+
+  const paciente = await criarPaciente(ctxRecepcao, `QA Atendimento ${Date.now()}`);
+  const criada = await ctxRecepcao.post("consultas", {
+    data: { pacienteId: paciente._id, medicoId: medico._id, inicio: horarios[0] },
+  });
+  if (criada.status() !== 201) throw new Error(`nao agendou: ${criada.status()} ${await criada.text()}`);
+  const consulta = await criada.json();
+  const confirmada = await ctxRecepcao.patch(`consultas/${consulta._id}/confirmar`);
+  if (!confirmada.ok()) throw new Error(`nao confirmou: ${confirmada.status()}`);
+  return consulta;
 }
 
-module.exports = { novaSessao, gerarCpf, criarPaciente, consultaConfirmadaDeHoje };
+module.exports = { novaSessao, gerarCpf, criarPaciente, criarConsultaConfirmadaDeHoje };
