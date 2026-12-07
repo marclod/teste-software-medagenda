@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [api, bdd]
+        suite: [api, bdd, e2e]
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v7
@@ -45,6 +45,11 @@ jobs:
       - name: Instalar dependências da suíte
         working-directory: tests/${{ matrix.suite }}
         run: npm ci --no-audit --no-fund
+
+      - name: Instalar navegadores do Playwright
+        if: ${{ matrix.suite == 'e2e' }}
+        working-directory: tests/e2e
+        run: npx playwright install --with-deps chromium firefox
 
       - name: Subir o MedAgenda
         run: docker compose -f medagenda/docker-compose.yml up --build -d
