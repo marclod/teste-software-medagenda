@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="4" failures="0" errors="0" time="1.169">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2026-12-07T18:18:49" time="1.123" tests="4">
+    <testcase classname=" CT-036: paciente 0 vê apenas a ficha própria e a consulta vinculada no fluxo regular" name=" CT-036: paciente 0 vê apenas a ficha própria e a consulta vinculada no fluxo regular" time="0.029">
+    </testcase>
+    <testcase classname=" CT-036: paciente 1 vê apenas a ficha própria e a consulta vinculada no fluxo regular" name=" CT-036: paciente 1 vê apenas a ficha própria e a consulta vinculada no fluxo regular" time="0.026">
+    </testcase>
+    <testcase classname=" CT-036: médico 0 vê somente seus pacientes e consultas no fluxo regular" name=" CT-036: médico 0 vê somente seus pacientes e consultas no fluxo regular" time="0.036">
+    </testcase>
+    <testcase classname=" CT-036: médico 1 vê somente seus pacientes e consultas no fluxo regular" name=" CT-036: médico 1 vê somente seus pacientes e consultas no fluxo regular" time="0.032">
+    </testcase>
+  </testsuite>
+</testsuites>

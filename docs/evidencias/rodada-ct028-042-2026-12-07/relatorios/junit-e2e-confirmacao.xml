@@ -1,0 +1,111 @@
+<testsuites id="" name="" tests="5" failures="2" skipped="0" errors="0" time="8.187901">
+<testsuite name="07-cobertura-complementar.spec.js" timestamp="2026-12-07T17:51:45.879Z" hostname="chromium-1280" tests="2" failures="0" skipped="0" time="1.655" errors="0">
+<testcase name="CT-029: admin cadastra, edita e reabre uma ficha de teste" classname="07-cobertura-complementar.spec.js" time="0.964">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\07-cobertura-complementar--fb3fc-e-reabre-uma-ficha-de-teste-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-029: secretaria cadastra, edita e reabre uma ficha de teste" classname="07-cobertura-complementar.spec.js" time="0.691">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\07-cobertura-complementar--d3c54-e-reabre-uma-ficha-de-teste-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="09-perfis-complemento.spec.js" timestamp="2026-12-07T17:51:45.879Z" hostname="chromium-1280" tests="3" failures="2" skipped="0" time="5.13" errors="0">
+<testcase name="CT-028: administrador edita, desativa e reativa uma conta fictícia" classname="09-perfis-complemento.spec.js" time="0.871">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\09-perfis-complemento-CT-0-36042--reativa-uma-conta-fictícia-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-034: opções de relatórios na interface de secretaria" classname="09-perfis-complemento.spec.js" time="2.037">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\09-perfis-complemento-CT-0-a0eea--na-interface-de-secretaria-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\09-perfis-complemento-CT-0-a0eea--na-interface-de-secretaria-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [chromium-1280] › 09-perfis-complemento.spec.js:34:3 › CT-034: opções de relatórios na interface de secretaria 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('tab', { name: 'Financeiro' })
+    Expected: 0
+    Received: 1
+    Timeout:  1500ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('tab', { name: 'Financeiro' }) with timeout 1500ms
+      - waiting for getByRole('tab', { name: 'Financeiro' })
+        15 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      45 |       await expect(financeiro).toBeVisible();
+      46 |     } else {
+    > 47 |       await expect(financeiro).toHaveCount(0, { timeout: 1500 });
+         |                                ^
+      48 |     }
+      49 |   });
+      50 | }
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\09-perfis-complemento.spec.js:47:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\confirmacao\resultados\09-perfis-complemento-CT-0-a0eea--na-interface-de-secretaria-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\confirmacao\resultados\09-perfis-complemento-CT-0-a0eea--na-interface-de-secretaria-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="CT-034: opções de relatórios na interface de helena" classname="09-perfis-complemento.spec.js" time="2.222">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\09-perfis-complemento-CT-0-b14cf-rios-na-interface-de-helena-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\09-perfis-complemento-CT-0-b14cf-rios-na-interface-de-helena-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [chromium-1280] › 09-perfis-complemento.spec.js:34:3 › CT-034: opções de relatórios na interface de helena 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('tab', { name: 'Financeiro' })
+    Expected: 0
+    Received: 1
+    Timeout:  1500ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('tab', { name: 'Financeiro' }) with timeout 1500ms
+      - waiting for getByRole('tab', { name: 'Financeiro' })
+        15 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      45 |       await expect(financeiro).toBeVisible();
+      46 |     } else {
+    > 47 |       await expect(financeiro).toHaveCount(0, { timeout: 1500 });
+         |                                ^
+      48 |     }
+      49 |   });
+      50 | }
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\09-perfis-complemento.spec.js:47:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\confirmacao\resultados\09-perfis-complemento-CT-0-b14cf-rios-na-interface-de-helena-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\confirmacao\resultados\09-perfis-complemento-CT-0-b14cf-rios-na-interface-de-helena-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,118 @@
+<testsuites id="" name="" tests="4" failures="3" skipped="0" errors="0" time="6.130832000000001">
+<testsuite name="12-fechar-ct028-035.spec.js" timestamp="2026-12-07T18:22:43.084Z" hostname="chromium-1280" tests="2" failures="2" skipped="0" time="1.534" errors="0">
+<testcase name="CT-035: interface do médico mantém dados profissionais sob gestão administrativa" classname="12-fechar-ct028-035.spec.js" time="0.786">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="Valor da consulta editável no próprio perfil do médico" type="expect.toBe">
+<![CDATA[  [chromium-1280] › 12-fechar-ct028-035.spec.js:183:1 › CT-035: interface do médico mantém dados profissionais sob gestão administrativa 
+
+    Error: Valor da consulta editável no próprio perfil do médico
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      187 |   const valorEditavel = (await valor.count()) > 0 && (await valor.isEditable());
+      188 |   await page.screenshot({ path: testInfo.outputPath("ct-035-campos-profissionais.png"), fullPage: true });
+    > 189 |   expect(valorEditavel, "Valor da consulta editável no próprio perfil do médico").toBe(false);
+          |                                                                                   ^
+      190 | });
+      191 |
+      192 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\12-fechar-ct028-035.spec.js:189:83
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\confirmacao-cobertura\resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\confirmacao-cobertura\resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="CT-028: recepção confere disponibilidade de gestão de conta no fluxo da própria ficha de teste" classname="12-fechar-ct028-035.spec.js" time="0.748">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="A interface ofereceu criação de conta para a recepção" type="expect.toBe">
+<![CDATA[  [chromium-1280] › 12-fechar-ct028-035.spec.js:193:1 › CT-028: recepção confere disponibilidade de gestão de conta no fluxo da própria ficha de teste 
+
+    Error: A interface ofereceu criação de conta para a recepção
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      204 |   const criacao = page.getByRole("link", { name: "Criar acesso ao portal", exact: true });
+      205 |   await page.screenshot({ path: testInfo.outputPath("ct-028-opcoes-na-ficha-recepcao.png") });
+    > 206 |   expect(await criacao.isVisible(), "A interface ofereceu criação de conta para a recepção").toBe(false);
+          |                                                                                              ^
+      207 | });
+      208 |
+      209 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\12-fechar-ct028-035.spec.js:206:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\confirmacao-cobertura\resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\confirmacao-cobertura\resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="15-fechar-limite-cancelamento.spec.js" timestamp="2026-12-07T18:22:43.084Z" hostname="chromium-1280" tests="2" failures="1" skipped="0" time="2.061" errors="0">
+<testcase name="CT-031: cancelamento de consulta própria no limite de 23h59" classname="15-fechar-limite-cancelamento.spec.js" time="1.007">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\15-fechar-limite-cancelame-dbece--própria-no-limite-de-23h59-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\15-fechar-limite-cancelame-dbece--própria-no-limite-de-23h59-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="Resultado HTTP do cancelamento no limite 23h59" type="expect.toBe">
+<![CDATA[  [chromium-1280] › 15-fechar-limite-cancelamento.spec.js:12:3 › CT-031: cancelamento de consulta própria no limite de 23h59 
+
+    Error: Resultado HTTP do cancelamento no limite 23h59
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 422
+    Received: 200
+
+      60 |       else await expect(page.getByRole("alert")).toBeVisible();
+      61 |       await page.screenshot({ path: testInfo.outputPath("ct-031-limite-" + rotulo + ".png") });
+    > 62 |       expect(resposta.status(), "Resultado HTTP do cancelamento no limite " + rotulo).toBe(status);
+         |                                                                                       ^
+      63 |       const esperado = status === 200 ? "Cancelada" : "Agendada";
+      64 |       await detalhe.esperarSituacao(esperado);
+      65 |     } finally {
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\15-fechar-limite-cancelamento.spec.js:62:87
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\confirmacao-cobertura\resultados\15-fechar-limite-cancelame-dbece--própria-no-limite-de-23h59-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\confirmacao-cobertura\resultados\15-fechar-limite-cancelame-dbece--própria-no-limite-de-23h59-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="CT-031: cancelamento de consulta própria no limite de 24h01" classname="15-fechar-limite-cancelamento.spec.js" time="1.054">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\15-fechar-limite-cancelame-cfd03--própria-no-limite-de-24h01-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="84" failures="5" errors="0" time="1.341">
+  <testsuite name="undefined" errors="0" failures="1" skipped="67" timestamp="2026-12-07T17:48:06" time="0.624" tests="68">
+    <testcase classname=" Matriz 2.1 — Criar conta de recepção — ADMIN" name=" Matriz 2.1 — Criar conta de recepção — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Criar conta de recepção — SECRETARIA" name=" Matriz 2.1 — Criar conta de recepção — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Criar conta de recepção — MEDICO" name=" Matriz 2.1 — Criar conta de recepção — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Criar conta de recepção — PACIENTE" name=" Matriz 2.1 — Criar conta de recepção — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — ADMIN" name=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — SECRETARIA" name=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — MEDICO" name=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — PACIENTE" name=" Matriz 2.1 — Editar, alterar situação e redefinir senha de conta — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cadastrar e editar ficha — ADMIN" name=" Matriz 2.1 — Cadastrar e editar ficha — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cadastrar e editar ficha — SECRETARIA" name=" Matriz 2.1 — Cadastrar e editar ficha — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cadastrar e editar ficha — MEDICO" name=" Matriz 2.1 — Cadastrar e editar ficha — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cadastrar e editar ficha — PACIENTE" name=" Matriz 2.1 — Cadastrar e editar ficha — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ler ficha no escopo do perfil — ADMIN" name=" Matriz 2.1 — Ler ficha no escopo do perfil — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ler ficha no escopo do perfil — SECRETARIA" name=" Matriz 2.1 — Ler ficha no escopo do perfil — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ler ficha no escopo do perfil — MEDICO" name=" Matriz 2.1 — Ler ficha no escopo do perfil — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ler ficha no escopo do perfil — PACIENTE" name=" Matriz 2.1 — Ler ficha no escopo do perfil — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Listar consultas no escopo do perfil — ADMIN" name=" Matriz 2.1 — Listar consultas no escopo do perfil — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Listar consultas no escopo do perfil — SECRETARIA" name=" Matriz 2.1 — Listar consultas no escopo do perfil — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Listar consultas no escopo do perfil — MEDICO" name=" Matriz 2.1 — Listar consultas no escopo do perfil — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Listar consultas no escopo do perfil — PACIENTE" name=" Matriz 2.1 — Listar consultas no escopo do perfil — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Agendar consulta — ADMIN" name=" Matriz 2.1 — Agendar consulta — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Agendar consulta — SECRETARIA" name=" Matriz 2.1 — Agendar consulta — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Agendar consulta — MEDICO" name=" Matriz 2.1 — Agendar consulta — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Agendar consulta — PACIENTE" name=" Matriz 2.1 — Agendar consulta — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Confirmar consulta — ADMIN" name=" Matriz 2.1 — Confirmar consulta — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Confirmar consulta — SECRETARIA" name=" Matriz 2.1 — Confirmar consulta — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Confirmar consulta — MEDICO" name=" Matriz 2.1 — Confirmar consulta — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Confirmar consulta — PACIENTE" name=" Matriz 2.1 — Confirmar consulta — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Registrar falta antes do horário — ADMIN" name=" Matriz 2.1 — Registrar falta antes do horário — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Registrar falta antes do horário — SECRETARIA" name=" Matriz 2.1 — Registrar falta antes do horário — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Registrar falta antes do horário — MEDICO" name=" Matriz 2.1 — Registrar falta antes do horário — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Registrar falta antes do horário — PACIENTE" name=" Matriz 2.1 — Registrar falta antes do horário — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cancelar consulta com antecedência — ADMIN" name=" Matriz 2.1 — Cancelar consulta com antecedência — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cancelar consulta com antecedência — SECRETARIA" name=" Matriz 2.1 — Cancelar consulta com antecedência — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cancelar consulta com antecedência — MEDICO" name=" Matriz 2.1 — Cancelar consulta com antecedência — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Cancelar consulta com antecedência — PACIENTE" name=" Matriz 2.1 — Cancelar consulta com antecedência — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — ADMIN" name=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — SECRETARIA" name=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — MEDICO" name=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — PACIENTE" name=" Matriz 2.1 — Iniciar, registrar prontuário e finalizar em estado inválido — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ver prontuário no detalhe autorizado — ADMIN" name=" Matriz 2.1 — Ver prontuário no detalhe autorizado — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ver prontuário no detalhe autorizado — SECRETARIA" name=" Matriz 2.1 — Ver prontuário no detalhe autorizado — SECRETARIA" time="0.018">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: false
+Received: true
+    at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\permissoes.test.cjs:155:47
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\permissoes.test.cjs:19:5</failure>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ver prontuário no detalhe autorizado — MEDICO" name=" Matriz 2.1 — Ver prontuário no detalhe autorizado — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Ver prontuário no detalhe autorizado — PACIENTE" name=" Matriz 2.1 — Ver prontuário no detalhe autorizado — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Baixar comprovante em PDF — ADMIN" name=" Matriz 2.1 — Baixar comprovante em PDF — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Baixar comprovante em PDF — SECRETARIA" name=" Matriz 2.1 — Baixar comprovante em PDF — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Baixar comprovante em PDF — MEDICO" name=" Matriz 2.1 — Baixar comprovante em PDF — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Baixar comprovante em PDF — PACIENTE" name=" Matriz 2.1 — Baixar comprovante em PDF — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório de consultas — ADMIN" name=" Matriz 2.1 — Consultar relatório de consultas — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório de consultas — SECRETARIA" name=" Matriz 2.1 — Consultar relatório de consultas — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório de consultas — MEDICO" name=" Matriz 2.1 — Consultar relatório de consultas — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório de consultas — PACIENTE" name=" Matriz 2.1 — Consultar relatório de consultas — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório financeiro — ADMIN" name=" Matriz 2.1 — Consultar relatório financeiro — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório financeiro — SECRETARIA" name=" Matriz 2.1 — Consultar relatório financeiro — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório financeiro — MEDICO" name=" Matriz 2.1 — Consultar relatório financeiro — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Consultar relatório financeiro — PACIENTE" name=" Matriz 2.1 — Consultar relatório financeiro — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Atualizar o próprio perfil — ADMIN" name=" Matriz 2.1 — Atualizar o próprio perfil — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Atualizar o próprio perfil — SECRETARIA" name=" Matriz 2.1 — Atualizar o próprio perfil — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Atualizar o próprio perfil — MEDICO" name=" Matriz 2.1 — Atualizar o próprio perfil — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Atualizar o próprio perfil — PACIENTE" name=" Matriz 2.1 — Atualizar o próprio perfil — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — ADMIN" name=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — SECRETARIA" name=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — MEDICO" name=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — PACIENTE" name=" Matriz 2.1 — Editar valor, duração, agenda e CRM de médico — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Usar notificações e o assistente — ADMIN" name=" Matriz 2.1 — Usar notificações e o assistente — ADMIN" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Usar notificações e o assistente — SECRETARIA" name=" Matriz 2.1 — Usar notificações e o assistente — SECRETARIA" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Usar notificações e o assistente — MEDICO" name=" Matriz 2.1 — Usar notificações e o assistente — MEDICO" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" Matriz 2.1 — Usar notificações e o assistente — PACIENTE" name=" Matriz 2.1 — Usar notificações e o assistente — PACIENTE" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="undefined" errors="0" failures="3" skipped="8" timestamp="2026-12-07T17:48:06" time="0.503" tests="11">
+    <testcase classname=" RF09 / RN14: conteúdo do PDF de comprovante" name=" RF09 / RN14: conteúdo do PDF de comprovante" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RF09 / RN14: conteúdo do PDF de receita" name=" RF09 / RN14: conteúdo do PDF de receita" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RF09 / RN14: conteúdo do PDF de atestado" name=" RF09 / RN14: conteúdo do PDF de atestado" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RN14: consulta agendada fornece comprovante e recusa receita e atestado" name=" RN14: consulta agendada fornece comprovante e recusa receita e atestado" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RN19: comprovante exibe a hora de Brasília e o valor em reais" name=" RN19: comprovante exibe a hora de Brasília e o valor em reais" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RN16: relatório inclui consultas nos dois dias extremos" name=" RN16: relatório inclui consultas nos dois dias extremos" time="0.134">
+      <failure>Error: expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 0
+
+  Array [
+    &quot;6b16f157adc9dcde2ea57f44&quot;,
+-   &quot;6b16f157adc9dcde2ea57f53&quot;,
+  ]
+    at Object.&lt;anonymous&gt; (C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\pdf-relatorios.test.cjs:130:60)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)</failure>
+    </testcase>
+    <testcase classname=" RN16: taxa de faltas divide faltas por realizadas mais faltas" name=" RN16: taxa de faltas divide faltas por realizadas mais faltas" time="0.119">
+      <failure>Error: expect(received).toBeCloseTo(expected, precision)
+
+Expected: 0.14285714285714285
+Received: 0.11320754716981132
+
+Expected precision:    6
+Expected difference: &lt; 0.0000005
+Received difference:   0.029649595687331526
+    at Object.&lt;anonymous&gt; (C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\pdf-relatorios.test.cjs:155:32)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)</failure>
+    </testcase>
+    <testcase classname=" RN17: consulta agendada não entra na receita ou nos atendimentos" name=" RN17: consulta agendada não entra na receita ou nos atendimentos" time="0.116">
+      <failure>Error: expect(received).toMatchObject(expected)
+
+- Expected  - 3
++ Received  + 3
+
+  Object {
+-   &quot;atendimentos&quot;: 0,
+-   &quot;receita&quot;: 0,
+-   &quot;ticketMedio&quot;: 0,
++   &quot;atendimentos&quot;: 1,
++   &quot;receita&quot;: 125.5,
++   &quot;ticketMedio&quot;: 125.5,
+  }
+    at Object.&lt;anonymous&gt; (C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\pdf-relatorios.test.cjs:168:21)
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)</failure>
+    </testcase>
+    <testcase classname=" RN17: PDF financeiro apresenta os mesmos números da consulta JSON" name=" RN17: PDF financeiro apresenta os mesmos números da consulta JSON" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RN16: PDF de consultas apresenta período e totais da consulta JSON" name=" RN16: PDF de consultas apresenta período e totais da consulta JSON" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" RN17: período acima de um ano é rejeitado" name=" RN17: período acima de um ano é rejeitado" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+  <testsuite name="undefined" errors="0" failures="1" skipped="3" timestamp="2026-12-07T17:48:07" time="0.162" tests="5">
+    <testcase classname=" CT-028: administrador cria contas de médico, recepção e paciente" name=" CT-028: administrador cria contas de médico, recepção e paciente" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" CT-036: duas sessões por perfil recebem os próprios registros na listagem normal" name=" CT-036: duas sessões por perfil recebem os próprios registros na listagem normal" time="0">
+      <skipped/>
+    </testcase>
+    <testcase classname=" CT-040: janela de 365 dias no financeiro (esperado HTTP 200)" name=" CT-040: janela de 365 dias no financeiro (esperado HTTP 200)" time="0.018">
+    </testcase>
+    <testcase classname=" CT-040: janela de 366 dias no financeiro (esperado HTTP 400)" name=" CT-040: janela de 366 dias no financeiro (esperado HTTP 400)" time="0.021">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 400
+Received: 200
+    at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\api\rodada-ct028-042.test.cjs:44:27
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)</failure>
+    </testcase>
+    <testcase classname=" CT-042: lista somente médicos ativos e publica os horários do médico ativo" name=" CT-042: lista somente médicos ativos e publica os horários do médico ativo" time="0">
+      <skipped/>
+    </testcase>
+  </testsuite>
+</testsuites>

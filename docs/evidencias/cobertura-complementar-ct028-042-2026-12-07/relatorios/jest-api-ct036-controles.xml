@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="7" failures="0" errors="0" time="1.733">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2026-12-07T18:54:03" time="0.812" tests="3">
+    <testcase classname=" CT-036: a sessão vinculada encontra a consulta pelo filtro normal de data" name=" CT-036: a sessão vinculada encontra a consulta pelo filtro normal de data" time="0.011">
+    </testcase>
+    <testcase classname=" CT-036: a sessão sem vínculo recebe lista vazia antes e depois de filtrar a data" name=" CT-036: a sessão sem vínculo recebe lista vazia antes e depois de filtrar a data" time="0.026">
+    </testcase>
+    <testcase classname=" CT-036: consultas e ficha própria exigem uma sessão autenticada" name=" CT-036: consultas e ficha própria exigem uma sessão autenticada" time="0.008">
+    </testcase>
+  </testsuite>
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2026-12-07T18:54:04" time="0.873" tests="4">
+    <testcase classname=" CT-036: paciente 0 vê apenas a ficha própria e a consulta vinculada no fluxo regular" name=" CT-036: paciente 0 vê apenas a ficha própria e a consulta vinculada no fluxo regular" time="0.03">
+    </testcase>
+    <testcase classname=" CT-036: paciente 1 vê apenas a ficha própria e a consulta vinculada no fluxo regular" name=" CT-036: paciente 1 vê apenas a ficha própria e a consulta vinculada no fluxo regular" time="0.025">
+    </testcase>
+    <testcase classname=" CT-036: médico 0 vê somente seus pacientes e consultas no fluxo regular" name=" CT-036: médico 0 vê somente seus pacientes e consultas no fluxo regular" time="0.029">
+    </testcase>
+    <testcase classname=" CT-036: médico 1 vê somente seus pacientes e consultas no fluxo regular" name=" CT-036: médico 1 vê somente seus pacientes e consultas no fluxo regular" time="0.029">
+    </testcase>
+  </testsuite>
+</testsuites>

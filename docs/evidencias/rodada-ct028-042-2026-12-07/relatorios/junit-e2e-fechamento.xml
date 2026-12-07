@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.7285739999999998">
+<testsuite name="11-fechamento-disponibilidade.spec.js" timestamp="2026-12-07T18:08:51.809Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="1.004" errors="0">
+<testcase name="CT-042: recepção lista médico ativo e distingue data com e sem horários" classname="11-fechamento-disponibilidade.spec.js" time="1.004">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\11-fechamento-disponibilid-9e576-gue-data-com-e-sem-horários-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

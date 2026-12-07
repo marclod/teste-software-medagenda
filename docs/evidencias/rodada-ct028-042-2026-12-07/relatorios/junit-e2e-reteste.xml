@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="1.677361">
+<testsuite name="08-portal-horario-reteste.spec.js" timestamp="2026-12-07T17:48:08.200Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="0.989" errors="0">
+<testcase name="CT-030 e CT-031: paciente agenda no horário selecionado e cancela" classname="08-portal-horario-reteste.spec.js" time="0.989">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\08-portal-horario-reteste--9a454-rário-selecionado-e-cancela-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
