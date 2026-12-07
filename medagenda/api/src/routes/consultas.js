@@ -36,14 +36,19 @@ router.get("/", async (req, res, next) => {
     const filtro = {};
     if (req.query.status) filtro.status = req.query.status;
     if (req.query.medicoId) filtro.medico = req.query.medicoId;
-    if (req.query.pacienteId) filtro.paciente = req.query.pacienteId;
+    if (perfil !== "PACIENTE" && req.query.pacienteId) filtro.paciente = req.query.pacienteId;
     if (req.query.data) {
       const [a, m, d] = req.query.data.split("-").map(Number);
       const ini = new Date(a, m - 1, d);
       filtro.inicio = { $gte: ini, $lt: new Date(ini.getTime() + ag.DIA) };
     }
     if (perfil === "MEDICO") filtro.medico = id;
-    if (perfil === "PACIENTE" && !req.query.pacienteId) filtro.paciente = paciente;
+    if (perfil === "PACIENTE") {
+      if (!mongoose.isValidObjectId(paciente)) {
+        return res.status(403).json({ erro: "Sessão sem ficha de paciente vinculada" });
+      }
+      filtro.paciente = paciente;
+    }
 
     const lista = await popular(Consulta.find(filtro).select("-prontuario").sort({ inicio: req.query.ordem === "desc" ? -1 : 1 }).limit(500));
     res.json(lista);
