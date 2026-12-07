@@ -11,4 +11,4 @@
 | Resultado esperado | 1. Primeira consulta criada (HTTP `201`) com `valor: 200` (`R$ 200,00`).<br>2. Retorno em até 30 dias aceito (HTTP `201`) com `valor: 0` (`R$ 0,00`).<br>3. Retorno com 31 dias recusado com HTTP `422`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) Primeira consulta Dra. Helena → `201`, `valor: 200` ✔; 2) Retorno ≤ 30d (`25/12`) → `201`, `valor: 0` ✔; 3) Retorno > 30d da realizada (`28/12`, 32d após `26/11`) → **`201` por efeito cascata do defeito da RN10** (aceitou a consulta `AGENDADA` de `08/12` como anterior) ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-004](https://github.com/marclod/teste-software-medagenda/issues/12) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-004](https://github.com/marclod/teste-software-medagenda/issues/12) · [rodada2-reteste (2 de 2)](../evidencias/rodada2-reteste-CT002-027.md) |

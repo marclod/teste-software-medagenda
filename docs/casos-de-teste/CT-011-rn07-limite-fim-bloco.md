@@ -11,4 +11,4 @@
 | Resultado esperado | 1. `08:59` → recusado com HTTP `422`.<br>2. `09:30` → aceito com HTTP `201` e `fim` às `10:00`.<br>3. `09:31` → recusado com HTTP `422` ("Horário fora da agenda do médico"). |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) `08:59` → `422` ✔; 2) `09:30` (fim `10:00`) → `201` ✔; 3) **`09:31` (termina `10:01`, após o bloco `10:00`) aceita com HTTP `201` (DEFEITO C.1)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-010](https://github.com/marclod/teste-software-medagenda/issues/18) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-010](https://github.com/marclod/teste-software-medagenda/issues/18) · [rodada2-reteste (2 de 2)](../evidencias/rodada2-reteste-CT002-027.md) |
