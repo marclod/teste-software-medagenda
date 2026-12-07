@@ -10,6 +10,7 @@ class NovaConsultaPage {
     this.motivo = page.getByLabel("Motivo da consulta");
     this.horarios = page.getByRole("group", { name: "Horários livres" });
     this.botaoConfirmar = page.getByRole("button", { name: "Confirmar agendamento" });
+    this.encaixe = page.getByLabel("Encaixe (horário manual)");
   }
 
   async abrir() {
@@ -39,6 +40,15 @@ class NovaConsultaPage {
     const hora = (await primeiro.innerText()).trim();
     await primeiro.click();
     return hora;
+  }
+
+  async horariosLivres() {
+    await expect(this.horarios.getByRole("button").first()).toBeVisible();
+    return (await this.horarios.getByRole("button").allInnerTexts()).map(h => h.trim());
+  }
+
+  async preencherEncaixe(hora) {
+    await this.encaixe.fill(hora);
   }
 
   async confirmar() {
