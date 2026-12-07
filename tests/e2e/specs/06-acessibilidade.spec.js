@@ -4,6 +4,7 @@ const { LoginPage } = require("../pages/LoginPage");
 const { NovaConsultaPage } = require("../pages/NovaConsultaPage");
 const contas = require("../support/contas");
 const { proximoDiaUtil } = require("../support/datas");
+const { novaSessao, zerarNotificacoes } = require("../support/api");
 
 const WCAG_21_AA = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
 const DEFEITO_SINO = "DEF-0XX: botão do sino sem nome acessível";
@@ -27,6 +28,9 @@ test.describe("acessibilidade WCAG 2.1 AA (RNF04)", () => {
 
   test.describe("telas do paciente", () => {
     test.beforeEach(async ({ page }) => {
+      const api = await novaSessao(contas.luiza);
+      await zerarNotificacoes(api);
+      await api.dispose();
       await new LoginPage(page).entrar(contas.luiza);
     });
 
