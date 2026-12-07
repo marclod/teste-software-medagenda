@@ -11,4 +11,4 @@
 | Resultado esperado | 1. Nascimento hoje → aceito com HTTP `201`.<br>2. Nascimento amanhã → recusado com HTTP `400` (data de nascimento não pode ser posterior a hoje). |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) Nascimento hoje (`2026-12-07`) → `201` ✔; 2) **Nascimento amanhã (`2026-12-08`) aceito com HTTP `201` em vez de `400` (DEFEITO C.1)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-008](https://github.com/marclod/teste-software-medagenda/issues/16) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-008](https://github.com/marclod/teste-software-medagenda/issues/16) · [rodada2-reteste (2 de 2)](../evidencias/rodada2-reteste-CT002-027.md) |
