@@ -11,4 +11,4 @@
 | Resultado esperado | 1. CPF com dígito verificador inválido recusado com HTTP `400` e mensagem de erro na tela.<br>2. CPF duplicado recusado com HTTP `409`.<br>3. Telefone fora do formato recusado com HTTP `400`.<br>4. Campos obrigatórios vazios recusados com HTTP `400`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) **CPF com DV inválido (`94786195350`) aceito com HTTP `201` (DEFEITO C.1)** ✘; 2) **CPF duplicado aceito com HTTP `201` em vez de `409` (DEFEITO adicional)** ✘; 3) Telefone `"12345"` → `400` ✔; 4) Campos vazios `{}` → `400` ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-006](https://github.com/marclod/teste-software-medagenda/issues/14) e [issue DEF-007](https://github.com/marclod/teste-software-medagenda/issues/15) |

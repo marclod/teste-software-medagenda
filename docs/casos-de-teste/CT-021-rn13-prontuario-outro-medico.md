@@ -11,4 +11,4 @@
 | Resultado esperado | 1. Prontuário fora do atendimento recusado com HTTP `422`.<br>2. Prontuário registrado por outro médico recusado com HTTP `403` ("Consulta de outro médico"); prontuário de `C2` não alterado. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) Prontuário em `AGENDADA` → `422` ✔; 2) **Outro médico (`ricardo.alves`) gravou prontuário em consulta de terceiro com HTTP `200` em vez de `403` (DEFEITO C.1 CRÍTICO)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-002](https://github.com/marclod/teste-software-medagenda/issues/7) |
