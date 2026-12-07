@@ -3,13 +3,13 @@ const { test, expect } = require("@playwright/test");
 const { LoginPage } = require("../pages/LoginPage");
 const { ConsultaPage } = require("../pages/ConsultaPage");
 const contas = require("../support/contas");
-const { novaSessao, consultaConfirmadaDeHoje } = require("../support/api");
+const { novaSessao, criarConsultaConfirmadaDeHoje } = require("../support/api");
 
 test("médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)", async ({ page }, testInfo) => {
-  const api = await novaSessao(contas.helena);
-  const alvo = await consultaConfirmadaDeHoje(api);
+  const api = await novaSessao(contas.secretaria);
+  const alvo = await criarConsultaConfirmadaDeHoje(api, "Helena Costa");
   await api.dispose();
-  test.skip(!alvo, "Sem consulta confirmada hoje para a Dra. Helena (fim de semana, fim do expediente ou rode o seed)");
+  test.skip(!alvo, "Dra. Helena sem horario livre hoje (fim de semana ou fim do expediente)");
 
   const login = new LoginPage(page);
   const consulta = new ConsultaPage(page);
