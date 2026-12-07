@@ -15,33 +15,33 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 
 | ID | Req. | Título | Técnica | Canal | C.1 |
 | --- | --- | --- | --- | --- | --- |
-| CT-001 | RN04 | Login de conta inativa (**já registrado e executado** em `CT-001-rn04-conta-inativa.md` · Falhou · DEF-001) | PE | UI + API | |
-| CT-002 | RN01 | Não é possível criar outro administrador nem uma segunda conta para a mesma ficha | PE | API | |
-| CT-003 | RN02 | E-mail repetido com maiúsculas é recusado (409) e o login com maiúsculas funciona | SE | UI + API | |
-| CT-004 | RN03 | Força da senha na criação e na redefinição: 7 caracteres, sem maiúscula, sem minúscula, sem número e válida com 8 | PE + VL | API | |
-| CT-005 | RN03/RN04/RF14 | Troca da própria senha (atual errada, nova fraca, válida) e admin não desativa a própria conta | PE + SE | UI + API | |
-| CT-006 | RN05 | Nome da ficha com 2, 3, 120 e 121 caracteres | VL | API | |
-| CT-007 | RN05 | CPF com dígito verificador inválido e CPF duplicado | PE | UI + API | ✔ |
-| CT-008 | RN05 | Nascimento hoje (aceito) e amanhã (recusado) | VL | UI + API | ✔ |
-| CT-009 | RN06 | Médico com CRM, valor, duração ou bloco de agenda inválidos | PE | API | |
-| CT-010 | RN07 | Agendamento em dia em que o médico não atende | PE | UI + API | |
-| CT-011 | RN07 | Início + duração = fim do bloco (aceito) e 1 min depois (recusado) | VL | API | ✔ |
-| CT-012 | RN07 | Sobreposição total e parcial; horário cancelado volta a ficar livre | PE | API | ✔ |
-| CT-013 | RN08 | Portal com 1h59, 2h00 e 2h01 de antecedência; recepção sem restrição | VL | UI + API | ✔ |
-| CT-014 | RN09 | 3ª consulta aceita e 4ª recusada, contando as Confirmadas | VL | API | ✔ |
-| CT-015 | RN10 | Retorno gratuito: realizada? mesmo médico? até 30 dias? | TD | API | ✔ |
-| CT-016 | RN10 | Retorno com 30 dias (aceito) e 31 dias (recusado); retorno a R$ 0,00 | VL | API | |
-| CT-017 | RN11 | Transições válidas: Agendada → Confirmada → Em atendimento → Realizada | TE | UI + API | |
-| CT-018 | RN11 | Transições inválidas a partir de Realizada, Cancelada e Faltou | TE | API | ✔ |
-| CT-019 | RN11 | Atendimento fora do dia, falta antes do horário e finalizar sem diagnóstico | TE | API | ✔ |
-| CT-020 | RN12 | Paciente cancela 23h59 antes (recusado) e 24h01 antes (aceito); recepção cancela | VL | UI + API | ✔ |
-| CT-021 | RN13 | Outro médico registra o prontuário; prontuário fora do atendimento | SE | API | ✔ |
-| CT-022 | RN13 | Atestado com -1, 0, 15 e 16 dias | VL | API | ✔ |
-| CT-023 | RN15/RF12 | Lembrete de 24h só para consulta ativa (não para cancelada) | SE | API | ✔ |
-| CT-024 | RN15/RF11 | Notificações por evento e "marcar todas como lidas" zera o sino | PE | UI + API | |
-| CT-025 | RN18 | Urgência em minúsculas, MAIÚSCULAS e sem acento orienta o SAMU (192) | PE | UI + API | ✔ |
-| CT-026 | RN18 | "Próxima consulta" informa a mais próxima; assistente recusa diagnóstico | PE | UI + API | ✔ |
-| CT-027 | RN19 | Data e hora em Brasília perto da meia-noite e valores em R$ | SE | UI + API | |
+| [CT-001](CT-001-rn04-conta-inativa.md) | RN04 | Login de conta inativa (**já registrado e executado** em `CT-001-rn04-conta-inativa.md` · Falhou · DEF-001) | PE | UI + API | |
+| [CT-002](CT-002-rn01-unico-admin-uma-conta-ficha.md) | RN01 | Não é possível criar outro administrador nem uma segunda conta para a mesma ficha | PE | API | |
+| [CT-003](CT-003-rn02-email-unico-maiusculas.md) | RN02 | E-mail repetido com maiúsculas é recusado (409) e o login com maiúsculas funciona | SE | UI + API | |
+| [CT-004](CT-004-rn03-forca-senha-criacao-redefinicao.md) | RN03 | Força da senha na criação e na redefinição: 7 caracteres, sem maiúscula, sem minúscula, sem número e válida com 8 | PE + VL | API | |
+| [CT-005](CT-005-rn03-rn04-troca-senha-autodesativacao.md) | RN03/RN04/RF14 | Troca da própria senha (atual errada, nova fraca, válida) e admin não desativa a própria conta | PE + SE | UI + API | |
+| [CT-006](CT-006-rn05-nome-ficha-valores-limite.md) | RN05 | Nome da ficha com 2, 3, 120 e 121 caracteres | VL | API | |
+| [CT-007](CT-007-rn05-cpf-telefone-campos-vazios.md) | RN05 | CPF com dígito verificador inválido e CPF duplicado | PE | UI + API | ✔ |
+| [CT-008](CT-008-rn05-data-nascimento-hoje-amanha.md) | RN05 | Nascimento hoje (aceito) e amanhã (recusado) | VL | UI + API | ✔ |
+| [CT-009](CT-009-rn06-cadastro-medico-validacoes.md) | RN06 | Médico com CRM, valor, duração ou bloco de agenda inválidos | PE | API | |
+| [CT-010](CT-010-rn07-dia-fora-agenda-data-passada.md) | RN07 | Agendamento em dia em que o médico não atende | PE | UI + API | |
+| [CT-011](CT-011-rn07-limite-fim-bloco.md) | RN07 | Início + duração = fim do bloco (aceito) e 1 min depois (recusado) | VL | API | ✔ |
+| [CT-012](CT-012-rn07-sobreposicao-horarios-cancelamento.md) | RN07 | Sobreposição total e parcial; horário cancelado volta a ficar livre | PE | API | ✔ |
+| [CT-013](CT-013-rn08-antecedencia-2h-portal.md) | RN08 | Portal com 1h59, 2h00 e 2h01 de antecedência; recepção sem restrição | VL | UI + API | ✔ |
+| [CT-014](CT-014-rn09-limite-3-consultas-confirmadas.md) | RN09 | 3ª consulta aceita e 4ª recusada, contando as Confirmadas | VL | API | ✔ |
+| [CT-015](CT-015-rn10-tabela-decisao-retorno-gratuito.md) | RN10 | Retorno gratuito: realizada? mesmo médico? até 30 dias? | TD | API | ✔ |
+| [CT-016](CT-016-rn10-limite-30-31-dias-valor-consulta.md) | RN10 | Retorno com 30 dias (aceito) e 31 dias (recusado); retorno a R$ 0,00 | VL | API | |
+| [CT-017](CT-017-rn11-transicoes-validas-ciclo-vida.md) | RN11 | Transições válidas: Agendada → Confirmada → Em atendimento → Realizada | TE | UI + API | |
+| [CT-018](CT-018-rn11-transicoes-invalidas-estados-finais.md) | RN11 | Transições inválidas a partir de Realizada, Cancelada e Faltou | TE | API | ✔ |
+| [CT-019](CT-019-rn11-iniciar-fora-dia-falta-finalizar.md) | RN11 | Atendimento fora do dia, falta antes do horário e finalizar sem diagnóstico | TE | API | ✔ |
+| [CT-020](CT-020-rn12-cancelamento-24h-paciente.md) | RN12 | Paciente cancela 23h59 antes (recusado) e 24h01 antes (aceito); recepção cancela | VL | UI + API | ✔ |
+| [CT-021](CT-021-rn13-prontuario-outro-medico.md) | RN13 | Outro médico registra o prontuário; prontuário fora do atendimento | SE | API | ✔ |
+| [CT-022](CT-022-rn13-atestado-valores-limite.md) | RN13 | Atestado com -1, 0, 15 e 16 dias | VL | API | ✔ |
+| [CT-023](CT-023-rn15-lembrete-24h-consulta-cancelada.md) | RN15/RF12 | Lembrete de 24h só para consulta ativa (não para cancelada) | SE | API | ✔ |
+| [CT-024](CT-024-rn15-notificacoes-marcar-todas-lidas.md) | RN15/RF11 | Notificações por evento e "marcar todas como lidas" zera o sino | PE | UI + API | |
+| [CT-025](CT-025-rn18-assistente-urgencia-samu.md) | RN18 | Urgência em minúsculas, MAIÚSCULAS e sem acento orienta o SAMU (192) | PE | UI + API | ✔ |
+| [CT-026](CT-026-rn18-assistente-proxima-consulta-diagnostico.md) | RN18 | "Próxima consulta" informa a mais próxima; assistente recusa diagnóstico | PE | UI + API | ✔ |
+| [CT-027](CT-027-rn19-fuso-brasilia-valores-reais.md) | RN19 | Data e hora em Brasília perto da meia-noite e valores em R$ | SE | UI + API | |
 
 ## Severino · CT-028 a CT-042
 
