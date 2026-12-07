@@ -7,7 +7,7 @@ const { proximoDiaUtil } = require("../support/datas");
 const { novaSessao, zerarNotificacoes } = require("../support/api");
 
 const WCAG_21_AA = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"];
-const DEFEITO_SINO = "DEF-0XX: botão do sino sem nome acessível";
+const DEFEITO_SINO = "DEF-031: botão do sino sem nome acessível";
 
 async function verificarAcessibilidade(page, testInfo, tela) {
   const resultado = await new AxeBuilder({ page }).withTags(WCAG_21_AA).analyze();
