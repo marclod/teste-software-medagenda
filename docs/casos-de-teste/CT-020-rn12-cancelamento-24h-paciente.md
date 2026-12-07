@@ -11,4 +11,4 @@
 | Resultado esperado | 1. Cancelamento pelo paciente a `23h59` → recusado com HTTP `422` ("Cancelamento pelo paciente só é possível até 24 horas antes. Fale com a recepção."); status permanece `AGENDADA`.<br>2. Cancelamento pelo paciente a `24h01` → aceito com HTTP `200`; status `CANCELADA`.<br>3. Cancelamento pela recepção com `< 24h` → aceito com HTTP `200`; status `CANCELADA`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) **Paciente cancela a `23h59` aceito com HTTP `200` em vez de `422` (DEFEITO C.1)** ✘; 2) Paciente cancela a `> 24h` → `200` ✔; 3) Recepção cancela a `5h` → `200` ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-023](https://github.com/marclod/teste-software-medagenda/issues/31) |

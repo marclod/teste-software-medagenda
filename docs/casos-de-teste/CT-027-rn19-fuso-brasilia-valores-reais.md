@@ -11,4 +11,4 @@
 | Resultado esperado | Interface, notificação, comprovante PDF e relatório PDF devem exibir a data e hora em Brasília (`dd/mm/aaaa 22:30`, não `01:30` do dia seguinte em UTC) e o valor no formato `R$ 200,00`. |
 | Resultado obtido | Execução em 07/12/2026 10:48 (API + leitura de PDF): Notificação exibiu `11/12/2026, 22:30` ✔; Comprovante PDF exibiu `11/12/2026, 22:30` e `R$ 200,00` ✔; **Relatório de consultas PDF exibiu `12/12 01:30` (UTC, dia seguinte e sem ano — DEFEITO adicional RN19)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md), [CT-027-comprovante-22h30.pdf](../evidencias/CT-027-comprovante-22h30.pdf) e [CT-027-relatorio-consultas-utc.pdf](../evidencias/CT-027-relatorio-consultas-utc.pdf) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md), [CT-027-comprovante-22h30.pdf](../evidencias/CT-027-comprovante-22h30.pdf) e [CT-027-relatorio-consultas-utc.pdf](../evidencias/CT-027-relatorio-consultas-utc.pdf) · [issue DEF-027](https://github.com/marclod/teste-software-medagenda/issues/38) |

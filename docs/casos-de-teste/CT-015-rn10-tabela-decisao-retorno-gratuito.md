@@ -11,7 +11,7 @@
 | Resultado esperado | • **Regra 1:** Recusado (HTTP `422`).<br>• **Regra 2:** Recusado (HTTP `422`) — exige consulta **realizada**.<br>• **Regra 3:** Recusado (HTTP `422`) — exige o **mesmo médico**.<br>• **Regra 4:** Aceito (HTTP `201`) com `valor: 0`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): R1 (sem anterior) → `422` ✔; **R2 (apenas `AGENDADA` anterior, não realizada) aceita com HTTP `201` e `valor: 0` (DEFEITO C.1)** ✘; R3 (outro médico) → `422` ✔; R4 (realizada mesmo médico ≤ 30d) → `201`, `valor: 0` ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-004](https://github.com/marclod/teste-software-medagenda/issues/12) |
 
 **Tabela de decisão — RN10 (Retorno gratuito):**
 

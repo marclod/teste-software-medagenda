@@ -11,4 +11,4 @@
 | Resultado esperado | 1. `-1` → recusado com HTTP `400` ("atestadoDias: de 0 a 15").<br>2. `0` → aceito com HTTP `200`.<br>3. `15` → aceito com HTTP `200`.<br>4. `16` → recusado com HTTP `400`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) **`atestadoDias: -1` aceito com HTTP `200` em vez de `400` (DEFEITO C.1)** ✘; 2) `0` → `200` ✔; 3) `15` → `200` ✔; 4) `16` → `400` ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-026](https://github.com/marclod/teste-software-medagenda/issues/37) |

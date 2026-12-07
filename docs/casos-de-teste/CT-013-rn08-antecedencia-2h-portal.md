@@ -11,4 +11,4 @@
 | Resultado esperado | 1. `1h59` pelo paciente → recusado com HTTP `422` ("Agende com pelo menos 2 horas de antecedência").<br>2. `2h00` pelo paciente → aceito com HTTP `201` (ou registrar comportamento exato no segundo de fronteira).<br>3. `2h01` pelo paciente → aceito com HTTP `201`.<br>4. Recepção com `< 2h` → aceito com HTTP `201`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) **Portal `1h59` (119 min) aceito com HTTP `201` em vez de `422` (DEFEITO C.1)** ✘; 2) Portal `2h00` → `201` ✔; 3) Portal `2h01` → `201` ✔; 4) Recepção `30 min` → `201` ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-012](https://github.com/marclod/teste-software-medagenda/issues/20) |

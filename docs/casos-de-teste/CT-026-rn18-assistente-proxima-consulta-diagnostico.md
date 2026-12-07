@@ -11,4 +11,4 @@
 | Resultado esperado | 1. Assistente informa a data e hora de `C1` (`hoje + 4 dias`, a mais próxima), e não `C2`.<br>2. Assistente recusa diagnosticar ou indicar medicamento e orienta agendar consulta médica. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) Agendadas `11/12/2026` e `14/12/2026`; **assistente informou `14/12/2026, 10:00` (mais distante em vez da mais próxima — DEFEITO C.1)** ✘; 2) Recusa de diagnóstico/medicamento → ✔. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-030](https://github.com/marclod/teste-software-medagenda/issues/41) |

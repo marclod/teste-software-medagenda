@@ -11,4 +11,4 @@
 | Resultado esperado | 1 e 2. Recusado com HTTP `422` e mensagem `"Horário fora da agenda do médico"`; nenhuma consulta criada.<br>3. Data/hora passada recusada com HTTP `422`. |
 | Resultado obtido | Execução em 07/12/2026 10:41 e 10:48 (API): 1–2) Dr. Ricardo na próxima segunda (`2026-12-14 09:00`) → `422` ✔; 3) **Data passada (`2026-12-06 10:00`) em médico que atende no dia aceita com HTTP `201` (DEFEITO adicional)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-009](https://github.com/marclod/teste-software-medagenda/issues/17) |

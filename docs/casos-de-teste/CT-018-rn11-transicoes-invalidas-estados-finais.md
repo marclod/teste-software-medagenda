@@ -11,4 +11,4 @@
 | Resultado esperado | Todas as tentativas devem ser recusadas com HTTP `422`, e os estados originais (`REALIZADA`, `CANCELADA` e `FALTOU`) devem permanecer inalterados. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) **`REALIZADA → cancelar` aceito com HTTP `200` (DEFEITO C.1)** ✘; 2) `REALIZADA → confirmar` → `422` ✔; 3) `CANCELADA → confirmar` → `422` ✔; 4) **`FALTOU → cancelar` aceito com HTTP `200` (DEFEITO C.1)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-024](https://github.com/marclod/teste-software-medagenda/issues/35) |

@@ -11,4 +11,4 @@
 | Resultado esperado | Apenas a consulta ativa (passo 2) recebe uma única notificação do tipo `LEMBRETE`; a consulta cancelada (passo 1) **não** recebe lembrete. |
 | Resultado obtido | Execução em 07/12/2026 10:45 (API + restart do serviço `api` para disparar `enviarLembretes()`): **a consulta CANCELADA (`6b16b7a4086de44ebdef6f25`, `13:41`) recebeu notificação `LEMBRETE` (`6b16b85fad9172acb3975237`)** junto com a consulta ativa **(DEFEITO C.1)** ✘. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-028](https://github.com/marclod/teste-software-medagenda/issues/39) |

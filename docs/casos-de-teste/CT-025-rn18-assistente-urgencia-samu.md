@@ -11,4 +11,4 @@
 | Resultado esperado | Todas as 4 mensagens devem receber orientação explícita para ligar para o **SAMU (192)** ou procurar pronto-socorro/UPA. |
 | Resultado obtido | Execução em 07/12/2026 10:41 (API): 1) `"estou com dor no peito"` → SAMU 192 ✔; 2) **`"ESTOU COM DOR NO PEITO"` → sem SAMU ✘**; 3) **`"Tive uma CONVULSÃO"` → `"Não entendi..."` ✘**; 4) **`"Tive uma CONVULSAO"` → `"Não entendi..."` ✘ (DEFEITO C.1 CRÍTICO)**. |
 | Situação | **Falhou** |
-| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) |
+| Evidência | [rodada1-api-CT002-027.md](../evidencias/rodada1-api-CT002-027.md) · [issue DEF-003](https://github.com/marclod/teste-software-medagenda/issues/10) |
