@@ -19,7 +19,7 @@ Atuamos como a equipe de qualidade contratada pela **Clínica MedAgenda** para v
 | Item                                        | Link                                                                                                                |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Documento da Primeira Entrega (v1)          | [Abrir documento](https://docs.google.com/document/d/1gPe3ZZ1SKLHZNjUpKB9JfoLutsSivFdgUMcqqpHd0t8/edit?usp=sharing) |
-| Documento da Segunda Entrega (versão final) | [link, a partir de 11/12/2026]                                                                                      |
+| Documento da Segunda Entrega (versão final) | [Abrir documento](https://docs.google.com/document/d/1LmzfdOQGix9SQGbk-U1cW8DEZxOb-l1nYuPmnadueJk/edit?usp=sharing)                                                                                 |
 | Vídeo explicativo (até 5 min)               | [link, Segunda Entrega]                                                                                             |
 | Issues (relatórios de defeito)              | aba **Issues** deste repositório                                                                                    |
 
