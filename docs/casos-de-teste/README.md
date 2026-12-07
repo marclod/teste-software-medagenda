@@ -67,21 +67,21 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 
 | ID | Req. | Título | Técnica | Canal |
 | --- | --- | --- | --- | --- |
-| CT-043 | RNF01 | ID malformado/inexistente (404) e token ausente ou expirado (401) | SE | API |
-| CT-044 | RNF02 | Sem senha/hash nas respostas, sem stack trace, token de 8 h | SE | API |
-| CT-045 | RNF03 | k6 com 50 usuários: p95 < 800 ms e erros < 1% | — | k6 |
-| CT-046 | RNF04 | axe WCAG 2.1 AA nas 4 telas | — | Auto |
-| CT-047 | RNF04 | Uso só com o teclado nas 4 telas | — | UI manual |
-| CT-048 | RNF05 | Chrome e Firefox, em 1280 e 390 px | PE | Auto |
-| CT-049 | RNF06 | Duplo clique e recarregar não duplicam a consulta | SE | UI |
-| CT-050 | RNF07 | Mensagens de erro em português, perto do campo | PE | UI |
-| CT-051 | RF06/RF07 | E2E 1: paciente agenda e cancela | — | UI |
-| CT-052 | RF05/RF07 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | — | UI |
-| CT-053 | RF08/RF09 | E2E 3: médico atende e emite receita | — | UI |
-| CT-054 | RF02 | E2E 4: administrador cria uma conta | — | UI |
-| CT-055 | RF15 | E2E 5: exportação de relatório | — | UI |
-| CT-056 | RF01/RF10/RF11 | Login e logout, painel de cada perfil e sino de não lidas | PE | UI |
-| CT-057 | RF13/RF14 | Assistente pela interface e Meu perfil | PE | UI |
+| [CT-043](CT-043-rnf01-codigos-404-401.md) | RNF01 | ID malformado/inexistente (404) e token ausente ou expirado (401) | SE | API |
+| [CT-044](CT-044-rnf02-senha-erros-token-8h.md) | RNF02 | Sem senha/hash nas respostas, sem stack trace, token de 8 h | SE | API |
+| [CT-045](CT-045-rnf03-k6-50-usuarios.md) | RNF03 | k6 com 50 usuários: p95 < 800 ms e erros < 1% | — | k6 |
+| [CT-046](CT-046-rnf04-axe-quatro-telas.md) | RNF04 | axe WCAG 2.1 AA nas 4 telas | — | Auto |
+| [CT-047](CT-047-rnf04-uso-so-teclado.md) | RNF04 | Uso só com o teclado nas 4 telas | — | UI manual |
+| [CT-048](CT-048-rnf05-navegadores-tamanhos-tela.md) | RNF05 | Chrome e Firefox, em 1280 e 390 px | PE | Auto |
+| [CT-049](CT-049-rnf06-duplo-clique-recarregar.md) | RNF06 | Duplo clique e recarregar não duplicam a consulta | SE | UI |
+| [CT-050](CT-050-rnf07-mensagens-erro-portugues.md) | RNF07 | Mensagens de erro em português, perto do campo | PE | UI |
+| [CT-051](CT-051-rf06-rf07-e2e-paciente-agenda-cancela.md) | RF06/RF07 | E2E 1: paciente agenda e cancela | — | UI |
+| [CT-052](CT-052-rf05-rf07-e2e-recepcao-agenda-confirma.md) | RF05/RF07 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | — | UI |
+| [CT-053](CT-053-rf08-rf09-e2e-medico-atende-receita.md) | RF08/RF09 | E2E 3: médico atende e emite receita | — | UI |
+| [CT-054](CT-054-rf02-e2e-admin-cria-conta.md) | RF02 | E2E 4: administrador cria uma conta | — | UI |
+| [CT-055](CT-055-rf15-e2e-exporta-relatorio.md) | RF15 | E2E 5: exportação de relatório | — | UI |
+| [CT-056](CT-056-rf01-rf10-rf11-login-painel-sino.md) | RF01/RF10/RF11 | Login e logout, painel de cada perfil e sino de não lidas | PE | UI |
+| [CT-057](CT-057-rf13-rf14-assistente-meu-perfil.md) | RF13/RF14 | Assistente pela interface e Meu perfil | PE | UI |
 
 ## Cobertura
 
