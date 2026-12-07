@@ -56,13 +56,4 @@ async function criarConsultaConfirmadaDeHoje(ctxRecepcao, nomeMedico) {
   return consulta;
 }
 
-async function zerarNotificacoes(ctx) {
-  for (let i = 0; i < 50; i++) {
-    const { naoLidas } = await (await ctx.get("notificacoes/contagem")).json();
-    if (naoLidas === 0) return;
-    await ctx.patch("notificacoes/lidas");
-  }
-  throw new Error("nao conseguiu zerar as notificacoes");
-}
-
-module.exports = { novaSessao, gerarCpf, criarPaciente, criarConsultaConfirmadaDeHoje, zerarNotificacoes };
+module.exports = { novaSessao, gerarCpf, criarPaciente, criarConsultaConfirmadaDeHoje };
