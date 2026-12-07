@@ -1,0 +1,162 @@
+<testsuites id="" name="" tests="15" failures="1" skipped="0" errors="0" time="23.678160000000002">
+<testsuite name="00-login.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="4" failures="0" skipped="0" time="2.775" errors="0">
+<testcase name="login e logout: admin (RF01)" classname="00-login.spec.js" time="1.105">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\00-login-login-e-logout-admin-RF01--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login e logout: secretaria (RF01)" classname="00-login.spec.js" time="0.605">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\00-login-login-e-logout-secretaria-RF01--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login e logout: helena (RF01)" classname="00-login.spec.js" time="0.5">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\00-login-login-e-logout-helena-RF01--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="login e logout: luiza (RF01)" classname="00-login.spec.js" time="0.565">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\00-login-login-e-logout-luiza-RF01--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="01-paciente-agenda-cancela.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="1" failures="1" skipped="0" time="10.718" errors="0">
+<testcase name="paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12)" classname="01-paciente-agenda-cancela.spec.js" time="10.718">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\01-paciente-agenda-cancela-e2c43-pelo-portal-RF06-RF07-RN12--chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\01-paciente-agenda-cancela-e2c43-pelo-portal-RF06-RF07-RN12--chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium-1280] › 01-paciente-agenda-cancela.spec.js:8:1 › paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12) 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('heading', { name: /^Consulta de/ })
+    Expected substring: "15:00"
+    Received string:    "Consulta de 09/12/2026, 08:00"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('heading', { name: /^Consulta de/ }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: /^Consulta de/ })
+        23 × locator resolved to <h1>Consulta de 09/12/2026, 08:00</h1>
+           - unexpected value "Consulta de 09/12/2026, 08:00"
+
+
+      24 |   await consulta.esperarSituacao("Agendada");
+      25 |   await expect(page.getByRole("heading", { name: /^Consulta de/ })).toContainText(`${dia}/${mes}/${ano}`);
+    > 26 |   await expect(page.getByRole("heading", { name: /^Consulta de/ })).toContainText(hora);
+         |                                                                     ^
+      27 |
+      28 |   await consulta.cancelar("Imprevisto no trabalho");
+      29 |   await consulta.esperarMensagem("Consulta cancelada.");
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\01-paciente-agenda-cancela.spec.js:26:69
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\resultados\01-paciente-agenda-cancela-e2c43-pelo-portal-RF06-RF07-RN12--chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\resultados\01-paciente-agenda-cancela-e2c43-pelo-portal-RF06-RF07-RN12--chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="02-recepcao-agenda-confirma.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="1.132" errors="0">
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11)" classname="02-recepcao-agenda-confirma.spec.js" time="1.132">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\02-recepcao-agenda-confirm-4a04d-ma-consulta-RF05-RF07-RN11--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="1.037" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js" time="1.037">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--chromium-1280\attachments\receita-pdf-91458cbaf8dbf20f71c798f19fd9a2249f356f6c.pdf]]
+
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="04-admin-cria-conta.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="1.067" errors="0">
+<testcase name="administrador cria uma conta de secretária e ela consegue entrar (RF02, RN01, RN03)" classname="04-admin-cria-conta.spec.js" time="1.067">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\04-admin-cria-conta-admini-b1c40-egue-entrar-RF02-RN01-RN03--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="05-exporta-relatorio.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="2" failures="0" skipped="0" time="1.47" errors="0">
+<testcase name="exportação de relatórios em PDF (RF15) › relatório de consultas (RN16)" classname="05-exporta-relatorio.spec.js" time="0.722">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--chromium-1280\attachments\relatorio-consultas-pdf-92d2cb34186cf3c8834cd3d9927fd2b1af1e7b4b.pdf]]
+
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="exportação de relatórios em PDF (RF15) › relatório financeiro (RN17)" classname="05-exporta-relatorio.spec.js" time="0.748">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--chromium-1280\attachments\relatorio-financeiro-pdf-a6e5db62ec749f31a07bf51ffb3a2f241ff57e30.pdf]]
+
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="06-rodada-ct028-042.spec.js" timestamp="2026-12-07T17:41:47.112Z" hostname="chromium-1280" tests="5" failures="0" skipped="0" time="2.847" errors="0">
+<testcase name="CT-028: gestão de contas indisponível no menu de secretaria" classname="06-rodada-ct028-042.spec.js" time="0.492">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\06-rodada-ct028-042-CT-028-746e0-nível-no-menu-de-secretaria-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-028: gestão de contas indisponível no menu de helena" classname="06-rodada-ct028-042.spec.js" time="0.492">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\06-rodada-ct028-042-CT-028-b6ed5-isponível-no-menu-de-helena-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-028: gestão de contas indisponível no menu de luiza" classname="06-rodada-ct028-042.spec.js" time="0.463">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\06-rodada-ct028-042-CT-028-b3e8f-disponível-no-menu-de-luiza-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-041: buscar ficha fictícia por nome, CPF e termo inexistente" classname="06-rodada-ct028-042.spec.js" time="0.717">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\06-rodada-ct028-042-CT-041-9659c-ome-CPF-e-termo-inexistente-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-042: horários livres aparecem no formulário para um médico ativo" classname="06-rodada-ct028-042.spec.js" time="0.683">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\06-rodada-ct028-042-CT-042-6fb1d-ulário-para-um-médico-ativo-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

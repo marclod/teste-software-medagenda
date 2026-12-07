@@ -1,0 +1,80 @@
+<testsuites id="" name="" tests="2" failures="2" skipped="0" errors="0" time="2.9940559999999996">
+<testsuite name="10-busca-cpf-confirmacao.spec.js" timestamp="2026-12-07T18:02:35.938Z" hostname="chromium-1280" tests="2" failures="2" skipped="0" time="1.676" errors="0">
+<testcase name="CT-041: pesquisar pelo CPF completo com máscara" classname="10-busca-cpf-confirmacao.spec.js" time="0.828">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\10-busca-cpf-confirmacao-C-9a7ef-lo-CPF-completo-com-máscara-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\10-busca-cpf-confirmacao-C-9a7ef-lo-CPF-completo-com-máscara-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium-1280] › 10-busca-cpf-confirmacao.spec.js:19:3 › CT-041: pesquisar pelo CPF completo com máscara 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 1
+
+    - Array [
+    -   "QA Busca CPA 8d5d028f",
+    - ]
+    + Array []
+
+      39 |     }
+      40 |     await page.screenshot({ path: info.outputPath("busca-cpf-confirmada.png") });
+    > 41 |     expect(porCpf.map(x => x.nome)).toEqual([nome]);
+         |                                     ^
+      42 |   });
+      43 | }
+      44 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\10-busca-cpf-confirmacao.spec.js:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\busca\resultados\10-busca-cpf-confirmacao-C-9a7ef-lo-CPF-completo-com-máscara-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\busca\resultados\10-busca-cpf-confirmacao-C-9a7ef-lo-CPF-completo-com-máscara-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="CT-041: pesquisar pelo CPF completo sem máscara" classname="10-busca-cpf-confirmacao.spec.js" time="0.848">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\10-busca-cpf-confirmacao-C-15115-lo-CPF-completo-sem-máscara-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\10-busca-cpf-confirmacao-C-15115-lo-CPF-completo-sem-máscara-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toEqual(expected) // deep equality" type="expect.toEqual">
+<![CDATA[  [chromium-1280] › 10-busca-cpf-confirmacao.spec.js:19:3 › CT-041: pesquisar pelo CPF completo sem máscara 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 1
+
+    - Array [
+    -   "QA Busca CPA 6c32706a",
+    - ]
+    + Array []
+
+      39 |     }
+      40 |     await page.screenshot({ path: info.outputPath("busca-cpf-confirmada.png") });
+    > 41 |     expect(porCpf.map(x => x.nome)).toEqual([nome]);
+         |                                     ^
+      42 |   });
+      43 | }
+      44 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\10-busca-cpf-confirmacao.spec.js:41:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\busca\resultados\10-busca-cpf-confirmacao-C-15115-lo-CPF-completo-sem-máscara-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\busca\resultados\10-busca-cpf-confirmacao-C-15115-lo-CPF-completo-sem-máscara-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

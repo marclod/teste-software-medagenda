@@ -47,21 +47,21 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 
 | ID | Req. | Título | Técnica | Canal | C.1 |
 | --- | --- | --- | --- | --- | --- |
-| CT-028 | 2.1 L1–L2 | Criar, editar, ativar/desativar contas e redefinir senha × 4 perfis | TD | UI + API | |
-| CT-029 | 2.1 L3–L4 | Cadastrar, editar e ver fichas × 4 perfis | TD | UI + API | |
-| CT-030 | 2.1 L5–L6 | Ver e agendar consultas × 4 perfis | TD | UI + API | |
-| CT-031 | 2.1 L7–L8 | Confirmar, registrar falta e cancelar × 4 perfis | TD | UI + API | |
-| CT-032 | 2.1 L9–L10 | Atendimento, prontuário e ver prontuário × 4 perfis | TD | UI + API | |
-| CT-033 | 2.1 L11 | Baixar comprovante, receita e atestado × 4 perfis | TD | UI + API | |
-| CT-034 | 2.1 L12–L13 | Relatório de consultas e financeiro × 4 perfis | TD | UI + API | |
-| CT-035 | 2.1 L14–L16 | Próprio perfil, dados do médico, notificações e assistente × 4 perfis | TD | UI + API | |
-| CT-036 | 2.1/RNF02 | Dono do recurso: consulta/ficha de outro paciente ou médico, incluindo `?pacienteId=` | TD + SE | API | ✔ |
-| CT-037 | RF09/RN14 | PDFs: clínica, paciente, CRM, data dd/mm/aaaa, valor; indisponíveis se não realizada | PE | API | |
-| CT-038 | RN16/RF15 | O período inclui os dias extremos; taxas de faltas e de cancelamento | VL | UI + API | |
-| CT-039 | RN17 | Receita só de consultas realizadas; PDF igual à tela | PE | UI + API | |
-| CT-040 | RN17 | Período de 365 dias (aceito) e 366 dias (recusado) | VL | API | |
-| CT-041 | RF03 | Busca de ficha por nome e por CPF | PE | UI | |
-| CT-042 | RF04 | Médicos ativos e horários livres por data | PE | UI + API | |
+| [CT-028](CT-028-permissoes-gestao-de-contas.md) | 2.1 L1–L2 | Criar, editar, ativar/desativar contas e redefinir senha × 4 perfis | TD | UI + API | |
+| [CT-029](CT-029-permissoes-de-fichas.md) | 2.1 L3–L4 | Cadastrar, editar e ver fichas × 4 perfis | TD | UI + API | |
+| [CT-030](CT-030-permissoes-consultas-agendamento.md) | 2.1 L5–L6 | Ver e agendar consultas × 4 perfis | TD | UI + API | |
+| [CT-031](CT-031-permissoes-confirmar-falta-cancelar.md) | 2.1 L7–L8 | Confirmar, registrar falta e cancelar × 4 perfis | TD | UI + API | |
+| [CT-032](CT-032-permissoes-atendimento-prontuario.md) | 2.1 L9–L10 | Atendimento, prontuário e ver prontuário × 4 perfis | TD | UI + API | |
+| [CT-033](CT-033-permissoes-documentos-pdf.md) | 2.1 L11 | Baixar comprovante, receita e atestado × 4 perfis | TD | UI + API | |
+| [CT-034](CT-034-permissoes-relatorios.md) | 2.1 L12–L13 | Relatório de consultas e financeiro × 4 perfis | TD | UI + API | |
+| [CT-035](CT-035-permissoes-perfil-notificacoes-assistente.md) | 2.1 L14–L16 | Próprio perfil, dados do médico, notificações e assistente × 4 perfis | TD | UI + API | |
+| [CT-036](CT-036-escopo-de-dados-por-perfil.md) | 2.1/RNF02 | Dono do recurso: consulta/ficha de outro paciente ou médico, incluindo `?pacienteId=` | TD + SE | API | ✔ |
+| [CT-037](CT-037-rn14-conteudo-documentos-pdf.md) | RF09/RN14 | PDFs: clínica, paciente, CRM, data dd/mm/aaaa, valor; indisponíveis se não realizada | PE | API | |
+| [CT-038](CT-038-rn16-periodo-taxas-relatorio-consultas.md) | RN16/RF15 | O período inclui os dias extremos; taxas de faltas e de cancelamento | VL | UI + API | |
+| [CT-039](CT-039-rn17-receita-relatorio-financeiro.md) | RN17 | Receita só de consultas realizadas; PDF igual à tela | PE | UI + API | |
+| [CT-040](CT-040-rn17-limite-periodo-financeiro.md) | RN17 | Período de 365 dias (aceito) e 366 dias (recusado) | VL | API | |
+| [CT-041](CT-041-rf03-busca-ficha-nome-cpf.md) | RF03 | Busca de ficha por nome e por CPF | PE | UI | |
+| [CT-042](CT-042-rf04-medicos-ativos-horarios-livres.md) | RF04 | Médicos ativos e horários livres por data | PE | UI + API | |
 
 ## Caio · CT-043 a CT-057
 

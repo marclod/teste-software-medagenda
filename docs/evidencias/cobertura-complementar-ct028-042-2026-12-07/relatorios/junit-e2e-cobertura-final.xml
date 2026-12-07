@@ -1,0 +1,233 @@
+<testsuites id="" name="" tests="21" failures="2" skipped="0" errors="0" time="49.904185999999996">
+<testsuite name="12-fechar-ct028-035.spec.js" timestamp="2026-12-07T18:18:51.093Z" hostname="chromium-1280" tests="9" failures="2" skipped="0" time="8.766" errors="0">
+<testcase name="CT-028: administrador cria conta de MEDICO pela interface" classname="12-fechar-ct028-035.spec.js" time="1.198">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-8cb39-ta-de-MEDICO-pela-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-028: administrador cria conta de PACIENTE pela interface" classname="12-fechar-ct028-035.spec.js" time="0.813">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-32cef--de-PACIENTE-pela-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-028: administrador redefine pela interface a senha de uma conta fictícia" classname="12-fechar-ct028-035.spec.js" time="0.944">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-e1cc7-senha-de-uma-conta-fictícia-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-035: SECRETARIA altera os próprios dados e a própria senha na interface" classname="12-fechar-ct028-035.spec.js" time="0.955">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-cf16a--própria-senha-na-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-035: MEDICO altera os próprios dados e a própria senha na interface" classname="12-fechar-ct028-035.spec.js" time="1.103">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-8409d--própria-senha-na-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-035: PACIENTE altera os próprios dados e a própria senha na interface" classname="12-fechar-ct028-035.spec.js" time="0.972">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-dc0ad--própria-senha-na-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-035: ADMIN altera os próprios dados e a própria senha na interface" classname="12-fechar-ct028-035.spec.js" time="1.067">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-74bad--própria-senha-na-interface-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-035: interface do médico mantém dados profissionais sob gestão administrativa" classname="12-fechar-ct028-035.spec.js" time="0.723">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="Valor da consulta editável no próprio perfil do médico" type="expect.toBe">
+<![CDATA[  [chromium-1280] › 12-fechar-ct028-035.spec.js:183:1 › CT-035: interface do médico mantém dados profissionais sob gestão administrativa 
+
+    Error: Valor da consulta editável no próprio perfil do médico
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      187 |   const valorEditavel = (await valor.count()) > 0 && (await valor.isEditable());
+      188 |   await page.screenshot({ path: testInfo.outputPath("ct-035-campos-profissionais.png"), fullPage: true });
+    > 189 |   expect(valorEditavel, "Valor da consulta editável no próprio perfil do médico").toBe(false);
+          |                                                                                   ^
+      190 | });
+      191 |
+      192 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\12-fechar-ct028-035.spec.js:189:83
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\cobertura-final\resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\cobertura-final\resultados\12-fechar-ct028-035-CT-035-2e462-s-sob-gestão-administrativa-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="CT-028: recepção confere disponibilidade de gestão de conta no fluxo da própria ficha de teste" classname="12-fechar-ct028-035.spec.js" time="0.991">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\test-failed-1.png]]
+
+[[ATTACHMENT|resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\error-context.md]]
+]]>
+</system-out>
+<failure message="A interface ofereceu criação de conta para a recepção" type="expect.toBe">
+<![CDATA[  [chromium-1280] › 12-fechar-ct028-035.spec.js:193:1 › CT-028: recepção confere disponibilidade de gestão de conta no fluxo da própria ficha de teste 
+
+    Error: A interface ofereceu criação de conta para a recepção
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      204 |   const criacao = page.getByRole("link", { name: "Criar acesso ao portal", exact: true });
+      205 |   await page.screenshot({ path: testInfo.outputPath("ct-028-opcoes-na-ficha-recepcao.png") });
+    > 206 |   expect(await criacao.isVisible(), "A interface ofereceu criação de conta para a recepção").toBe(false);
+          |                                                                                              ^
+      207 | });
+      208 |
+      209 |
+        at C:\Users\neto\Documents\Codex\ct028-042-stage\runner\tests\e2e\specs\12-fechar-ct028-035.spec.js:206:94
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\cobertura-final\resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\cobertura-final\resultados\12-fechar-ct028-035-CT-028-bed5d-o-da-própria-ficha-de-teste-chromium-1280\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="13-fechar-ct029-031.spec.js" timestamp="2026-12-07T18:18:51.093Z" hostname="chromium-1280" tests="5" failures="0" skipped="0" time="30.782" errors="0">
+<testcase name="CT-029: médico abre somente a ficha vinculada; paciente lê a própria ficha" classname="13-fechar-ct029-031.spec.js" time="1.545">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\13-fechar-ct029-031-CT-029-8dd48-paciente-lê-a-própria-ficha-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-030: administrador vê médicos distintos e agenda; médico e paciente veem a própria agenda" classname="13-fechar-ct029-031.spec.js" time="1.903">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\13-fechar-ct029-031-CT-030-83606-iente-veem-a-própria-agenda-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-031: admin confirma, cancela e registra falta após o horário" classname="13-fechar-ct029-031.spec.js" time="13.055">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\13-fechar-ct029-031-CT-031-05f37-gistra-falta-após-o-horário-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-031: secretaria confirma, cancela e registra falta após o horário" classname="13-fechar-ct029-031.spec.js" time="12.912">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\13-fechar-ct029-031-CT-031-fc459-gistra-falta-após-o-horário-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-031: médico não recebe controles de agenda e paciente cancela só dentro do prazo" classname="13-fechar-ct029-031.spec.js" time="1.367">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\13-fechar-ct029-031-CT-031-23e61--cancela-só-dentro-do-prazo-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="14-fechar-ct033-037.spec.js" timestamp="2026-12-07T18:18:51.093Z" hostname="chromium-1280" tests="7" failures="0" skipped="0" time="8.097" errors="0">
+<testcase name="CT-033: decisão de acesso a receita e atestado — admin" classname="14-fechar-ct033-037.spec.js" time="1.279">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-1b58e--receita-e-atestado-—-admin-chromium-1280\attachments\receita-pdf-4a27b9893b164e5378b5aaa1b8fdc0ed2bbbad4c.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-1b58e--receita-e-atestado-—-admin-chromium-1280\attachments\atestado-pdf-6c0d98fd0e41969eb30020688b227061c166d37e.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-1b58e--receita-e-atestado-—-admin-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-033: decisão de acesso a receita e atestado — medico" classname="14-fechar-ct033-037.spec.js" time="1.146">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-fa294-receita-e-atestado-—-medico-chromium-1280\attachments\receita-pdf-8d608483fc7dd378d2a7660f786e81de0e0435f6.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-fa294-receita-e-atestado-—-medico-chromium-1280\attachments\atestado-pdf-0bf4111a54e784cf8edf77458991dda64971a271.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-fa294-receita-e-atestado-—-medico-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-033: decisão de acesso a receita e atestado — paciente" classname="14-fechar-ct033-037.spec.js" time="1.202">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-eb6a0-ceita-e-atestado-—-paciente-chromium-1280\attachments\receita-pdf-c5107666ed4aa84ee1b80ba6fa774a603aefc5b2.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-eb6a0-ceita-e-atestado-—-paciente-chromium-1280\attachments\atestado-pdf-1bfd4cccf2c77f57b4f64b24e16e43977981dac3.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-eb6a0-ceita-e-atestado-—-paciente-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-033: decisão de acesso a receita e atestado — secretaria" classname="14-fechar-ct033-037.spec.js" time="1.013">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-033-9716f-ita-e-atestado-—-secretaria-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-037: consulta realizada sem-prescricao — documento indisponível" classname="14-fechar-ct033-037.spec.js" time="1.154">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-56aa8-ao-—-documento-indisponível-chromium-1280\attachments\comprovante-pdf-678c6d1d4ac72b6e87e5aa837873c05445734d59.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-56aa8-ao-—-documento-indisponível-chromium-1280\attachments\atestado-pdf-857f4c51df63ca9b2c6df1d48c4012c62342ba21.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-56aa8-ao-—-documento-indisponível-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-037: consulta realizada sem-dias — documento indisponível" classname="14-fechar-ct033-037.spec.js" time="1.171">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-eeeee-as-—-documento-indisponível-chromium-1280\attachments\comprovante-pdf-dd989e3f77f8d3144eed807b8f4c3ada3d75fc7b.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-eeeee-as-—-documento-indisponível-chromium-1280\attachments\receita-pdf-74fe50183d63890f72b309adea1c39059f5786ee.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-eeeee-as-—-documento-indisponível-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+<testcase name="CT-037: consulta realizada sem-ambos — documento indisponível" classname="14-fechar-ct033-037.spec.js" time="1.132">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-d805d-os-—-documento-indisponível-chromium-1280\attachments\comprovante-pdf-63f701f69dffe7b0aa97ac358e4066f5cd6d8ab1.pdf]]
+
+[[ATTACHMENT|resultados\14-fechar-ct033-037-CT-037-d805d-os-—-documento-indisponível-chromium-1280\test-finished-1.png]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
