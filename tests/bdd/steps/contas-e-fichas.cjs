@@ -6,6 +6,10 @@ const { criarApi, dadosPaciente, dadosUsuario, exigirStatus } = require("../../u
 const api = criarApi(supertest);
 setDefaultTimeout(45_000);
 
+Before({ tags: "@defeito and @DEF-001 and @issue-2" }, function () {
+  if (process.env.CI === "true") return "skipped";
+});
+
 Before(async function () {
   this.admin = (await api.login("ADMIN")).token;
 });

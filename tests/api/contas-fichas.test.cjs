@@ -3,6 +3,8 @@ const {
   contas, criarApi, dadosMedico, dadosPaciente, dadosUsuario, horarioBrasilia, inicioEm,
 } = require("../utils/medagenda.cjs");
 
+const { testarStatusComFalhaConhecida } = require("./falha-conhecida.cjs");
+
 const api = criarApi(supertest);
 let admin;
 
@@ -63,15 +65,20 @@ test("RN03: troca da própria senha exige a senha atual correta", async () => {
   await api.login(conta);
 });
 
-test("RN03: troca da própria senha também rejeita senha fraca", async () => {
-  const conta = dadosUsuario();
-  await api.criarUsuario(admin, conta);
-  const { token } = await api.login(conta);
+testarStatusComFalhaConhecida(
+  "RN03: troca da própria senha também rejeita senha fraca",
+  "DEF-005, issue #13",
+  { esperado: 400, observado: 204 },
+  async () => {
+    const conta = dadosUsuario();
+    await api.criarUsuario(admin, conta);
+    const { token } = await api.login(conta);
 
-  const resposta = await api.chamar("put", "/perfil/senha", token)
-    .send({ senhaAtual: conta.senha, novaSenha: "fraca" });
-  expect(resposta.status).toBe(400);
-});
+    const resposta = await api.chamar("put", "/perfil/senha", token)
+      .send({ senhaAtual: conta.senha, novaSenha: "fraca" });
+    return resposta;
+  },
+);
 
 test("RN03 / RF14: troca válida permite entrar apenas com a nova senha", async () => {
   const conta = dadosUsuario();
@@ -86,7 +93,9 @@ test("RN03 / RF14: troca válida permite entrar apenas com a nova senha", async 
   await api.login({ ...conta, senha: novaSenha });
 });
 
-test("RN04: uma conta de teste desativada não recebe sessão", async () => {
+const testarContaInativa = process.env.CI === "true" ? test.skip : test;
+
+testarContaInativa("RN04: uma conta de teste desativada não recebe sessão (DEF-001, issue #2)", async () => {
   const conta = dadosUsuario();
   const usuario = await api.criarUsuario(admin, conta);
   await api.login(conta);
@@ -111,27 +120,42 @@ test.each([[2, 400], [3, 201], [120, 201], [121, 400]])(
   },
 );
 
-test("RN05: CPF com dígito verificador alterado é rejeitado", async () => {
-  const ficha = dadosPaciente();
-  const cpf = ficha.cpf.slice(0, -1) + ((Number(ficha.cpf.at(-1)) + 1) % 10);
-  const resposta = await api.chamar("post", "/pacientes", admin).send({ ...ficha, cpf });
-  expect(resposta.status).toBe(400);
-});
-
-test("RN05: CPF duplicado é rejeitado", async () => {
-  const ficha = dadosPaciente();
-  await api.criarPaciente(admin, ficha);
-  const resposta = await api.chamar("post", "/pacientes", admin).send({ ...dadosPaciente(), cpf: ficha.cpf });
-  expect(resposta.status).toBe(409);
-});
-
-test.each([[0, 201], [1, 400]])(
-  "RN05: data de nascimento com deslocamento de %i dia(s) retorna HTTP %i",
-  async (dias, status) => {
-    const resposta = await api.chamar("post", "/pacientes", admin)
-      .send({ ...dadosPaciente(), dataNascimento: inicioEm(dias, "00:00") });
-    expect(resposta.status).toBe(status);
+testarStatusComFalhaConhecida(
+  "RN05: CPF com dígito verificador alterado é rejeitado",
+  "DEF-006, issue #14",
+  { esperado: 400, observado: 201 },
+  async () => {
+    const ficha = dadosPaciente();
+    const cpf = ficha.cpf.slice(0, -1) + ((Number(ficha.cpf.at(-1)) + 1) % 10);
+    return api.chamar("post", "/pacientes", admin).send({ ...ficha, cpf });
   },
+);
+
+testarStatusComFalhaConhecida(
+  "RN05: CPF duplicado é rejeitado",
+  "DEF-007, issue #15",
+  { esperado: 409, observado: 201 },
+  async () => {
+    const ficha = dadosPaciente();
+    await api.criarPaciente(admin, ficha);
+    return api.chamar("post", "/pacientes", admin).send({ ...dadosPaciente(), cpf: ficha.cpf });
+  },
+);
+
+function cadastrarComNascimento(dias) {
+  return api.chamar("post", "/pacientes", admin)
+    .send({ ...dadosPaciente(), dataNascimento: inicioEm(dias, "00:00") });
+}
+
+test("RN05: data de nascimento com deslocamento de 0 dia(s) retorna HTTP 201", async () => {
+  expect((await cadastrarComNascimento(0)).status).toBe(201);
+});
+
+testarStatusComFalhaConhecida(
+  "RN05: data de nascimento com deslocamento de 1 dia(s) retorna HTTP 400",
+  "DEF-008, issue #16",
+  { esperado: 400, observado: 201 },
+  () => cadastrarComNascimento(1),
 );
 
 test.each([

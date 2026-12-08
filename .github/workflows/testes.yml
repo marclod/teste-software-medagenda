@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        suite: [api, bdd, e2e, a11y]
+        suite: [api, bdd, e2e, a11y, carga]
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v7
@@ -43,6 +43,7 @@ jobs:
           } | tee ci-evidencias/ambiente.txt
 
       - name: Instalar dependências da suíte
+        if: ${{ matrix.suite != 'carga' }}
         working-directory: tests/${{ matrix.suite }}
         run: npm ci --no-audit --no-fund
 
@@ -62,8 +63,30 @@ jobs:
         shell: bash
 
       - name: Executar a suíte
+        if: ${{ matrix.suite != 'carga' }}
         working-directory: tests/${{ matrix.suite }}
         run: npm test
+
+      - name: Executar teste de carga
+        if: ${{ matrix.suite == 'carga' }}
+        working-directory: tests/carga
+        shell: bash
+        run: |
+          mkdir -p reports
+          docker run --rm --network host \
+            --user "$(id -u):$(id -g)" \
+            --env API_URL=http://127.0.0.1:3000/api \
+            --env TZ \
+            --mount "type=bind,source=/usr/share/zoneinfo/$TZ,target=/usr/share/zoneinfo/$TZ,readonly" \
+            --env K6_WEB_DASHBOARD=true \
+            --env K6_WEB_DASHBOARD_PORT=-1 \
+            --env K6_WEB_DASHBOARD_EXPORT=/reports/k6-relatorio.html \
+            --mount "type=bind,source=$PWD/carga-agenda.js,target=/testes/carga-agenda.js,readonly" \
+            --mount "type=bind,source=$PWD/reports,target=/reports" \
+            grafana/k6:2.4.0 run --summary-export=/reports/k6-resumo.json /testes/carga-agenda.js \
+            | tee reports/k6-execucao.txt
+          test -s reports/k6-relatorio.html
+          test -s reports/k6-resumo.json
 
       - name: Coletar logs do MedAgenda
         if: ${{ !cancelled() }}
