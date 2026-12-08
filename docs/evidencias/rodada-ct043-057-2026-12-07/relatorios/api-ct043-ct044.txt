@@ -1,0 +1,15 @@
+﻿MedAgenda · execução CT-043 e CT-044 · 08/12/2026 00:32:12
+API: http://localhost:3000/api · login de admin@medagenda.dev: HTTP 200
+
+CT-043 · RNF01 (esperado: 404, 404, 401, 401)
+1. GET /api/consultas/123 (id malformado)                  -> 404 {"erro":"Consulta não encontrada"}
+2. GET /api/consultas/000000000000000000000000 (inexistente) -> 404 {"erro":"Consulta não encontrada"}
+3. GET /api/perfil sem Authorization                       -> 401 {"erro":"Faça login para continuar"}
+4. GET /api/perfil com token alterado (último caractere '0' -> 'k') -> 401 {"erro":"Sessão expirada. Faça login novamente"}
+
+CT-044 · RNF02 (esperado: sem senha/hash, erro curto em português, exp - iat = 28800)
+1. POST /api/auth/login -> 200 · campos do usuário: _id, nome, email, perfil, telefone, ativo, crm, especialidade, valorConsulta, duracaoConsulta, agenda, createdAt, updatedAt · tem senha/senhaHash? não
+2. GET /api/usuarios -> 200 · 14 usuários · tem senha/senhaHash? não
+   GET /api/perfil   -> 200 · tem senha/senhaHash? não
+3. POST /api/pacientes com JSON inválido -> 400 {"erro":"JSON inválido"}
+4. token: iat = 1796700731 · exp = 1796729531 · exp - iat = 28800 segundos (8 h)

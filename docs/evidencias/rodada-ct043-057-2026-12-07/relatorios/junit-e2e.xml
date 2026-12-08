@@ -1,0 +1,202 @@
+<testsuites id="" name="" tests="44" failures="0" skipped="4" errors="0" time="46.421523">
+<testsuite name="00-login.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="4" failures="0" skipped="0" time="2.825" errors="0">
+<testcase name="login, painel, sino e logout: admin (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.947">
+</testcase>
+<testcase name="login, painel, sino e logout: secretaria (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.582">
+</testcase>
+<testcase name="login, painel, sino e logout: helena (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.679">
+</testcase>
+<testcase name="login, painel, sino e logout: luiza (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.617">
+</testcase>
+</testsuite>
+<testsuite name="01-paciente-agenda-cancela.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="0.91" errors="0">
+<testcase name="paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12)" classname="01-paciente-agenda-cancela.spec.js" time="0.91">
+</testcase>
+</testsuite>
+<testsuite name="02-recepcao-agenda-confirma.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="2" failures="0" skipped="0" time="1.753" errors="0">
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › horário livre" classname="02-recepcao-agenda-confirma.spec.js" time="0.975">
+</testcase>
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › encaixe com horário digitado" classname="02-recepcao-agenda-confirma.spec.js" time="0.778">
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="1" failures="0" skipped="1" time="0.196" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js">
+<properties>
+<property name="skip" value="Dra. Helena sem horario livre hoje (fim de semana ou fim do expediente)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="04-admin-cria-conta.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="0.924" errors="0">
+<testcase name="administrador cria uma conta de secretária e ela consegue entrar (RF02, RN01, RN03)" classname="04-admin-cria-conta.spec.js" time="0.924">
+</testcase>
+</testsuite>
+<testsuite name="05-exporta-relatorio.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-1280" tests="2" failures="0" skipped="0" time="1.576" errors="0">
+<testcase name="exportação de relatórios em PDF (RF15) › relatório de consultas (RN16)" classname="05-exporta-relatorio.spec.js" time="0.915">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--chromium-1280\attachments\relatorio-consultas-pdf-a9d30b7ca6626c295377b2ef9d48844141538f9a.pdf]]
+]]>
+</system-out>
+</testcase>
+<testcase name="exportação de relatórios em PDF (RF15) › relatório financeiro (RN17)" classname="05-exporta-relatorio.spec.js" time="0.661">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--chromium-1280\attachments\relatorio-financeiro-pdf-5701019033b6def43caf41f6c9daeb3c793e809b.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="00-login.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="4" failures="0" skipped="0" time="4.182" errors="0">
+<testcase name="login, painel, sino e logout: admin (RF01, RF10, RF11)" classname="00-login.spec.js" time="1.849">
+</testcase>
+<testcase name="login, painel, sino e logout: secretaria (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.87">
+</testcase>
+<testcase name="login, painel, sino e logout: helena (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.764">
+</testcase>
+<testcase name="login, painel, sino e logout: luiza (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.699">
+</testcase>
+</testsuite>
+<testsuite name="01-paciente-agenda-cancela.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="1" failures="0" skipped="0" time="1.113" errors="0">
+<testcase name="paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12)" classname="01-paciente-agenda-cancela.spec.js" time="1.113">
+</testcase>
+</testsuite>
+<testsuite name="02-recepcao-agenda-confirma.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="2" failures="0" skipped="0" time="2.877" errors="0">
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › horário livre" classname="02-recepcao-agenda-confirma.spec.js" time="1.233">
+</testcase>
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › encaixe com horário digitado" classname="02-recepcao-agenda-confirma.spec.js" time="1.644">
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="1" failures="0" skipped="1" time="0.479" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js">
+<properties>
+<property name="skip" value="Dra. Helena sem horario livre hoje (fim de semana ou fim do expediente)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="04-admin-cria-conta.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="1" failures="0" skipped="0" time="1.496" errors="0">
+<testcase name="administrador cria uma conta de secretária e ela consegue entrar (RF02, RN01, RN03)" classname="04-admin-cria-conta.spec.js" time="1.496">
+</testcase>
+</testsuite>
+<testsuite name="05-exporta-relatorio.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-1280" tests="2" failures="0" skipped="0" time="2.837" errors="0">
+<testcase name="exportação de relatórios em PDF (RF15) › relatório de consultas (RN16)" classname="05-exporta-relatorio.spec.js" time="1.887">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--firefox-1280\attachments\relatorio-consultas-pdf-2f4e3777ba23a829534fe40a9a4322cc6eaebbd4.pdf]]
+]]>
+</system-out>
+</testcase>
+<testcase name="exportação de relatórios em PDF (RF15) › relatório financeiro (RN17)" classname="05-exporta-relatorio.spec.js" time="0.95">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--firefox-1280\attachments\relatorio-financeiro-pdf-919d736e41ec252bbb9b7301d0be3c54cd6138d6.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="00-login.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="4" failures="0" skipped="0" time="2.217" errors="0">
+<testcase name="login, painel, sino e logout: admin (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.68">
+</testcase>
+<testcase name="login, painel, sino e logout: secretaria (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.587">
+</testcase>
+<testcase name="login, painel, sino e logout: helena (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.483">
+</testcase>
+<testcase name="login, painel, sino e logout: luiza (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.467">
+</testcase>
+</testsuite>
+<testsuite name="01-paciente-agenda-cancela.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="1" failures="0" skipped="0" time="0.714" errors="0">
+<testcase name="paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12)" classname="01-paciente-agenda-cancela.spec.js" time="0.714">
+</testcase>
+</testsuite>
+<testsuite name="02-recepcao-agenda-confirma.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="2" failures="0" skipped="0" time="1.753" errors="0">
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › horário livre" classname="02-recepcao-agenda-confirma.spec.js" time="0.895">
+</testcase>
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › encaixe com horário digitado" classname="02-recepcao-agenda-confirma.spec.js" time="0.858">
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="1" failures="0" skipped="1" time="0.185" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js">
+<properties>
+<property name="skip" value="Dra. Helena sem horario livre hoje (fim de semana ou fim do expediente)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="04-admin-cria-conta.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="1" failures="0" skipped="0" time="1.008" errors="0">
+<testcase name="administrador cria uma conta de secretária e ela consegue entrar (RF02, RN01, RN03)" classname="04-admin-cria-conta.spec.js" time="1.008">
+</testcase>
+</testsuite>
+<testsuite name="05-exporta-relatorio.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="chromium-390" tests="2" failures="0" skipped="0" time="1.477" errors="0">
+<testcase name="exportação de relatórios em PDF (RF15) › relatório de consultas (RN16)" classname="05-exporta-relatorio.spec.js" time="0.81">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--chromium-390\attachments\relatorio-consultas-pdf-ceb347f9639c7f827bad16e61afd72147fb213a9.pdf]]
+]]>
+</system-out>
+</testcase>
+<testcase name="exportação de relatórios em PDF (RF15) › relatório financeiro (RN17)" classname="05-exporta-relatorio.spec.js" time="0.667">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--chromium-390\attachments\relatorio-financeiro-pdf-23e61fbce73e6f2bcf3e7e6aaf0789be51223052.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="00-login.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="4" failures="0" skipped="0" time="4.844" errors="0">
+<testcase name="login, painel, sino e logout: admin (RF01, RF10, RF11)" classname="00-login.spec.js" time="2.196">
+</testcase>
+<testcase name="login, painel, sino e logout: secretaria (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.785">
+</testcase>
+<testcase name="login, painel, sino e logout: helena (RF01, RF10, RF11)" classname="00-login.spec.js" time="1.123">
+</testcase>
+<testcase name="login, painel, sino e logout: luiza (RF01, RF10, RF11)" classname="00-login.spec.js" time="0.74">
+</testcase>
+</testsuite>
+<testsuite name="01-paciente-agenda-cancela.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="1" failures="0" skipped="0" time="1.404" errors="0">
+<testcase name="paciente agenda e cancela uma consulta pelo portal (RF06, RF07, RN12)" classname="01-paciente-agenda-cancela.spec.js" time="1.404">
+</testcase>
+</testsuite>
+<testsuite name="02-recepcao-agenda-confirma.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="2" failures="0" skipped="0" time="3.089" errors="0">
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › horário livre" classname="02-recepcao-agenda-confirma.spec.js" time="1.36">
+</testcase>
+<testcase name="recepção agenda e confirma consulta (RF05, RF07, RN11) › encaixe com horário digitado" classname="02-recepcao-agenda-confirma.spec.js" time="1.729">
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="1" failures="0" skipped="1" time="0.42" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js">
+<properties>
+<property name="skip" value="Dra. Helena sem horario livre hoje (fim de semana ou fim do expediente)">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="04-admin-cria-conta.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="1" failures="0" skipped="0" time="1.34" errors="0">
+<testcase name="administrador cria uma conta de secretária e ela consegue entrar (RF02, RN01, RN03)" classname="04-admin-cria-conta.spec.js" time="1.34">
+</testcase>
+</testsuite>
+<testsuite name="05-exporta-relatorio.spec.js" timestamp="2026-12-08T02:01:16.670Z" hostname="firefox-390" tests="2" failures="0" skipped="0" time="2.667" errors="0">
+<testcase name="exportação de relatórios em PDF (RF15) › relatório de consultas (RN16)" classname="05-exporta-relatorio.spec.js" time="1.717">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f93fe-elatório-de-consultas-RN16--firefox-390\attachments\relatorio-consultas-pdf-940c2698a27a31c70c3fdc60c84a4fc255431de2.pdf]]
+]]>
+</system-out>
+</testcase>
+<testcase name="exportação de relatórios em PDF (RF15) › relatório financeiro (RN17)" classname="05-exporta-relatorio.spec.js" time="0.95">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\05-exporta-relatorio-expor-f18cc--relatório-financeiro-RN17--firefox-390\attachments\relatorio-financeiro-pdf-a14389d2f8a742f7787055616fabacf95c588a42.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

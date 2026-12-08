@@ -1,0 +1,38 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="10.722631">
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T03:36:57.395Z" hostname="chromium-1280" tests="1" failures="0" skipped="0" time="1.071" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js" time="1.071">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--chromium-1280\attachments\receita-pdf-c9f4d6c4ae92fa3b683dd32fc64e7f490ac4835b.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T03:36:57.395Z" hostname="firefox-1280" tests="1" failures="0" skipped="0" time="1.891" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js" time="1.891">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--firefox-1280\attachments\receita-pdf-11c09f0c92c4a2872f7aa39043a8f5bd34b30780.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T03:36:57.395Z" hostname="chromium-390" tests="1" failures="0" skipped="0" time="2.94" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js" time="2.94">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--chromium-390\attachments\receita-pdf-a5ad0a1f47ed1aa6a7523b08a310484d048e9326.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-medico-atende-receita.spec.js" timestamp="2026-12-08T03:36:57.395Z" hostname="firefox-390" tests="1" failures="0" skipped="0" time="1.844" errors="0">
+<testcase name="médico atende, registra prontuário e emite receita (RF08, RF09, RN11, RN13, RN14)" classname="03-medico-atende-receita.spec.js" time="1.844">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\03-medico-atende-receita-m-67711-a-RF08-RF09-RN11-RN13-RN14--firefox-390\attachments\receita-pdf-d1950b9d87d2ad5798e4b871d54da90aa60b129b.pdf]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
