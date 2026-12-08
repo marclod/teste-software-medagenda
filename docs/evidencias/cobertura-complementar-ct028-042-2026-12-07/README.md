@@ -77,7 +77,7 @@ Issue: [DEF-022 (#30)](https://github.com/marclod/teste-software-medagenda/issue
 
 ### CT-036
 
-**Bloqueado.** Sete testes de controle passaram. Quatro sessões fictícias receberam os registros de seus vínculos no fluxo normal. A sessão sem consultas recebeu lista vazia com e sem filtro de data. A API retornou HTTP 401 nas verificações sem sessão. A revisão estática apontou que a aplicação do vínculo autenticado à listagem do paciente fica sob uma condição adicional. A hipótese de acesso entre contas da seção C.1 permanece sem confirmação dinâmica.
+**Bloqueado.** Sete testes de controle passaram. Quatro sessões fictícias receberam os registros de seus vínculos no fluxo normal. A sessão sem consultas recebeu lista vazia com e sem filtro de data. A API retornou HTTP 401 nas verificações sem sessão. A revisão estática apontou que a aplicação do vínculo autenticado à listagem do paciente fica sob uma condição adicional. Nessa rodada, ficou pendente a verificação de acesso às consultas de outro paciente. O resultado da execução posterior está no [CT-036](../../casos-de-teste/CT-036-escopo-de-dados-por-perfil.md).
 
 [Revisão de titularidade](ct-036-revisao-titularidade.md) · [JUnit com sete verificações](relatorios/jest-api-ct036-controles.xml).
 

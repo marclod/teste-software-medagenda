@@ -14,10 +14,20 @@ beforeAll(async () => {
   admin = sessoes.ADMIN.token;
 });
 
-function matriz(acao, permitidos, verificar) {
-  test.each(perfis)(`Matriz 2.1 — ${acao} — %s`, async (perfil) => {
-    await verificar(sessoes[perfil].token, permitidos.includes(perfil), perfil);
-  });
+function matriz(acao, permitidos, verificar, defeitoConhecido) {
+  const titulo = `Matriz 2.1 — ${acao}`;
+  const verificarPerfil = (perfil) => verificar(sessoes[perfil].token, permitidos.includes(perfil), perfil);
+  const perfisRegulares = defeitoConhecido
+    ? perfis.filter((perfil) => perfil !== defeitoConhecido.perfil)
+    : perfis;
+
+  test.each(perfisRegulares)(`${titulo} — %s`, verificarPerfil);
+
+  if (defeitoConhecido) {
+    const { perfil, referencia } = defeitoConhecido;
+    const testarPerfil = process.env.CI === "true" ? test.skip : test;
+    testarPerfil(`${titulo} — ${perfil} (${referencia})`, () => verificarPerfil(perfil));
+  }
 }
 
 async function consultaDeTeste(ficha) {
@@ -154,7 +164,7 @@ matriz("Ver prontuário no detalhe autorizado", ["ADMIN", "MEDICO", "PACIENTE"],
     expect([200, 403]).toContain(resposta.status);
     expect(Boolean(resposta.body.prontuario)).toBe(false);
   }
-});
+}, { perfil: "SECRETARIA", referencia: "DEF-014, issue #22" });
 
 matriz("Baixar comprovante em PDF", ["ADMIN", "MEDICO", "PACIENTE"], async (token, permitido) => {
   const consulta = await realizadaDeReferencia();

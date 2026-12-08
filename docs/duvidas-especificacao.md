@@ -1,7 +1,7 @@
 # Dúvidas sobre a Especificação e Interpretações Adotadas
 
 - **Responsável:** Marcleidson José Fernandes de Oliveira (M)
-- **Referência:** Seção 8 do modelo oficial (*"Dúvidas sobre a especificação são normais em projetos reais: registrem a pergunta, a interpretação adotada e tragam para a aula"*) e Checklist da Segunda Entrega (Seção B).
+- **Referência:** Seção 8 do modelo oficial (*"Dúvidas sobre a especificação são normais em projetos reais: registrem a pergunta, a interpretação adotada e tragam para a aula"*).
 - **Base analisada:** Especificação de requisitos do MedAgenda (RF01–RF15, RN01–RN19, RNF01–RNF07 e Matriz de Permissões 2.1).
 
 ---

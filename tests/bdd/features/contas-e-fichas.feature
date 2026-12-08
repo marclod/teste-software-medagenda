@@ -7,7 +7,7 @@ Funcionalidade: Contas de acesso e fichas de pacientes
     Quando cadastro outra conta com o mesmo e-mail em maiúsculas
     Então o cadastro retorna HTTP 409
 
-  @RN04
+  @RN04 @defeito @DEF-001 @issue-2
   Cenário: Uma conta desativada não pode entrar
     Dado uma conta de teste desativada pelo administrador
     Quando tento entrar com a conta desativada

@@ -108,23 +108,24 @@ Somente dados fictícios. Nunca cadastrar dados reais de pessoas.
 
 ## Como executar os testes
 
-Os comandos abaixo são os previstos para a suíte da Segunda Entrega e devem ser executados **a partir da raiz do repositório** (depois de iniciar o MedAgenda, use `cd ..` para sair de `medagenda/`). As pastas de teste com Node.js terão seus próprios arquivos `package.json` quando forem implementadas.
+Rode os comandos **a partir da raiz do repositório** com o MedAgenda em execução. Se estiver dentro de `medagenda/`, volte com `cd ..`. As suítes de Node.js usam os arquivos `package-lock.json` de suas próprias pastas.
 
 ```bash
-# API, permissões e PDFs
-npm ci --prefix tests/api && npm test --prefix tests/api
+# API, permissões e PDFs com a seleção do CI
+npm ci --prefix tests/api && CI=true npm test --prefix tests/api
 
-# E2E (Chromium e Firefox); acessibilidade será integrada ao Playwright
-npm ci --prefix tests/e2e && npx --prefix tests/e2e playwright test
+# E2E e acessibilidade (Chromium e Firefox, com os navegadores do Playwright instalados)
+npm ci --prefix tests/e2e && npm test --prefix tests/e2e
+npm ci --prefix tests/a11y && npm test --prefix tests/a11y
 
-# BDD
-npm ci --prefix tests/bdd && npm test --prefix tests/bdd
+# BDD com a seleção do CI
+npm ci --prefix tests/bdd && CI=true npm test --prefix tests/bdd
 
 # Desempenho (50 usuários, p95 < 800 ms, erros < 1%)
-k6 run tests/carga/horarios-e-agenda.js
+k6 run tests/carga/carga-agenda.js
 ```
 
-Os testes de acessibilidade planejados em `tests/a11y/` serão integrados à configuração do Playwright na Segunda Entrega. Até essa integração, o comando de E2E não garante, por si só, que os testes dessa pasta sejam descobertos.
+O E2E e a acessibilidade têm suítes Playwright próprias. O [guia de automação](docs/automacao-medagenda.md) descreve os relatórios e as falhas conhecidas.
 
 Regras da suíte:
 
@@ -135,7 +136,7 @@ Regras da suíte:
 
 ## Pipeline (GitHub Actions)
 
-Quando implementado, a cada push o workflow `.github/workflows/testes.yml` deverá:
+A cada push, o GitHub Actions executa o workflow `.github/workflows/testes.yml`.
 
 1. subir o sistema com `docker compose -f medagenda/docker-compose.yml up --build -d`;
 2. aguardar `http://localhost:3000/api/saude` responder;

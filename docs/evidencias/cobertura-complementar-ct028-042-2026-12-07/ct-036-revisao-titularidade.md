@@ -1,8 +1,8 @@
 # CT-036 — Revisão de titularidade e testes de controle
 
 Execução em 07/12/2026 às 15h54 (America/Sao_Paulo), com massa fictícia no
-Docker isolado do MedAgenda. Especificação de referência: Matriz de permissões 2.1,
-RNF02 e hipótese de isolamento da seção C.1 da checklist.
+Docker isolado do MedAgenda. A Matriz de Permissões 2.1 e o RNF02
+orientam a verificação de acesso às consultas conforme o perfil e o vínculo do paciente.
 
 ## Testes de controle
 
