@@ -1,0 +1,151 @@
+{
+    "metrics": {
+        "iteration_duration": {
+            "p(90)": 1012.3143,
+            "p(95)": 1014.01116,
+            "avg": 1009.1957245796627,
+            "min": 1005.4171,
+            "med": 1008.5162,
+            "max": 1035.2017
+        },
+        "checks": {
+            "passes": 7494,
+            "fails": 0,
+            "value": 1
+        },
+        "iterations": {
+            "count": 3747,
+            "rate": 41.18370207494933
+        },
+        "http_reqs": {
+            "count": 7497,
+            "rate": 82.40037749023088
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 7497,
+            "thresholds": {
+                "rate<0.01": false
+            },
+            "value": 0
+        },
+        "http_req_blocked": {
+            "med": 0,
+            "max": 11.0203,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.004542550353474723,
+            "min": 0
+        },
+        "http_req_connecting": {
+            "avg": 0.002331625983726824,
+            "min": 0,
+            "med": 0,
+            "max": 0.7608,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "vus_max": {
+            "value": 50,
+            "min": 50,
+            "max": 50
+        },
+        "http_req_tls_handshaking": {
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_waiting": {
+            "max": 74.2734,
+            "p(90)": 5.89794,
+            "p(95)": 6.85018,
+            "avg": 4.117413005202065,
+            "min": 1.4194,
+            "med": 3.7218
+        },
+        "http_req_receiving": {
+            "p(95)": 0.9452200000000001,
+            "avg": 0.28564741896758683,
+            "min": 0,
+            "med": 0,
+            "max": 1.6469,
+            "p(90)": 0.8418600000000008
+        },
+        "http_req_sending": {
+            "p(95)": 0,
+            "avg": 0.002804761904761905,
+            "min": 0,
+            "med": 0,
+            "max": 1.5134,
+            "p(90)": 0
+        },
+        "vus": {
+            "value": 2,
+            "min": 2,
+            "max": 50
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 7.13522,
+            "avg": 4.405865186074423,
+            "min": 1.4194,
+            "med": 4.061,
+            "max": 74.5475,
+            "p(90)": 6.14784
+        },
+        "data_sent": {
+            "rate": 32131.530953543534,
+            "count": 2923410
+        },
+        "http_req_duration": {
+            "avg": 4.405865186074423,
+            "min": 1.4194,
+            "med": 4.061,
+            "max": 74.5475,
+            "p(90)": 6.14784,
+            "p(95)": 7.13522,
+            "thresholds": {
+                "p(95)<800": false
+            }
+        },
+        "data_received": {
+            "count": 19900252,
+            "rate": 218725.927297682
+        }
+    },
+    "setup_data": {
+        "dia": "2026-12-08",
+        "hoje": "2026-12-07",
+        "medica": {
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YjE3MWI0ODBlZTVkNWU0YmE1ZjJlMGUiLCJwZXJmaWwiOiJNRURJQ08iLCJub21lIjoiRHJhLiBIZWxlbmEgQ29zdGEiLCJwYWNpZW50ZSI6bnVsbCwiaWF0IjoxNzk2Njc3NDQyLCJleHAiOjE3OTY3MDYyNDJ9.B27_D72KKFXVejTn-3qqwHAt_WxTDL1bqATb0wU-lnM"
+        },
+        "medicoId": "6b171b480ee5d5e4ba5f2e0e",
+        "recepcao": {
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YjE3MWI0ODBlZTVkNWU0YmE1ZjJlMTQiLCJwZXJmaWwiOiJTRUNSRVRBUklBIiwibm9tZSI6IkpvYW5hIExpbWEiLCJwYWNpZW50ZSI6bnVsbCwiaWF0IjoxNzk2Njc3NDQyLCJleHAiOjE3OTY3MDYyNDJ9._RwYqjL9q0u7LaHO9m-IM098GecTiNT-YUfNIL3duRQ"
+        }
+    },
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "horarios: status 200": {
+                "fails": 0,
+                "name": "horarios: status 200",
+                "path": "::horarios: status 200",
+                "id": "a286e27382b5bd5d9838f7aa1e5e05a4",
+                "passes": 3747
+            },
+            "agenda: status 200": {
+                "id": "0d475cca8b34b9491126c618a3891037",
+                "passes": 3747,
+                "fails": 0,
+                "name": "agenda: status 200",
+                "path": "::agenda: status 200"
+            }
+        },
+        "name": ""
+    }
+}

@@ -1,0 +1,150 @@
+<testsuites id="" name="" tests="16" failures="0" skipped="0" errors="0" time="24.368">
+<testsuite name="acessibilidade.spec.js" timestamp="2026-12-08T02:08:23.454Z" hostname="chromium-1280" tests="4" failures="0" skipped="0" time="3.947" errors="0">
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › tela de login" classname="acessibilidade.spec.js" time="0.738">
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de agendar consulta" classname="acessibilidade.spec.js" time="1.274">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-ac530-te-tela-de-agendar-consulta-chromium-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de notificações" classname="acessibilidade.spec.js" time="0.983">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-84dd4-ciente-tela-de-notificações-chromium-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela do assistente virtual" classname="acessibilidade.spec.js" time="0.952">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-6ab27--tela-do-assistente-virtual-chromium-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="acessibilidade.spec.js" timestamp="2026-12-08T02:08:23.454Z" hostname="firefox-1280" tests="4" failures="0" skipped="0" time="6.123" errors="0">
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › tela de login" classname="acessibilidade.spec.js" time="1.783">
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de agendar consulta" classname="acessibilidade.spec.js" time="1.464">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-ac530-te-tela-de-agendar-consulta-firefox-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de notificações" classname="acessibilidade.spec.js" time="1.439">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-84dd4-ciente-tela-de-notificações-firefox-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela do assistente virtual" classname="acessibilidade.spec.js" time="1.437">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-6ab27--tela-do-assistente-virtual-firefox-1280\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="acessibilidade.spec.js" timestamp="2026-12-08T02:08:23.454Z" hostname="chromium-390" tests="4" failures="0" skipped="0" time="4.322" errors="0">
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › tela de login" classname="acessibilidade.spec.js" time="0.719">
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de agendar consulta" classname="acessibilidade.spec.js" time="1.394">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-ac530-te-tela-de-agendar-consulta-chromium-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de notificações" classname="acessibilidade.spec.js" time="1.22">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-84dd4-ciente-tela-de-notificações-chromium-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela do assistente virtual" classname="acessibilidade.spec.js" time="0.989">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-6ab27--tela-do-assistente-virtual-chromium-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="acessibilidade.spec.js" timestamp="2026-12-08T02:08:23.454Z" hostname="firefox-390" tests="4" failures="0" skipped="0" time="6.523" errors="0">
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › tela de login" classname="acessibilidade.spec.js" time="1.883">
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de agendar consulta" classname="acessibilidade.spec.js" time="1.602">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-ac530-te-tela-de-agendar-consulta-firefox-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela de notificações" classname="acessibilidade.spec.js" time="1.57">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-84dd4-ciente-tela-de-notificações-firefox-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="acessibilidade WCAG 2.1 AA (RNF04) › telas do paciente › tela do assistente virtual" classname="acessibilidade.spec.js" time="1.468">
+<properties>
+<property name="fail" value="DEF-031: botão do sino sem nome acessível">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|resultados\acessibilidade-acessibilid-6ab27--tela-do-assistente-virtual-firefox-390\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
