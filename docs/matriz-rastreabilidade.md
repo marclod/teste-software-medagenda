@@ -8,10 +8,10 @@
 
 | Indicador | Quantidade | Percentual |
 |---|---:|---:|
-| **Casos de teste projetados (`CT-001` a `CT-061`)** | 61 | 100,0% |
-| **Casos executados** | 61 | 100,0% |
-| **Aprovados (Passou)** | 24 | 39,3% |
-| **Reprovados (Falhou)** | 37 | 60,7% |
+| **Casos de teste projetados (`CT-001` a `CT-062`)** | 62 | 100,0% |
+| **Casos executados** | 62 | 100,0% |
+| **Aprovados (Passou)** | 24 | 38,7% |
+| **Reprovados (Falhou)** | 38 | 61,3% |
 | **Bloqueados / Pendentes** | 0 | 0,0% |
 | **Sessões exploratórias executadas** | 2 (`SE-01`, `SE-02`) | 100,0% |
 | **Defeitos confirmados em aberto (`DEF-001` a `DEF-035`)** | 35 | — |
@@ -36,7 +36,7 @@
 | **RF12** | Lembretes automáticos de consultas nas próximas 24 horas | [CT-023](casos-de-teste/CT-023-rn15-lembrete-24h-consulta-cancelada.md) | Falhou | [DEF-028](https://github.com/marclod/teste-software-medagenda/issues/39) |
 | **RF13** | Assistente virtual (consultas, horários, médicos, documentos) | [CT-025](casos-de-teste/CT-025-rn18-assistente-urgencia-samu.md), [CT-026](casos-de-teste/CT-026-rn18-assistente-proxima-consulta-diagnostico.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md), [CT-059](casos-de-teste/CT-059-rf13-limite-tamanho-mensagem-chat.md), [SE-01](exploratorios/sessao-01-assistente-virtual.md) | Falhou | [DEF-003](https://github.com/marclod/teste-software-medagenda/issues/10), [DEF-030](https://github.com/marclod/teste-software-medagenda/issues/41) |
 | **RF14** | Consultar e alterar próprios dados e senha em Meu perfil | [CT-005](casos-de-teste/CT-005-rn03-rn04-troca-senha-autodesativacao.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md) | Falhou | [DEF-005](https://github.com/marclod/teste-software-medagenda/issues/13), [DEF-022](https://github.com/marclod/teste-software-medagenda/issues/30), [DEF-035](https://github.com/marclod/teste-software-medagenda/issues/59) |
-| **RF15** | Relatório de consultas e relatório financeiro (tela e PDF) | [CT-027](casos-de-teste/CT-027-rn19-fuso-brasilia-valores-reais.md), [CT-034](casos-de-teste/CT-034-permissoes-relatorios.md), [CT-038](casos-de-teste/CT-038-rn16-periodo-taxas-relatorio-consultas.md), [CT-039](casos-de-teste/CT-039-rn17-receita-relatorio-financeiro.md), [CT-040](casos-de-teste/CT-040-rn17-limite-periodo-financeiro.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-060](casos-de-teste/CT-060-rn16-relatorio-unico-dia.md), [CT-061](casos-de-teste/CT-061-rn17-consulta-cancelada-no-financeiro.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | Falhou | [DEF-015](https://github.com/marclod/teste-software-medagenda/issues/23), [DEF-016](https://github.com/marclod/teste-software-medagenda/issues/24), [DEF-017](https://github.com/marclod/teste-software-medagenda/issues/25), [DEF-018](https://github.com/marclod/teste-software-medagenda/issues/26), [DEF-019](https://github.com/marclod/teste-software-medagenda/issues/27), [DEF-027](https://github.com/marclod/teste-software-medagenda/issues/38) |
+| **RF15** | Relatório de consultas e relatório financeiro (tela e PDF) | [CT-027](casos-de-teste/CT-027-rn19-fuso-brasilia-valores-reais.md), [CT-034](casos-de-teste/CT-034-permissoes-relatorios.md), [CT-038](casos-de-teste/CT-038-rn16-periodo-taxas-relatorio-consultas.md), [CT-039](casos-de-teste/CT-039-rn17-receita-relatorio-financeiro.md), [CT-040](casos-de-teste/CT-040-rn17-limite-periodo-financeiro.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-060](casos-de-teste/CT-060-rn16-relatorio-unico-dia.md), [CT-061](casos-de-teste/CT-061-rn17-consulta-cancelada-no-financeiro.md), [CT-062](casos-de-teste/CT-062-rn17-consulta-confirmada-no-financeiro.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | Falhou | [DEF-015](https://github.com/marclod/teste-software-medagenda/issues/23), [DEF-016](https://github.com/marclod/teste-software-medagenda/issues/24), [DEF-017](https://github.com/marclod/teste-software-medagenda/issues/25), [DEF-018](https://github.com/marclod/teste-software-medagenda/issues/26), [DEF-019](https://github.com/marclod/teste-software-medagenda/issues/27), [DEF-027](https://github.com/marclod/teste-software-medagenda/issues/38) |
 
 ---
 
@@ -60,7 +60,7 @@
 | **RN14** | Disponibilidade e conteúdo dos PDFs (clínica, paciente, CRM, data, valor) | [CT-033](casos-de-teste/CT-033-permissoes-documentos-pdf.md), [CT-037](casos-de-teste/CT-037-rn14-conteudo-documentos-pdf.md), [CT-053](casos-de-teste/CT-053-rf08-rf09-e2e-medico-atende-receita.md) | **Passou** | — |
 | **RN15** | Notificações por evento, lembrete 24h só p/ ativas, marcar todas como lidas | [CT-023](casos-de-teste/CT-023-rn15-lembrete-24h-consulta-cancelada.md), [CT-024](casos-de-teste/CT-024-rn15-notificacoes-marcar-todas-lidas.md) | **Falhou** | [DEF-028](https://github.com/marclod/teste-software-medagenda/issues/39), [DEF-029](https://github.com/marclod/teste-software-medagenda/issues/40) |
 | **RN16** | Relatório de consultas: período inclusivo, totais, taxa de faltas e cancel. | [CT-038](casos-de-teste/CT-038-rn16-periodo-taxas-relatorio-consultas.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-060](casos-de-teste/CT-060-rn16-relatorio-unico-dia.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | **Falhou** | [DEF-015](https://github.com/marclod/teste-software-medagenda/issues/23), [DEF-016](https://github.com/marclod/teste-software-medagenda/issues/24) |
-| **RN17** | Financeiro: só realizadas, PDF igual à tela, período máximo de 1 ano | [CT-039](casos-de-teste/CT-039-rn17-receita-relatorio-financeiro.md), [CT-040](casos-de-teste/CT-040-rn17-limite-periodo-financeiro.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-061](casos-de-teste/CT-061-rn17-consulta-cancelada-no-financeiro.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | **Falhou** | [DEF-017](https://github.com/marclod/teste-software-medagenda/issues/25), [DEF-018](https://github.com/marclod/teste-software-medagenda/issues/26) |
+| **RN17** | Financeiro: só realizadas, PDF igual à tela, período máximo de 1 ano | [CT-039](casos-de-teste/CT-039-rn17-receita-relatorio-financeiro.md), [CT-040](casos-de-teste/CT-040-rn17-limite-periodo-financeiro.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-061](casos-de-teste/CT-061-rn17-consulta-cancelada-no-financeiro.md), [CT-062](casos-de-teste/CT-062-rn17-consulta-confirmada-no-financeiro.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | **Falhou** | [DEF-017](https://github.com/marclod/teste-software-medagenda/issues/25), [DEF-018](https://github.com/marclod/teste-software-medagenda/issues/26) |
 | **RN18** | Assistente: urgência SAMU 192 (case/acento-insensível), próxima consulta, sem diagnóstico | [CT-025](casos-de-teste/CT-025-rn18-assistente-urgencia-samu.md), [CT-026](casos-de-teste/CT-026-rn18-assistente-proxima-consulta-diagnostico.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md), [CT-058](casos-de-teste/CT-058-rn18-urgencia-fraseamento-natural.md), [SE-01](exploratorios/sessao-01-assistente-virtual.md) | **Falhou** | [DEF-003](https://github.com/marclod/teste-software-medagenda/issues/10), [DEF-030](https://github.com/marclod/teste-software-medagenda/issues/41) |
 | **RN19** | Horário de Brasília (`dd/mm/aaaa hh:mm`) e valores em `R$ 200,00` | [CT-027](casos-de-teste/CT-027-rn19-fuso-brasilia-valores-reais.md), [CT-049](casos-de-teste/CT-049-rnf06-duplo-clique-recarregar.md) *(achado colateral)*, [CT-051](casos-de-teste/CT-051-rf06-rf07-e2e-paciente-agenda-cancela.md) | **Falhou** | [DEF-027](https://github.com/marclod/teste-software-medagenda/issues/38), [DEF-033](https://github.com/marclod/teste-software-medagenda/issues/57) |
 
@@ -112,8 +112,8 @@
 | Regras de negócio (`CT-001`–`CT-027`) | 27 | 27 | 6 | 21 | 22,2% |
 | Permissões 2.1, PDFs, relatórios, RF03/RF04 (`CT-028`–`CT-042`) | 15 | 15 | 5 | 10 | 33,3% |
 | Requisitos não funcionais e fluxos E2E (`CT-043`–`CT-057`) | 15 | 15 | 12 | 3 | 80,0% |
-| Derivados das sessões exploratórias (`CT-058`–`CT-061`) | 4 | 4 | 1 | 3 | 25,0% |
-| **Total geral** | **61** | **61** | **24** | **37** | **39,3%** |
+| Derivados das sessões exploratórias (`CT-058`–`CT-062`) | 5 | 5 | 1 | 4 | 20,0% |
+| **Total geral** | **62** | **62** | **24** | **38** | **38,7%** |
 
 ### 5.3 Total e porcentagem de cobertura de requisitos (Seção 2.4)
 
@@ -130,7 +130,7 @@
 
 | Perfil | Casos exercitados | Principais aprovações | Principais falhas / riscos afetados |
 |---|---:|---|---|
-| **Administrador** | 34 | Gestão de contas API (`CT-002`–`004`, `CT-054`), cadastro médico (`CT-009`), PDFs (`CT-033`, `CT-037`), relatórios E2E (`CT-055`) | Relatórios RN16/RN17/RN19 (`DEF-015`–`018`, `DEF-027`), estados finais RN11 (`DEF-024`), retorno RN10 (`DEF-004`), RN07 (`DEF-009`–`011`) |
+| **Administrador** | 35 | Gestão de contas API (`CT-002`–`004`, `CT-054`), cadastro médico (`CT-009`), PDFs (`CT-033`, `CT-037`), relatórios E2E (`CT-055`) | Relatórios RN16/RN17/RN19 (`DEF-015`–`018`, `DEF-027`), estados finais RN11 (`DEF-024`), retorno RN10 (`DEF-004`), RN07 (`DEF-009`–`011`) |
 | **Secretária (Recepção)** | 26 | Fluxo E2E agenda+confirma (`CT-052`), fichas 2.1 (`CT-029`), horários (`CT-042`), k6 (`CT-045`) | Prontuário exposto na API (`DEF-014` Crítica), CPF/nascimento RN05 (`DEF-006`–`008`), busca CPF (`DEF-020`), aba Financeiro/criar conta na UI (`DEF-019`, `DEF-021`), fuso na listagem (`DEF-033`), conta inativa (`DEF-001`), senha fraca (`DEF-005`) |
 | **Médico** | 21 | Ciclo válido RN11 (`CT-017`), E2E atende+receita (`CT-053`), PDFs (`CT-033`, `CT-037`), filtro relatório próprio (`CT-034`) | Prontuário por outro médico (`DEF-002` Crítica), iniciar fora do dia (`DEF-025`), atestado `-1` (`DEF-026`), campo valor editável na UI (`DEF-022`), aba Financeiro na UI (`DEF-019`) |
 | **Paciente** | 25 | Fluxo E2E agenda+cancela (`CT-051`), teclado (`CT-047`), compatibilidade (`CT-048`), duplo clique (`CT-049`), login/painel (`CT-056`) | Vazamento `?pacienteId=` (`DEF-032` Crítica), SAMU 192 maiúsculas/acento (`DEF-003` Crítica), antecedência `< 2h` (`DEF-012`), limite 3 confirmadas (`DEF-013`), cancelar `< 24h` (`DEF-023`), lembrete cancelada (`DEF-028`), marcar 10 lidas (`DEF-029`), próxima consulta (`DEF-030`), sino a11y (`DEF-031`), Meu perfil (`DEF-035`) |
@@ -157,7 +157,7 @@
 | **DEF-014** | [#22](https://github.com/marclod/teste-software-medagenda/issues/22) | 2.1 / RNF02 | **Crítica** | Alta | CT-032 | Resposta de consulta realizada inclui prontuário no perfil de recepção |
 | **DEF-015** | [#23](https://github.com/marclod/teste-software-medagenda/issues/23) | RN16 | Alta | Alta | CT-038 | Relatório de consultas omite o dia final ao filtrar período |
 | **DEF-016** | [#24](https://github.com/marclod/teste-software-medagenda/issues/24) | RN16 | Média | Média | CT-038 | Taxa de faltas usa o total de consultas em vez de realizadas + faltas |
-| **DEF-017** | [#25](https://github.com/marclod/teste-software-medagenda/issues/25) | RN17 | Alta | Alta | CT-039 | Consulta agendada (e cancelada) entra no relatório financeiro |
+| **DEF-017** | [#25](https://github.com/marclod/teste-software-medagenda/issues/25) | RN17 | Alta | Alta | CT-039, CT-061, CT-062 | Consultas Agendada, Cancelada e Confirmada entram no relatório financeiro |
 | **DEF-018** | [#26](https://github.com/marclod/teste-software-medagenda/issues/26) | RN17 | Média | Média | CT-040 | Relatório financeiro aceita 366 dias |
 | **DEF-019** | [#27](https://github.com/marclod/teste-software-medagenda/issues/27) | 2.1 | Média | Média | CT-034 | Aba Financeiro aparece para recepção e médico em Relatórios |
 | **DEF-020** | [#28](https://github.com/marclod/teste-software-medagenda/issues/28) | RF03 | Média | Média | CT-041 | Busca de pacientes não encontra ficha ao informar CPF completo |
