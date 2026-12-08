@@ -9,7 +9,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | CT-001 a CT-027 | Marcleidson | Regras de negócio (RN01–RN13, RN15, RN18, RN19) | 27 |
 | CT-028 a CT-042 | Severino | Matriz 2.1, dono do recurso, PDFs (RN14), relatórios (RN16, RN17), RF03, RF04 | 15 |
 | CT-043 a CT-057 | Caio | RNF01–RNF07 e fluxos de interface | 15 |
-| CT-058 a CT-065 | Marcleidson + Caio | Reservados para as sessões exploratórias | — |
+| CT-058 a CT-061 | Marcleidson | Derivados das sessões exploratórias `SE-01` e `SE-02` | 4 |
 
 ## Marcleidson · CT-001 a CT-027
 
@@ -82,6 +82,15 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-055](CT-055-rf15-e2e-exporta-relatorio.md) | RF15 | E2E 5: exportação de relatório | — | UI |
 | [CT-056](CT-056-rf01-rf10-rf11-login-painel-sino.md) | RF01/RF10/RF11 | Login e logout, painel de cada perfil e sino de não lidas | PE | UI |
 | [CT-057](CT-057-rf13-rf14-assistente-meu-perfil.md) | RF13/RF14 | Assistente pela interface e Meu perfil | PE | UI |
+
+## Casos derivados das sessões exploratórias · CT-058 a CT-061
+
+| ID | Req. | Título | Técnica | Canal |
+| --- | --- | --- | --- | --- |
+| [CT-058](CT-058-rn18-urgencia-fraseamento-natural.md) | RN18 | Urgência com adjetivo intercalado (`dor forte no peito`) ou coloquial (`falta d ar`) | SE | API |
+| [CT-059](CT-059-rf13-limite-tamanho-mensagem-chat.md) | RF13/RNF01 | Limites de tamanho da mensagem no chat (`0`, `1`, `500`, `501` chars) e histórico | VL | API |
+| [CT-060](CT-060-rn16-relatorio-unico-dia.md) | RN16/RF15 | Relatório de consultas com período de 1 único dia (`inicio == fim`) | VL | API |
+| [CT-061](CT-061-rn17-consulta-cancelada-no-financeiro.md) | RN17/RF15 | Consulta `CANCELADA` não deve compor receita nem atendimentos no financeiro | PE | API |
 
 ## Cobertura
 
