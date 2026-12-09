@@ -7,7 +7,7 @@
 | Título | Verificar as permissões de gestão de contas nos quatro perfis. |
 | Técnica | Tabela de decisão por perfil autenticado e operação. |
 | Pré-condições | MedAgenda local com seed aplicado. Uma sessão separada para cada perfil: administrador, secretária, médico e paciente. Use contas de teste distintas das contas usadas para entrar. Para criar uma conta de paciente, tenha uma ficha fictícia sem conta vinculada. |
-| Passos e entrada | Execute a tabela abaixo pela interface e pela API, com dados válidos e fictícios. |
+| Passos / entrada | Execute a tabela abaixo pela interface e pela API, com dados válidos e fictícios. |
 | Resultado esperado | Somente o administrador pode criar, editar, desativar, reativar e redefinir a senha das contas. As demais sessões não têm acesso à gestão de contas na interface. Na API, a operação deve retornar HTTP `403` e preservar os dados da conta. |
 | Resultado obtido | O administrador criou contas de médico e paciente e redefiniu a senha de uma conta fictícia. A recepção recebeu na interface uma opção de criação de conta, apesar da restrição da matriz. A opção ficou visível na execução e no reteste. Resultado da interface, com evidência da opção exibida. |
 | Situação | **Falhou** |

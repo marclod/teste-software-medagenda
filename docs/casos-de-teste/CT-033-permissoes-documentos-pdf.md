@@ -7,7 +7,7 @@
 | Título | Baixar documentos de consulta por perfil |
 | Técnica | Tabela de decisão |
 | Pré-condições | Consulta agendada com comprovante e consulta realizada com prescrição e atestado fictícios. Separe sessões dos quatro perfis e use vínculos autorizados. |
-| Passos e entrada | Em cada sessão, confira os botões de documentos disponíveis e faça o download no canal previsto. Confirme o tipo PDF e o título. Repita pela API usando os testes de permissões e de conteúdo como referência. |
+| Passos / entrada | Em cada sessão, confira os botões de documentos disponíveis e faça o download no canal previsto. Confirme o tipo PDF e o título. Repita pela API usando os testes de permissões e de conteúdo como referência. |
 | Resultado esperado | Administrador pode baixar os documentos disponíveis. Secretária não baixa. Médico e paciente baixam somente documentos das próprias consultas. Comprovante está disponível para qualquer consulta autorizada. Receita e atestado exigem consulta realizada e dados correspondentes. |
 | Resultado obtido | Administrador, médico e paciente baixaram receita e atestado esperados em consultas dentro do próprio escopo de cada sessão, pela interface e pela API. A API retornou HTTP 403 para a recepção e a interface não ofereceu os PDFs a esse perfil. O comprovante já havia passado na rodada anterior. Os downloads foram conferidos pelo tipo de conteúdo e pela assinatura PDF. |
 | Situação | **Passou** |

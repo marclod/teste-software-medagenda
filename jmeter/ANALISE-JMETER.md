@@ -84,7 +84,7 @@
 ## 5. Análise Final e Recomendações para a Equipe de Desenvolvimento
 
 1. **Qual a capacidade da API?**  
-   No ambiente testado (Ryzen 5 5600G, 32 GB RAM, Windows 11), a API atendeu ao RNF03 (`p95 < 800 ms` e erros `< 1%`) com **50 usuários** no teste de carga (`p95 = 7–8 ms`) e sustentou as duas rotas do RNF03 abaixo de `800 ms` até **800 usuários** (`p95 = 730,8 ms` em horários livres e `664,0 ms` em agenda do dia). Contudo, considerando o sistema completo (incluindo login e p95 geral), a **capacidade confortável é de 400 usuários simultâneos**: a partir de 600 usuários o login já ultrapassa 9 segundos e em 800 usuários o p95 geral chega a `949,2 ms`, com desaceleração clara da vazão (`271,7 → 308,1 req/s`, ganho de apenas `+13%` para `+33%` mais usuários — sinal de saturação).
+   Pelo critério do RNF03 (p95 de horários livres e agenda do dia abaixo de 800 ms e erros abaixo de 1%), a capacidade foi de 800 usuários, o maior degrau testado (730,8 ms e 664,0 ms). Mas o login já passa de 5 s a partir de 600 usuários, então para o sistema inteiro o grupo considera 400 usuários o limite confortável.
 
 2. **Qual o ponto de ruptura?**  
    Aplicando o critério de ruptura definido no plano (`erros > 5%` ou `p95 > 5 s`):
