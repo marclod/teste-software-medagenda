@@ -109,12 +109,12 @@
 
 Considera os casos em que cada perfil atua; um caso multiperfil conta em cada perfil exercitado.
 
-| Perfil | Casos exercitados | Principais aprovações | Principais falhas / riscos afetados |
+| Perfil | Casos exercitados | Principais aprovações | Principais falhas encontradas |
 |---|---:|---|---|
-| Administrador | 35 | Gestão de contas API (CT-002–004, CT-054), cadastro médico (CT-009), PDFs (CT-033, CT-037), relatórios E2E (CT-055) | Relatórios RN16/RN17/RN19 (DEF-015–018, DEF-027), estados finais RN11 (DEF-024), retorno RN10 (DEF-004), RN07 (DEF-009–011) |
-| Secretária (Recepção) | 26 | Fluxo E2E agenda+confirma (CT-052), fichas 2.1 (CT-029), horários (CT-042), k6 (CT-045) | Prontuário exposto na API (DEF-014 Crítica), CPF/nascimento RN05 (DEF-006–008), busca CPF (DEF-020), aba Financeiro/criar conta na UI (DEF-019, DEF-021), fuso na listagem (DEF-033), conta inativa (DEF-001), senha fraca (DEF-005) |
-| Médico | 21 | Ciclo válido RN11 (CT-017), E2E atende+receita (CT-053), PDFs (CT-033, CT-037), filtro relatório próprio (CT-034) | Prontuário por outro médico (DEF-002 Crítica), iniciar fora do dia (DEF-025), atestado `-1` (DEF-026), campo valor editável na UI (DEF-022), aba Financeiro na UI (DEF-019) |
-| Paciente | 25 | Fluxo E2E agenda+cancela (CT-051), teclado (CT-047), compatibilidade (CT-048), duplo clique (CT-049), login/painel (CT-056) | Vazamento `?pacienteId=` (DEF-032 Crítica), SAMU 192 maiúsculas/acento (DEF-003 Crítica), antecedência `< 2h` (DEF-012), limite 3 confirmadas (DEF-013), cancelar `< 24h` (DEF-023), lembrete cancelada (DEF-028), marcar 10 lidas (DEF-029), próxima consulta (DEF-030), sino a11y (DEF-031), Meu perfil (DEF-035) |
+| Administrador | 35 | Gestão de contas pela API, cadastro de médicos, geração de PDFs e exportação de relatórios pelo fluxo E2E. | Divergências nos relatórios de consultas e financeiro (RN16, RN17 e RN19), cancelamento em estados finais da RN11, retorno gratuito sem consulta anterior e regras de agenda da RN07. |
+| Secretária (Recepção) | 26 | Fluxo E2E de agendamento e confirmação, permissões de fichas, consulta de horários livres e teste de desempenho. | Prontuário exposto na resposta da API (defeito crítico), aceitação de CPF inválido e data de nascimento futura, busca por CPF sem resultado, abas indevidas na interface, horário em UTC na listagem, login de conta inativa e troca para senha fraca. |
+| Médico | 21 | Ciclo válido de atendimento, fluxo E2E com emissão de receita, download de PDFs e filtro do próprio relatório. | Registro de prontuário por outro médico (defeito crítico), início de atendimento fora do dia, atestado com dias negativos, campo de valor editável em Meu perfil e aba Financeiro visível na interface. |
+| Paciente | 25 | Fluxo E2E de agendamento e cancelamento, navegação só por teclado, compatibilidade entre navegadores e telas, proteção contra duplo clique e painel inicial. | Vazamento de consultas de outros pacientes via `?pacienteId=` e falha na orientação do SAMU 192 em maiúsculas ou sem acento (ambos críticos), agendamento com menos de 2h, limite de 3 consultas ignorando confirmadas, cancelamento com menos de 24h, lembrete em consulta cancelada, marcação de lidas limitada a 10, próxima consulta invertida, sino sem nome acessível e erro de exibição em Meu perfil. |
 
 ### 5.3 Total e porcentagem de cobertura de requisitos (seção 2.4)
 
@@ -134,10 +134,10 @@ Considera os casos em que cada perfil atua; um caso multiperfil conta em cada pe
 | DEF-001 | [#2](https://github.com/marclod/teste-software-medagenda/issues/2) | RN04 | Alta | Alta | CT-001 | Conta desativada entra pela tela de login e API |
 | DEF-002 | [#7](https://github.com/marclod/teste-software-medagenda/issues/7) | RN13 / 2.1 | Crítica | Alta | CT-021 | Outro médico registra prontuário em consulta de terceiro via API |
 | DEF-003 | [#10](https://github.com/marclod/teste-software-medagenda/issues/10) | RN18 | Crítica | Alta | CT-025 | Assistente não orienta SAMU (192) para urgência em MAIÚSCULAS, com ou sem acento |
-| DEF-004 | [#12](https://github.com/marclod/teste-software-medagenda/issues/12) | RN10 | Crítica | Alta | CT-015, CT-016 | Retorno gratuito (`R$ 0,00`) aceito sem consulta realizada anterior |
+| DEF-004 | [#12](https://github.com/marclod/teste-software-medagenda/issues/12) | RN10 | Crítica | Alta | CT-015, CT-016 | Retorno gratuito (R$ 0,00) aceito sem consulta realizada anterior |
 | DEF-005 | [#13](https://github.com/marclod/teste-software-medagenda/issues/13) | RN03 | Alta | Alta | CT-005 | Troca da própria senha aceita senha fraca |
 | DEF-006 | [#14](https://github.com/marclod/teste-software-medagenda/issues/14) | RN05 | Alta | Alta | CT-007 | Cadastro de paciente aceita CPF com dígito verificador inválido |
-| DEF-007 | [#15](https://github.com/marclod/teste-software-medagenda/issues/15) | RN05 | Alta | Alta | CT-007 | Cadastro de paciente aceita CPF duplicado (`201` em vez de `409`) |
+| DEF-007 | [#15](https://github.com/marclod/teste-software-medagenda/issues/15) | RN05 | Alta | Alta | CT-007 | Cadastro de paciente aceita CPF duplicado (HTTP 201 em vez de 409) |
 | DEF-008 | [#16](https://github.com/marclod/teste-software-medagenda/issues/16) | RN05 | Alta | Alta | CT-008 | Ficha de paciente aceita data de nascimento futura (amanhã) |
 | DEF-009 | [#17](https://github.com/marclod/teste-software-medagenda/issues/17) | RN07 | Alta | Alta | CT-010 | Agendamento aceita data e hora no passado |
 | DEF-010 | [#18](https://github.com/marclod/teste-software-medagenda/issues/18) | RN07 | Alta | Alta | CT-011 | Consulta terminando após o fim do bloco da agenda é aceita |
@@ -154,9 +154,9 @@ Considera os casos em que cada perfil atua; um caso multiperfil conta em cada pe
 | DEF-021 | [#29](https://github.com/marclod/teste-software-medagenda/issues/29) | 2.1 | Média | Alta | CT-028 | Interface oferece criação de conta à recepção |
 | DEF-022 | [#30](https://github.com/marclod/teste-software-medagenda/issues/30) | 2.1 | Média | Média | CT-035 | Meu perfil exibe campo de valor da consulta editável para o médico |
 | DEF-023 | [#31](https://github.com/marclod/teste-software-medagenda/issues/31) | RN12 | Alta | Alta | CT-020, CT-031 | Portal aceita cancelamento pelo paciente com menos de 24 horas |
-| DEF-024 | [#35](https://github.com/marclod/teste-software-medagenda/issues/35) | RN11 | Alta | Alta | CT-018 | Cancelamento aceito em consulta já em estado final (`REALIZADA`/`FALTOU`) |
+| DEF-024 | [#35](https://github.com/marclod/teste-software-medagenda/issues/35) | RN11 | Alta | Alta | CT-018 | Cancelamento aceito em consulta já em estado final (Realizada ou Faltou) |
 | DEF-025 | [#36](https://github.com/marclod/teste-software-medagenda/issues/36) | RN11 | Alta | Alta | CT-019 | Médico inicia atendimento fora do dia da consulta |
-| DEF-026 | [#37](https://github.com/marclod/teste-software-medagenda/issues/37) | RN13 | Alta | Alta | CT-022 | Prontuário aceita atestado com dias negativos (`-1`) |
+| DEF-026 | [#37](https://github.com/marclod/teste-software-medagenda/issues/37) | RN13 | Alta | Alta | CT-022 | Prontuário aceita atestado com dias negativos (-1) |
 | DEF-027 | [#38](https://github.com/marclod/teste-software-medagenda/issues/38) | RN19 | Alta | Alta | CT-027 | Relatório de consultas em PDF exibe data/hora em UTC e sem ano |
 | DEF-028 | [#39](https://github.com/marclod/teste-software-medagenda/issues/39) | RN15 | Média | Média | CT-023 | Lembrete automático de 24h enviado para consulta cancelada |
 | DEF-029 | [#40](https://github.com/marclod/teste-software-medagenda/issues/40) | RN15 | Média | Média | CT-024 | "Marcar todas como lidas" marca apenas 10 notificações |
