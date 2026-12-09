@@ -1,4 +1,4 @@
-# CT-037 — Validar conteúdo e disponibilidade dos PDFs
+# CT-037 · Validar conteúdo e disponibilidade dos PDFs
 
 | Campo | Registro |
 |---|---|

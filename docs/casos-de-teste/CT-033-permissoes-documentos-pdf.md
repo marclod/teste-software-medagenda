@@ -1,4 +1,4 @@
-# CT-033 — Baixar documentos de consulta por perfil
+# CT-033 · Baixar documentos de consulta por perfil
 
 | Campo | Registro |
 |---|---|

@@ -1,4 +1,4 @@
-# CT-030 — Listar e agendar consultas por perfil
+# CT-030 · Listar e agendar consultas por perfil
 
 | Campo | Registro |
 |---|---|

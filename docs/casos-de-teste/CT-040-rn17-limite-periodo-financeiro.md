@@ -1,4 +1,4 @@
-# CT-040 — Validar o limite de 365 e 366 dias no financeiro
+# CT-040 · Validar o limite de 365 e 366 dias no financeiro
 
 | Campo | Registro |
 |---|---|
