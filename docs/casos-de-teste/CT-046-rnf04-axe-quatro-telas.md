@@ -5,7 +5,7 @@
 | ID | CT-046 |
 | Requisito | RNF04 |
 | Título | Telas de login, agendar consulta, notificações e assistente sem violações WCAG 2.1 AA |
-| Técnica | Verificação automática com axe-core (Playwright, suíte `tests/a11y`) |
+| Técnica | Partição de equivalência (4 telas do RNF04) |
 | Pré-condições | MedAgenda com seed aplicado; conta de paciente `luiza.costa@email.dev` com as notificações marcadas como lidas (o teste zera pela API antes de cada tela). |
 | Passos / entrada | Rodar o axe com as tags `wcag2a`, `wcag2aa`, `wcag21a` e `wcag21aa` em Chromium e Firefox, 1280 e 390 px:<br>1. `/login`<br>2. `/consultas/nova` (com médico e data escolhidos)<br>3. `/notificacoes`<br>4. `/assistente` |
 | Resultado esperado | Nenhuma violação nas 4 telas (nome acessível em campos e botões, contraste mínimo de 4,5:1). |
