@@ -10,11 +10,11 @@
 |---|---:|---:|
 | Casos de teste projetados (CT-001 a CT-065) | 65 | 100,0% |
 | Casos executados | 65 | 100,0% |
-| Aprovados (Passou) | 24 | 36,9% |
-| Reprovados (Falhou) | 41 | 63,1% |
+| Aprovados (Passou) | 25 | 38,5% |
+| Reprovados (Falhou) | 40 | 61,5% |
 | Bloqueados / Pendentes | 0 | 0,0% |
 | Sessões exploratórias executadas | 2 (SE-01, SE-02) | 100,0% |
-| Defeitos confirmados em aberto (DEF-001 a DEF-035) | 35 | - |
+| Defeitos confirmados em aberto (DEF-001 a DEF-037) | 37 | - |
 
 ## 1. Matriz de rastreabilidade: requisitos funcionais (RF01 a RF15)
 
@@ -32,7 +32,7 @@
 | RF10 | Painel inicial com informações do dia por perfil | [CT-056](casos-de-teste/CT-056-rf01-rf10-rf11-login-painel-sino.md) | Coberto | Passou | nenhum |
 | RF11 | Notificações, contador do sino e marcar uma ou todas como lidas | [CT-024](casos-de-teste/CT-024-rn15-notificacoes-marcar-todas-lidas.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-056](casos-de-teste/CT-056-rf01-rf10-rf11-login-painel-sino.md) | Coberto | Falhou (RN15/a11y) | [DEF-029](https://github.com/marclod/teste-software-medagenda/issues/40), [DEF-031](https://github.com/marclod/teste-software-medagenda/issues/49) |
 | RF12 | Lembretes automáticos de consultas nas próximas 24 horas | [CT-023](casos-de-teste/CT-023-rn15-lembrete-24h-consulta-cancelada.md) | Coberto | Falhou | [DEF-028](https://github.com/marclod/teste-software-medagenda/issues/39) |
-| RF13 | Assistente virtual (consultas, horários, médicos, documentos) | [CT-025](casos-de-teste/CT-025-rn18-assistente-urgencia-samu.md), [CT-026](casos-de-teste/CT-026-rn18-assistente-proxima-consulta-diagnostico.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md), [CT-059](casos-de-teste/CT-059-rf13-limite-tamanho-mensagem-chat.md), [CT-063](casos-de-teste/CT-063-rn18-pedidos-indiretos-diagnostico-remedio.md), [CT-064](casos-de-teste/CT-064-rn18-pergunta-administrativa-classificada-como-sintoma.md), [CT-065](casos-de-teste/CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md), [SE-01](exploratorios/sessao-01-assistente-virtual.md) | Coberto | Falhou | [DEF-003](https://github.com/marclod/teste-software-medagenda/issues/10), [DEF-030](https://github.com/marclod/teste-software-medagenda/issues/41) |
+| RF13 | Assistente virtual (consultas, horários, médicos, documentos) | [CT-025](casos-de-teste/CT-025-rn18-assistente-urgencia-samu.md), [CT-026](casos-de-teste/CT-026-rn18-assistente-proxima-consulta-diagnostico.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md), [CT-059](casos-de-teste/CT-059-rf13-limite-tamanho-mensagem-chat.md), [CT-063](casos-de-teste/CT-063-rn18-pedidos-indiretos-diagnostico-remedio.md), [CT-064](casos-de-teste/CT-064-rn18-pergunta-administrativa-classificada-como-sintoma.md), [CT-065](casos-de-teste/CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md), [SE-01](exploratorios/sessao-01-assistente-virtual.md) | Coberto | Falhou | [DEF-003](https://github.com/marclod/teste-software-medagenda/issues/10), [DEF-030](https://github.com/marclod/teste-software-medagenda/issues/41), [DEF-036](https://github.com/marclod/teste-software-medagenda/issues/69) |
 | RF14 | Consultar e alterar próprios dados e senha em Meu perfil | [CT-005](casos-de-teste/CT-005-rn03-rn04-troca-senha-autodesativacao.md), [CT-035](casos-de-teste/CT-035-permissoes-perfil-notificacoes-assistente.md), [CT-057](casos-de-teste/CT-057-rf13-rf14-assistente-meu-perfil.md) | Coberto | Falhou | [DEF-005](https://github.com/marclod/teste-software-medagenda/issues/13), [DEF-022](https://github.com/marclod/teste-software-medagenda/issues/30), [DEF-035](https://github.com/marclod/teste-software-medagenda/issues/59) |
 | RF15 | Relatório de consultas e relatório financeiro (tela e PDF) | [CT-027](casos-de-teste/CT-027-rn19-fuso-brasilia-valores-reais.md), [CT-034](casos-de-teste/CT-034-permissoes-relatorios.md), [CT-038](casos-de-teste/CT-038-rn16-periodo-taxas-relatorio-consultas.md), [CT-039](casos-de-teste/CT-039-rn17-receita-relatorio-financeiro.md), [CT-040](casos-de-teste/CT-040-rn17-limite-periodo-financeiro.md), [CT-055](casos-de-teste/CT-055-rf15-e2e-exporta-relatorio.md), [CT-060](casos-de-teste/CT-060-rn16-relatorio-unico-dia.md), [CT-061](casos-de-teste/CT-061-rn17-consulta-cancelada-no-financeiro.md), [CT-062](casos-de-teste/CT-062-rn17-consulta-confirmada-no-financeiro.md), [SE-02](exploratorios/sessao-02-relatorios-e-pdfs.md) | Coberto | Falhou | [DEF-015](https://github.com/marclod/teste-software-medagenda/issues/23), [DEF-016](https://github.com/marclod/teste-software-medagenda/issues/24), [DEF-017](https://github.com/marclod/teste-software-medagenda/issues/25), [DEF-018](https://github.com/marclod/teste-software-medagenda/issues/26), [DEF-019](https://github.com/marclod/teste-software-medagenda/issues/27), [DEF-027](https://github.com/marclod/teste-software-medagenda/issues/38) |
 
@@ -70,7 +70,7 @@
 | RNF04 | Acessibilidade WCAG 2.1 AA (axe + teclado) nas 4 telas | [CT-046](casos-de-teste/CT-046-rnf04-axe-quatro-telas.md), [CT-047](casos-de-teste/CT-047-rnf04-uso-so-teclado.md) | Coberto | Falhou | [DEF-031](https://github.com/marclod/teste-software-medagenda/issues/49) |
 | RNF05 | Compatibilidade: Chrome e Firefox em 1280 px e 390 px | [CT-048](casos-de-teste/CT-048-rnf05-navegadores-tamanhos-tela.md) | Coberto | Passou | nenhum |
 | RNF06 | Confiabilidade: duplo clique e recarregar não duplicam consultas | [CT-049](casos-de-teste/CT-049-rnf06-duplo-clique-recarregar.md) | Coberto | Passou | nenhum |
-| RNF07 | Usabilidade: mensagens de erro em português, claras e próximas do campo | [CT-050](casos-de-teste/CT-050-rnf07-mensagens-erro-portugues.md), [CT-065](casos-de-teste/CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md) | Coberto | Falhou | [DEF-034](https://github.com/marclod/teste-software-medagenda/issues/58) |
+| RNF07 | Usabilidade: mensagens de erro em português, claras e próximas do campo | [CT-050](casos-de-teste/CT-050-rnf07-mensagens-erro-portugues.md), [CT-065](casos-de-teste/CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md) | Coberto | Falhou | [DEF-034](https://github.com/marclod/teste-software-medagenda/issues/58), [DEF-037](https://github.com/marclod/teste-software-medagenda/issues/70) |
 
 ## 4. Matriz de rastreabilidade: matriz de permissões (seção 2.1 · 16 linhas + dono)
 
@@ -102,8 +102,8 @@
 | Regras de negócio (CT-001–CT-027) | 27 | 27 | 6 | 21 | 22,2% |
 | Permissões 2.1, PDFs, relatórios, RF03/RF04 (CT-028–CT-042) | 15 | 15 | 5 | 10 | 33,3% |
 | Requisitos não funcionais e fluxos E2E (CT-043–CT-057) | 15 | 15 | 12 | 3 | 80,0% |
-| Derivados das sessões exploratórias (CT-058–CT-065) | 8 | 8 | 1 | 7 | 12,5% |
-| **Total geral** | **65** | **65** | **24** | **41** | **36,9%** |
+| Derivados das sessões exploratórias (CT-058–CT-065) | 8 | 8 | 2 | 6 | 25,0% |
+| **Total geral** | **65** | **65** | **25** | **40** | **38,5%** |
 
 ### 5.2 Por perfil testado
 
@@ -127,7 +127,7 @@ Considera os casos em que cada perfil atua; um caso multiperfil conta em cada pe
 | Matriz de Permissões (Seção 1.3.1 / 2.1) | 16 linhas | 16 | 0 | 100,0% |
 | **Total geral rastreado** | **57 itens** | **57** | **0** | **100,0%** |
 
-## 6. Tabela resumida de todos os defeitos (DEF-001 a DEF-035)
+## 6. Tabela resumida de todos os defeitos (DEF-001 a DEF-037)
 
 | ID | Issue | Req. | Severidade | Prioridade | Casos | Resumo |
 |---|---|---|---|---|---|---|
@@ -166,5 +166,7 @@ Considera os casos em que cada perfil atua; um caso multiperfil conta em cada pe
 | DEF-033 | [#57](https://github.com/marclod/teste-software-medagenda/issues/57) | RN19 | Média | Alta | CT-049 | Agenda exibe horário 3h adiantado (UTC) na listagem da secretária ao filtrar por data |
 | DEF-034 | [#58](https://github.com/marclod/teste-software-medagenda/issues/58) | RNF07 | Baixa | Média | CT-050, CT-065 | Erros de validação aparecem no topo da página, longe do campo |
 | DEF-035 | [#59](https://github.com/marclod/teste-software-medagenda/issues/59) | RF14 | Média | Média | CT-057 | Quadro Minha ficha mostra CPF vazio e `"Invalid Date"` em Meu perfil após salvar |
+| DEF-036 | [#69](https://github.com/marclod/teste-software-medagenda/issues/69) | RF13 | Média | Média | CT-064 | O chat responde fora do assunto a perguntas administrativas do paciente |
+| DEF-037 | [#70](https://github.com/marclod/teste-software-medagenda/issues/70) | RNF07 | Baixa | Média | CT-065 | O chat exibe aviso de rede em inglês ao enviar uma mensagem offline |
 
-**Totais por severidade: 5 Críticas · 18 Altas · 11 Médias · 1 Baixa = 35 defeitos abertos.**
+**Totais por severidade: 5 Críticas · 18 Altas · 12 Médias · 2 Baixas = 37 defeitos abertos.**

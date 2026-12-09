@@ -94,7 +94,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-060](CT-060-rn16-relatorio-unico-dia.md) | RN16/RF15 | Relatório de consultas com período de 1 único dia (`inicio == fim`) | VL | API |
 | [CT-061](CT-061-rn17-consulta-cancelada-no-financeiro.md) | RN17/RF15 | Consulta `CANCELADA` não deve compor receita nem atendimentos no financeiro | PE | API |
 | [CT-062](CT-062-rn17-consulta-confirmada-no-financeiro.md) | RN17/RF15 | Consulta Confirmada fica fora do relatório financeiro | PE | UI |
-| [CT-063](CT-063-rn18-pedidos-indiretos-diagnostico-remedio.md) | RN18 | Pedidos indiretos de diagnóstico ou remédio (`o que é bom pra dor de cabeça?`) recebem a recusa | SE | UI |
+| [CT-063](CT-063-rn18-pedidos-indiretos-diagnostico-remedio.md) | RN18 | Assistente responde a pedidos indiretos sem sugerir diagnóstico ou remédio | SE | UI |
 | [CT-064](CT-064-rn18-pergunta-administrativa-classificada-como-sintoma.md) | RN18/RF13 | Pergunta administrativa com "tenho", "estou com" ou "oi" não é tratada como sintoma nem saudação | SE | UI |
 | [CT-065](CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md) | RF13/RNF07 | Limite de 500 caracteres e falha de rede pela tela do Assistente | VL + SE | UI |
 
