@@ -1,7 +1,7 @@
 # Análise dos testes de carga e stress com JMeter
 
 - Executor: Marcleidson José Fernandes de Oliveira
-- Data da execução: 08/12/2026, das 15h53 às 16h14 (horário de Brasília)
+- Data da execução: carga em 08/12/2026 (15h53 às 15h58) e stress em 09/12/2026 (18h27 às 18h42), horário de Brasília
 - Sistema testado: MedAgenda local rodando no Docker, sem nenhuma alteração na pasta `medagenda/` e com o seed rodado antes de cada teste (3 médicos, 10 pacientes e 194 consultas)
 
 ## 1. Ambiente usado nos testes
@@ -40,7 +40,7 @@ Conclusão sobre o RNF03: a API passou com sobra. Com 50 usuários simultâneos 
 
 ## 4. Resultado do teste de stress
 
-Executado em degraus crescentes de 50 até 800 usuários, seguidos de 3 minutos de volta para 50 usuários (15h59 às 16h14).
+Executado em degraus crescentes de 50 até 800 usuários, seguidos de 3 minutos de volta para 50 usuários (09/12/2026, 18h27 às 18h42).
 
 ### 4.1 Resultado por degrau
 
@@ -48,13 +48,13 @@ Os valores abaixo foram extraídos do arquivo `jmeter/resultados/stress.jtl`.
 
 | Degrau | Usuários | Amostras | p95 Horários livres (ms) | p95 Agenda do dia (ms) | p95 Geral (ms) | p95 Login (ms) | Erros (%) | Vazão (req/s) | Situação nas rotas do RNF03 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| 1 (0 a 2 min) | 50 | 2.747 | 6,3 | 7,0 | 10,0 | 100,1 | 0,00% | 22,9 | Atende |
-| 2 (2 a 4 min) | 100 | 5.736 | 10,0 | 10,0 | 14,0 | 109,0 | 0,00% | 47,8 | Atende |
-| 3 (4 a 6 min) | 200 | 11.407 | 14,0 | 13,0 | 23,0 | 189,2 | 0,00% | 95,1 | Atende |
-| 4 (6 a 8 min) | 400 | 22.604 | 200,8 | 153,0 | 215,0 | 1.708,7 | 0,00% | 188,4 | Atende |
-| 5 (8 a 10 min) | 600 | 32.604 | 244,0 | 203,6 | 275,0 | 9.200,2 | 0,00% | 271,7 | Atende (login passou de 5 s) |
-| 6 (10 a 12 min) | 800 | 36.977 | 730,8 | 664,0 | 949,2 | 16.187,1 | 0,00% | 308,1 | No limite (geral passou de 800 ms e login passou de 16 s) |
-| Recuperação (12 a 15 min) | 50 | 4.477 | 7,0 | 7,0 | 10,0 | sem novos logins | 0,00% | 24,2 | Recuperada |
+| 1 (0 a 2 min) | 50 | 2.756 | 7,0 | 7,0 | 12,0 | 120,5 | 0,00% | 23,0 | Atende |
+| 2 (2 a 4 min) | 100 | 5.775 | 7,0 | 7,0 | 10,0 | 79,9 | 0,00% | 48,1 | Atende |
+| 3 (4 a 6 min) | 200 | 11.497 | 9,3 | 9,0 | 19,0 | 148,0 | 0,00% | 95,8 | Atende |
+| 4 (6 a 8 min) | 400 | 22.810 | 113,0 | 99,8 | 137,5 | 459,3 | 0,00% | 190,1 | Atende |
+| 5 (8 a 10 min) | 600 | 33.727 | 189,0 | 170,0 | 216,0 | 4.940,2 | 0,00% | 281,1 | Atende (login perto de 5 s) |
+| 6 (10 a 12 min) | 800 | 42.272 | 237,8 | 222,0 | 306,0 | 10.770,1 | 0,00% | 352,4 | Atende (login passou de 10 s) |
+| Recuperação (12 a 15 min) | 50 | 4.452 | 6,0 | 7,0 | 9,0 | sem novos logins | 0,00% | 25,0 | Recuperada |
 
 ### 4.2 Resumo geral por requisição no stress
 
@@ -62,22 +62,22 @@ Valores do consolidado em `jmeter/relatorios/stress/statistics.json`.
 
 | Requisição | Amostras | Média (ms) | p95 (ms) | Máximo (ms) | Erros (%) | Vazão (req/s) |
 |---|---:|---:|---:|---:|---:|---:|
-| 01 Login | 800 | 3.283,5 | 12.672,9 | 18.836,0 | 0,00% | 1,2 |
-| 02 Painel inicial | 23.469 | 283,2 | 766,0 | 19.489,0 | 0,00% | 26,2 |
-| 03 Notificações não lidas | 23.305 | 162,1 | 292,0 | 19.381,0 | 0,00% | 26,1 |
-| 04 Médicos ativos | 23.153 | 159,6 | 293,0 | 19.358,0 | 0,00% | 25,9 |
-| 05 Horários livres (RNF03) | 22.991 | 195,7 | 421,0 | 19.407,0 | 0,00% | 25,8 |
-| 06 Agenda do dia (RNF03) | 22.834 | 182,2 | 368,0 | 19.408,0 | 0,00% | 25,7 |
-| Total | 116.552 | 218,0 | 685,0 | 19.489,0 | 0,00% | 129,7 |
+| 01 Login | 800 | 2.007,0 | 8.895,4 | 11.432,0 | 0,00% | 1,3 |
+| 02 Painel inicial | 24.808 | 116,2 | 363,0 | 11.600,0 | 0,00% | 27,7 |
+| 03 Notificações não lidas | 24.661 | 76,1 | 145,0 | 11.505,0 | 0,00% | 27,6 |
+| 04 Médicos ativos | 24.505 | 66,0 | 146,0 | 11.489,0 | 0,00% | 27,5 |
+| 05 Horários livres (RNF03) | 24.336 | 83,8 | 194,0 | 11.597,0 | 0,00% | 27,4 |
+| 06 Agenda do dia (RNF03) | 24.179 | 74,5 | 174,0 | 11.516,0 | 0,00% | 27,3 |
+| Total | 123.289 | 95,9 | 132,0 | 11.600,0 | 0,00% | 137,2 |
 
 ### 4.3 Uso de recursos no Docker (docker stats)
 
 | Momento do teste | `medagenda-api-1` (CPU e RAM) | `medagenda-mongo-1` (CPU e RAM) | `medagenda-web-1` (CPU e RAM) |
 |---|---|---|---|
-| Minuto 8,5 (600 usuários) | 99,77% e 193,4 MiB (1,21%) | 69,42% e 252,4 MiB (1,58%) | 0,00% e 11,16 MiB |
-| Minuto 10,5 (800 usuários) | 100,72% e 205,2 MiB (1,29%) | 69,89% e 256,1 MiB (1,61%) | 0,00% e 11,16 MiB |
-| Minuto 11,0 (pico em 800 usuários) | 109,71% e 207,7 MiB (1,30%) | 30,61% e 107,4 MiB (0,67%) | 0,00% e 11,16 MiB |
-| Minuto 12,5 (recuperação em 50 usuários) | 11,81% e 83,52 MiB (0,52%) | 3,92% e 108,1 MiB (0,68%) | 0,00% e 11,16 MiB |
+| Minuto 8,5 (18h36 · 600 usuários) | 75,39% e 168,7 MiB (1,06%) | 21,59% e 306,5 MiB (1,92%) | 0,00% e 12,18 MiB (0,08%) |
+| Minuto 10,5 (18h37 · 800 usuários) | 101,81% e 196,4 MiB (1,23%) | 21,10% e 311,5 MiB (1,96%) | 0,00% e 12,18 MiB (0,08%) |
+| Minuto 11,0 (18h38 · pico em 800 usuários) | 89,85% e 226,7 MiB (1,42%) | 25,59% e 312,4 MiB (1,96%) | 0,00% e 12,18 MiB (0,08%) |
+| Minuto 12,5 (18h40 · recuperação em 50 usuários) | 10,83% e 137 MiB (0,86%) | 2,62% e 313 MiB (1,97%) | 0,00% e 12,18 MiB (0,08%) |
 
 ## 5. Análise final e sugestões para o desenvolvimento
 
