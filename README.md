@@ -6,46 +6,44 @@ Atuamos como a equipe de qualidade contratada pela **Clínica MedAgenda** para v
 
 > **Regra do projeto:** o sistema é testado **como foi entregue**. Nenhum arquivo dentro de `medagenda/` é alterado. Todo o trabalho do grupo fica em `docs/`, `jmeter/`, `tests/` e `.github/`.
 
-Em 07/12, um ajuste em medagenda/api/src/routes/consultas.js entrou por engano (commit 9c6c610, PR #51) e foi desfeito 50 minutos depois (commit a92b7aa, PR #53). O código de medagenda/ hoje é idêntico ao entregue pelo professor (commit 9ca0430), e nenhuma rodada de teste foi feita nesse intervalo.
-
 ## Equipe
 
-| Integrante                             | Matrícula  | Papel principal                                                            |
-| -------------------------------------- | ---------- | -------------------------------------------------------------------------- |
-| Marcleidson José Fernandes de Oliveira | 2313080114 | Plano, riscos, defeitos, sessões exploratórias, matriz e conclusão         |
+| Integrante                             | Matrícula  | Papel principal                                                             |
+| -------------------------------------- | ---------- | --------------------------------------------------------------------------- |
+| Marcleidson José Fernandes de Oliveira | 2313080114 | Plano, riscos, defeitos, sessões exploratórias, matriz e conclusão          |
 | Severino Ferreira da Silva Neto        | 2313080112 | Testes de API, matriz de permissões e PDFs; BDD (Cucumber) e pipeline de CI |
 | Caio Victor Bezerra de Medeiros Souto  | 2313080109 | Testes de interface (E2E), acessibilidade, compatibilidade e desempenho     |
 
 ## Links
 
-| Item                                        | Link                                                                                                                |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Documento da Primeira Entrega (v1)          | [Abrir documento](https://docs.google.com/document/d/1gPe3ZZ1SKLHZNjUpKB9JfoLutsSivFdgUMcqqpHd0t8/edit?usp=sharing) |
-| Documento da Entrega Final                  | [Abrir documento](https://docs.google.com/document/d/1LmzfdOQGix9SQGbk-U1cW8DEZxOb-l1nYuPmnadueJk/edit?usp=sharing) |
-| Casos de teste                              | [docs/casos-de-teste](docs/casos-de-teste/README.md)                                                                |
-| Sessões exploratórias                       | [docs/exploratorios](docs/exploratorios/)                                                                           |
-| Matriz de rastreabilidade                   | [docs/matriz-rastreabilidade.md](docs/matriz-rastreabilidade.md)                                                    |
-| Testes de carga e stress (JMeter)           | [jmeter/](jmeter/)                                                                                                  |
-| Issues (relatórios de defeito)              | aba **Issues** deste repositório                                                                                    |
+| Item                               | Link                                                                                                                |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Documento da Primeira Entrega (v1) | [Abrir documento](https://docs.google.com/document/d/1gPe3ZZ1SKLHZNjUpKB9JfoLutsSivFdgUMcqqpHd0t8/edit?usp=sharing) |
+| Documento da Entrega Final         | [Abrir documento](https://docs.google.com/document/d/1LmzfdOQGix9SQGbk-U1cW8DEZxOb-l1nYuPmnadueJk/edit?usp=sharing) |
+| Casos de teste                     | [docs/casos-de-teste](docs/casos-de-teste/README.md)                                                                |
+| Sessões exploratórias              | [docs/exploratorios](docs/exploratorios/)                                                                           |
+| Matriz de rastreabilidade          | [docs/matriz-rastreabilidade.md](docs/matriz-rastreabilidade.md)                                                    |
+| Testes de carga e stress (JMeter)  | [jmeter/](jmeter/)                                                                                                  |
+| Issues (relatórios de defeito)     | aba **Issues** deste repositório                                                                                    |
 
 ## Entregas
 
-| Entrega          | Data           | Conteúdo                                                                                                                                                                                                                       | Status       |
-| ---------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| Primeira Entrega | **14/11/2026** | Plano de testes (ISO/IEC/IEEE 29119-3): contexto, escopo, matriz de riscos, abordagem, critérios, ambiente, cronograma, gestão de defeitos e este README                                                                       | Entregue     |
-| Entrega Final    | **11/12/2026** | Plano de testes revisado; Parte A (50 ou mais casos com as 4 técnicas); Parte B (2 sessões exploratórias); Parte C (matriz de rastreabilidade); Parte D (teste de carga e teste de stress com o JMeter); referências e conclusão | Em andamento |
+| Entrega          | Data           | Conteúdo                                                                                                                                                                                                                         | Status       |
+| ---------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| Primeira Entrega | **14/11/2026** | Plano de testes (ISO/IEC/IEEE 29119-3): contexto, escopo, matriz de riscos, abordagem, critérios, ambiente, cronograma, gestão de defeitos e este README                                                                         | Entregue     |
+| Entrega Final    | **14/12/2026** | Plano de testes revisado; Parte A (50 ou mais casos com as 4 técnicas); Parte B (2 sessões exploratórias); Parte C (matriz de rastreabilidade); Parte D (teste de carga e teste de stress com o JMeter); referências e conclusão | Em andamento |
 
-As duas entregas são feitas **somente pelo link do documento** no Canvas (opção "URL do site"), com acesso liberado para `bruno.vasconcelos@maisunifacisa.com.br`. Vale a data e a hora da tarefa no Canvas.
+A entrega final é feita pelo **arquivo PDF** na tarefa Entrega 2 do Canvas, até **14/12/2026 às 23h59**.
 
 ### Partes da Entrega Final
 
-| Parte                           | O que entregar                                                                                   | Onde está no repositório                                            |
-| ------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
-| Plano de testes revisado        | 8 seções obrigatórias e nota com o que mudou e por quê                                           | Documento da Entrega Final                                          |
-| A · Casos de teste              | 50 ou mais casos, cada um com requisito, técnica e resultado esperado verificável                | [docs/casos-de-teste](docs/casos-de-teste/README.md)                |
-| B · Sessões exploratórias       | 2 sessões de 45 a 60 minutos, com charter, anotações com horário, achados e novos casos          | [docs/exploratorios](docs/exploratorios/)                           |
-| C · Matriz de rastreabilidade   | Uma linha por RF, RN e RNF, casos que verificam cada um e total de cobertura                     | [docs/matriz-rastreabilidade.md](docs/matriz-rastreabilidade.md)    |
-| D · JMeter                      | Teste de carga (50 usuários) e teste de stress em degraus, com relatórios HTML e análise         | [jmeter/](jmeter/)                                                  |
+| Parte                         | O que entregar                                                                           | Onde está no repositório                                         |
+| ----------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Plano de testes revisado      | 8 seções obrigatórias e nota com o que mudou e por quê                                   | Documento da Entrega Final                                       |
+| A · Casos de teste            | 50 ou mais casos, cada um com requisito, técnica e resultado esperado verificável        | [docs/casos-de-teste](docs/casos-de-teste/README.md)             |
+| B · Sessões exploratórias     | 2 sessões de 45 a 60 minutos, com charter, anotações com horário, achados e novos casos  | [docs/exploratorios](docs/exploratorios/)                        |
+| C · Matriz de rastreabilidade | Uma linha por RF, RN e RNF, casos que verificam cada um e total de cobertura             | [docs/matriz-rastreabilidade.md](docs/matriz-rastreabilidade.md) |
+| D · JMeter                    | Teste de carga (50 usuários) e teste de stress em degraus, com relatórios HTML e análise | [jmeter/](jmeter/)                                               |
 
 ## Estrutura do repositório
 
@@ -132,10 +130,10 @@ Somente dados fictícios. Nunca cadastrar dados reais de pessoas.
 
 Os planos ficam na pasta `jmeter/` e seguem o guia passo a passo do documento da Entrega Final (seção 3.6). Rode o JMeter **somente contra o MedAgenda local**, sempre pelo terminal (modo sem interface), e rode o seed antes de cada execução.
 
-| Teste  | Cenário                                                                                                        | Duração |
-| ------ | -------------------------------------------------------------------------------------------------------------- | ------- |
+| Teste  | Cenário                                                                                                                                    | Duração |
+| ------ | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
 | Carga  | 50 usuários, ramp-up de 60 s, login uma vez e depois painel, notificações, médicos, horários livres e agenda do dia, com pausas de 1 a 3 s | 5 min   |
-| Stress | Mesmo roteiro em degraus de 50, 100, 200, 400, 600 e 800 usuários a cada 2 minutos, e depois 3 minutos com 50 usuários (recuperação) | 15 min  |
+| Stress | Mesmo roteiro em degraus de 50, 100, 200, 400, 600 e 800 usuários a cada 2 minutos, e depois 3 minutos com 50 usuários (recuperação)       | 15 min  |
 
 Critérios: o RNF03 é atendido com p95 abaixo de 800 ms e menos de 1% de erros nas requisições de horários livres e agenda do dia. O ponto de ruptura é o degrau em que os erros passam de 5% ou o p95 passa de 5 segundos.
 
@@ -188,14 +186,14 @@ Regras da suíte:
 
 ## Convenções
 
-| Item               | Padrão                                                                              | Exemplo                                                          |
-| ------------------ | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Caso de teste      | `CT-xxx` com requisito, técnica, resultado esperado, resultado obtido e evidência   | CT-021 · RN07 · partição de equivalência                         |
-| Sessão exploratória | `SE-xx` com charter "Explorar ... usando ... para descobrir ..."                   | SE-01 · assistente virtual                                       |
-| Defeito            | issue `DEF-xxx · o quê + onde + quando`                                             | DEF-004 · Paciente cancela consulta a 13h do horário pelo portal |
-| Labels de defeito  | `severidade: critica/alta/media/baixa`, `prioridade: alta/media/baixa`, `req: RNxx` | `severidade: alta` `req: RN12`                                   |
-| Branches           | `tipo/descricao`                                                                    | `testes/api-agendamento`                                         |
-| Commits            | Conventional Commits (`tipo(escopo): descrição`)                                    | `test(api): adiciona casos de valor limite da RN12`              |
+| Item                | Padrão                                                                              | Exemplo                                                          |
+| ------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Caso de teste       | `CT-xxx` com requisito, técnica, resultado esperado, resultado obtido e evidência   | CT-021 · RN07 · partição de equivalência                         |
+| Sessão exploratória | `SE-xx` com charter "Explorar ... usando ... para descobrir ..."                    | SE-01 · assistente virtual                                       |
+| Defeito             | issue `DEF-xxx · o quê + onde + quando`                                             | DEF-004 · Paciente cancela consulta a 13h do horário pelo portal |
+| Labels de defeito   | `severidade: critica/alta/media/baixa`, `prioridade: alta/media/baixa`, `req: RNxx` | `severidade: alta` `req: RN12`                                   |
+| Branches            | `tipo/descricao`                                                                    | `testes/api-agendamento`                                         |
+| Commits             | Conventional Commits (`tipo(escopo): descrição`)                                    | `test(api): adiciona casos de valor limite da RN12`              |
 
 Toda falha de execução vira uma issue com os campos definidos na gestão de defeitos do plano de testes: passos, resultado esperado (citando a regra), resultado obtido, severidade, prioridade, frequência e evidência.
 
@@ -208,7 +206,7 @@ Toda falha de execução vira uma issue com os campos definidos na gestão de de
 | 23/11 a 27/11 | Rodada 1 de execução (interface e API, todos os perfis), sessões exploratórias, registro de defeitos, testes de API | Rodada 1 concluída          |
 | 30/11 a 07/12 | Fluxos E2E, PDFs, BDD, acessibilidade, pipeline, rodada 2 e retestes                                                | Execução concluída          |
 | 08/12 a 10/12 | Parte D com o JMeter (carga e stress), revisão do plano, matriz, exploratórias, referências e conclusão             | Congelamento em 10/12       |
-| 11/12         | Cópia do documento completada e novo link enviado no Canvas                                                         | **11/12: Entrega Final**    |
+| Até 14/12     | Revisão do documento final e envio do PDF pela tarefa Entrega 2 no Canvas                                           | **14/12: Entrega Final**    |
 
 ## Referências
 
