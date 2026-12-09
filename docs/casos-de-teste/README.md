@@ -11,6 +11,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | CT-043 a CT-057 | Caio | RNF01–RNF07 e fluxos de interface | 15 |
 | CT-058 a CT-061 | Marcleidson | Derivados das sessões exploratórias `SE-01` e `SE-02` | 4 |
 | CT-062 | Severino | Consulta Confirmada no financeiro (SE-02) | 1 |
+| CT-063 a CT-065 | Caio | Derivados da sessão exploratória `SE-01` (pedidos indiretos, perguntas administrativas e chat pela interface) | 3 |
 
 ## Marcleidson · CT-001 a CT-027
 
@@ -70,21 +71,21 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | --- | --- | --- | --- | --- |
 | [CT-043](CT-043-rnf01-codigos-404-401.md) | RNF01 | ID malformado/inexistente (404) e token ausente ou expirado (401) | SE | API |
 | [CT-044](CT-044-rnf02-senha-erros-token-8h.md) | RNF02 | Sem senha/hash nas respostas, sem stack trace, token de 8 h | SE | API |
-| [CT-045](CT-045-rnf03-k6-50-usuarios.md) | RNF03 | k6 com 50 usuários: p95 < 800 ms e erros < 1% | — | k6 |
-| [CT-046](CT-046-rnf04-axe-quatro-telas.md) | RNF04 | axe WCAG 2.1 AA nas 4 telas | — | Auto |
-| [CT-047](CT-047-rnf04-uso-so-teclado.md) | RNF04 | Uso só com o teclado nas 4 telas | — | UI manual |
+| [CT-045](CT-045-rnf03-k6-50-usuarios.md) | RNF03 | k6 com 50 usuários: p95 < 800 ms e erros < 1% | VL | k6 |
+| [CT-046](CT-046-rnf04-axe-quatro-telas.md) | RNF04 | axe WCAG 2.1 AA nas 4 telas | PE | Auto |
+| [CT-047](CT-047-rnf04-uso-so-teclado.md) | RNF04 | Uso só com o teclado nas 4 telas | PE | UI manual |
 | [CT-048](CT-048-rnf05-navegadores-tamanhos-tela.md) | RNF05 | Chrome e Firefox, em 1280 e 390 px | PE | Auto |
 | [CT-049](CT-049-rnf06-duplo-clique-recarregar.md) | RNF06 | Duplo clique e recarregar não duplicam a consulta | SE | UI |
 | [CT-050](CT-050-rnf07-mensagens-erro-portugues.md) | RNF07 | Mensagens de erro em português, perto do campo | PE | UI |
-| [CT-051](CT-051-rf06-rf07-e2e-paciente-agenda-cancela.md) | RF06/RF07 | E2E 1: paciente agenda e cancela | — | UI |
-| [CT-052](CT-052-rf05-rf07-e2e-recepcao-agenda-confirma.md) | RF05/RF07 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | — | UI |
-| [CT-053](CT-053-rf08-rf09-e2e-medico-atende-receita.md) | RF08/RF09 | E2E 3: médico atende e emite receita | — | UI |
-| [CT-054](CT-054-rf02-e2e-admin-cria-conta.md) | RF02 | E2E 4: administrador cria uma conta | — | UI |
-| [CT-055](CT-055-rf15-e2e-exporta-relatorio.md) | RF15 | E2E 5: exportação de relatório | — | UI |
+| [CT-051](CT-051-rf06-rf07-e2e-paciente-agenda-cancela.md) | RF06/RF07 | E2E 1: paciente agenda e cancela | TE | UI |
+| [CT-052](CT-052-rf05-rf07-e2e-recepcao-agenda-confirma.md) | RF05/RF07 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | TE + PE | UI |
+| [CT-053](CT-053-rf08-rf09-e2e-medico-atende-receita.md) | RF08/RF09 | E2E 3: médico atende e emite receita | TE | UI |
+| [CT-054](CT-054-rf02-e2e-admin-cria-conta.md) | RF02 | E2E 4: administrador cria uma conta | TD | UI |
+| [CT-055](CT-055-rf15-e2e-exporta-relatorio.md) | RF15 | E2E 5: exportação de relatório | PE | UI |
 | [CT-056](CT-056-rf01-rf10-rf11-login-painel-sino.md) | RF01/RF10/RF11 | Login e logout, painel de cada perfil e sino de não lidas | PE | UI |
 | [CT-057](CT-057-rf13-rf14-assistente-meu-perfil.md) | RF13/RF14 | Assistente pela interface e Meu perfil | PE | UI |
 
-## Casos derivados das sessões exploratórias · CT-058 a CT-062
+## Casos derivados das sessões exploratórias · CT-058 a CT-065
 
 | ID | Req. | Título | Técnica | Canal |
 | --- | --- | --- | --- | --- |
@@ -93,10 +94,13 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-060](CT-060-rn16-relatorio-unico-dia.md) | RN16/RF15 | Relatório de consultas com período de 1 único dia (`inicio == fim`) | VL | API |
 | [CT-061](CT-061-rn17-consulta-cancelada-no-financeiro.md) | RN17/RF15 | Consulta `CANCELADA` não deve compor receita nem atendimentos no financeiro | PE | API |
 | [CT-062](CT-062-rn17-consulta-confirmada-no-financeiro.md) | RN17/RF15 | Consulta Confirmada fica fora do relatório financeiro | PE | UI |
+| [CT-063](CT-063-rn18-pedidos-indiretos-diagnostico-remedio.md) | RN18 | Pedidos indiretos de diagnóstico ou remédio (`o que é bom pra dor de cabeça?`) recebem a recusa | SE | UI |
+| [CT-064](CT-064-rn18-pergunta-administrativa-classificada-como-sintoma.md) | RN18/RF13 | Pergunta administrativa com "tenho", "estou com" ou "oi" não é tratada como sintoma nem saudação | SE | UI |
+| [CT-065](CT-065-rf13-chat-limite-500-e-falha-de-rede-na-interface.md) | RF13/RNF07 | Limite de 500 caracteres e falha de rede pela tela do Assistente | VL + SE | UI |
 
 ## Cobertura
 
-- **RF01–RF15:** CT-056, CT-054, CT-041, CT-042, CT-052, CT-051, CT-053, CT-037, CT-056, CT-024, CT-023, CT-057, CT-005, CT-055.
+- **RF01–RF15:** RF01 CT-056, RF02 CT-054, RF03 CT-041, RF04 CT-042, RF05 CT-052, RF06 CT-051, RF07 CT-052, RF08 CT-053, RF09 CT-037, RF10 CT-056, RF11 CT-024, RF12 CT-023, RF13 CT-057, RF14 CT-005, RF15 CT-055.
 - **RN01–RN19:** CT-001 a CT-027 e CT-037 a CT-040.
 - **RNF01–RNF07:** CT-043 a CT-050.
 - **Matriz 2.1:** as 16 linhas (CT-028 a CT-035) e o dono do recurso (CT-036).
