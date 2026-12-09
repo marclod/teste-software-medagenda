@@ -1,4 +1,4 @@
-# CT-029 — Cadastrar, editar e consultar fichas por perfil
+# CT-029 · Cadastrar, editar e consultar fichas por perfil
 
 | Campo | Registro |
 |---|---|

@@ -1,4 +1,4 @@
-# CT-062 — Consulta Confirmada no relatório financeiro
+# CT-062 · Consulta Confirmada no relatório financeiro
 
 | Campo | Registro |
 |---|---|

@@ -1,4 +1,4 @@
-# CT-031 — Confirmar, registrar falta e cancelar por perfil
+# CT-031 · Confirmar, registrar falta e cancelar por perfil
 
 | Campo | Registro |
 |---|---|

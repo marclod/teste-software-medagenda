@@ -1,4 +1,4 @@
-# CT-041 — Buscar uma ficha por nome e CPF
+# CT-041 · Buscar uma ficha por nome e CPF
 
 | Campo | Registro |
 |---|---|

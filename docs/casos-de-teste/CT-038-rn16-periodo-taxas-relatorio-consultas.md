@@ -1,4 +1,4 @@
-# CT-038 — Conferir dias extremos e taxas do relatório de consultas
+# CT-038 · Conferir dias extremos e taxas do relatório de consultas
 
 | Campo | Registro |
 |---|---|

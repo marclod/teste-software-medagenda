@@ -1,4 +1,4 @@
-# CT-032 — Atendimento e visibilidade do prontuário
+# CT-032 · Atendimento e visibilidade do prontuário
 
 | Campo | Registro |
 |---|---|

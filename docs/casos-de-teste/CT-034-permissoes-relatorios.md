@@ -1,4 +1,4 @@
-# CT-034 — Acessar relatórios de consultas e financeiro por perfil
+# CT-034 · Acessar relatórios de consultas e financeiro por perfil
 
 | Campo | Registro |
 |---|---|

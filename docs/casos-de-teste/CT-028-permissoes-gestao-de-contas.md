@@ -1,4 +1,4 @@
-# CT-028 — Permissões de gestão de contas
+# CT-028 · Permissões de gestão de contas
 
 | Campo | Registro |
 |---|---|

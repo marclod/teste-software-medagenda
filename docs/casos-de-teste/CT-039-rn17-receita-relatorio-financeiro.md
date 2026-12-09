@@ -1,4 +1,4 @@
-# CT-039 — Conferir receita e os totais do financeiro
+# CT-039 · Conferir receita e os totais do financeiro
 
 | Campo | Registro |
 |---|---|

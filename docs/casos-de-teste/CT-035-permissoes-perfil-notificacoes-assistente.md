@@ -1,4 +1,4 @@
-# CT-035 — Atualizar o perfil e usar notificações e assistente
+# CT-035 · Atualizar o perfil e usar notificações e assistente
 
 | Campo | Registro |
 |---|---|

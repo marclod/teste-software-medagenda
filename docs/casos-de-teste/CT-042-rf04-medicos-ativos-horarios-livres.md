@@ -1,4 +1,4 @@
-# CT-042 — Listar médicos ativos e horários livres por data
+# CT-042 · Listar médicos ativos e horários livres por data
 
 | Campo | Registro |
 |---|---|
