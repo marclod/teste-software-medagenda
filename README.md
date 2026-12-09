@@ -6,6 +6,8 @@ Atuamos como a equipe de qualidade contratada pela **Clínica MedAgenda** para v
 
 > **Regra do projeto:** o sistema é testado **como foi entregue**. Nenhum arquivo dentro de `medagenda/` é alterado. Todo o trabalho do grupo fica em `docs/`, `jmeter/`, `tests/` e `.github/`.
 
+Em 07/12, um ajuste em medagenda/api/src/routes/consultas.js entrou por engano (commit 9c6c610, PR #51) e foi desfeito 50 minutos depois (commit a92b7aa, PR #53). O código de medagenda/ hoje é idêntico ao entregue pelo professor (commit 9ca0430), e nenhuma rodada de teste foi feita nesse intervalo.
+
 ## Equipe
 
 | Integrante                             | Matrícula  | Papel principal                                                            |
