@@ -82,19 +82,19 @@ Valores do consolidado em `jmeter/relatorios/stress/statistics.json`.
 ## 5. Análise final e sugestões para o desenvolvimento
 
 **1. Qual a capacidade da API?**  
-Olhando apenas para o RNF03 (horários livres e agenda do dia com p95 abaixo de 800 ms e menos de 1% de erro), a API aguentou até 800 usuários, que foi o maior degrau testado (730,8 ms e 664,0 ms). Porém, o login já passa de 5 segundos a partir de 600 usuários. Pensando no sistema como um todo, o grupo considera 400 usuários simultâneos o limite confortável para uso sem lentidão perceptível.
+Olhando apenas para o RNF03 (horários livres e agenda do dia com p95 abaixo de 800 ms e menos de 1% de erro), a API aguentou até 800 usuários, que foi o maior degrau testado (237,8 ms e 222,0 ms). Porém, o login encostou no limite de 5 segundos em 600 usuários (4.940,2 ms) e passou de 10 segundos em 800 usuários (10.770,1 ms). Pensando no sistema como um todo, o grupo considera 400 usuários simultâneos o limite confortável para uso sem lentidão perceptível, já que nesse degrau o login ficou em 459,3 ms.
 
 **2. Qual o ponto de ruptura?**  
-Pelo critério definido no plano (erros acima de 5% ou p95 acima de 5 segundos), a ruptura aconteceu por tempo de resposta na rota de login no degrau de 600 usuários, quando o p95 bateu 9,2 segundos. Com 800 usuários o p95 do login subiu para 16,2 segundos, com picos de 19,4 segundos. Pelo critério de erros não houve ruptura: todas as 116.552 requisições voltaram HTTP 200 e nenhum contêiner caiu, porque o timeout de 30 segundos deu conta de segurar a fila.
+Pelo critério definido no plano (erros acima de 5% ou p95 acima de 5 segundos), a ruptura aconteceu por tempo de resposta na rota de login no degrau de 800 usuários, quando o p95 bateu 10,8 segundos, com picos de 11,6 segundos. No degrau anterior, de 600 usuários, o login já ficou no limite, com p95 de 4,9 segundos. Pelo critério de erros não houve ruptura: todas as 123.289 requisições voltaram HTTP 200 e nenhum contêiner caiu, porque o timeout de 30 segundos deu conta de segurar a fila.
 
 **3. A API se recuperou depois do pico?**  
-Sim, e sem precisar reiniciar nenhum contêiner. Nos três minutos finais, quando a carga caiu de volta para 50 usuários, o p95 das rotas de horários livres e agenda do dia voltou na hora para 7,0 ms, igual ao teste de carga. No `docker stats`, a CPU da API caiu de 109,7% para 11,8% e a memória baixou de 207,7 MiB para 83,5 MiB.
+Sim, e sem precisar reiniciar nenhum contêiner. Nos três minutos finais, quando a carga caiu de volta para 50 usuários, o p95 das rotas de horários livres e agenda do dia voltou na hora para 6,0 ms e 7,0 ms, igual ao teste de carga. No `docker stats`, a CPU da API caiu do pico de 104,2% (101,8% no minuto 10,3) para 10,8%, e a memória baixou de 226,7 MiB para 137 MiB.
 
 **4. Onde está o gargalo e por quê?**  
-O gargalo está na CPU do contêiner da API (`medagenda-api-1`), não na memória nem no banco. No pico do stress a API travou entre 100% e 109,7% de CPU (saturando um núcleo inteiro do Node.js) usando apenas 1,30% de RAM, enquanto o MongoDB ficou entre 30% e 69% de CPU. A primeira rota a piorar foi o login (p95 de 12,7 s no geral e 16,2 s em 800 usuários), seguida pelo painel inicial (p95 de 766 ms). Isso acontece porque a API valida senha com `bcryptjs` em JavaScript puro na thread principal do Node.js. Quando entram 200 usuários novos em 20 segundos, a checagem de senha prende o event loop e coloca na fila todas as outras requisições GET, que acabam esperando até 19,4 segundos.
+O gargalo está na CPU do contêiner da API (`medagenda-api-1`), não na memória. No pico de 800 usuários a API bateu 101,8% a 104,2% de CPU (saturando um núcleo inteiro do Node.js) usando apenas 1,23% a 1,42% de RAM, enquanto o MongoDB chegou a 83,4% de CPU no pico das 18h39. A primeira rota a piorar foi o login (p95 de 8,9 s no geral e 10,8 s em 800 usuários), seguida pelo painel inicial (p95 de 363 ms). Isso acontece porque a API valida senha com `bcryptjs` em JavaScript puro na thread principal do Node.js. Quando entram 200 usuários novos em 20 segundos, a checagem de senha prende o event loop e coloca na fila todas as outras requisições GET, que acabam esperando até 11,6 segundos.
 
 **5. Que erros apareceram?**  
-Não apareceu nenhum erro HTTP. Foram 116.552 amostras e zero falhas. Todo o efeito da sobrecarga virou fila e lentidão, sem derrubar o serviço.
+Não apareceu nenhum erro HTTP. Foram 123.289 amostras e zero falhas. Todo o efeito da sobrecarga virou fila e lentidão, sem derrubar o serviço.
 
 **6. O que o time de desenvolvimento pode melhorar?**
 - Trocar o `bcryptjs` em JavaScript puro pelo `bcrypt` nativo em C++ ou por `crypto.scrypt` em worker threads, para parar de travar o event loop do Node.js quando muita gente faz login ao mesmo tempo.
