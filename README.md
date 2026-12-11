@@ -10,16 +10,16 @@ Atuamos como a equipe de qualidade contratada pela **Clínica MedAgenda** para v
 
 | Integrante                             | Matrícula  | Papel principal                                                             |
 | -------------------------------------- | ---------- | --------------------------------------------------------------------------- |
-| Marcleidson José Fernandes de Oliveira | 2313080114 | Plano, riscos, defeitos, sessões exploratórias, matriz e conclusão          |
+| Marcleidson José Fernandes de Oliveira | 2313080114 | Plano, riscos, defeitos, sessões exploratórias, matriz, conclusão e execução de carga e stress com JMeter |
 | Severino Ferreira da Silva Neto        | 2313080112 | Testes de API, matriz de permissões e PDFs; BDD (Cucumber) e pipeline de CI |
-| Caio Victor Bezerra de Medeiros Souto  | 2313080109 | Testes de interface (E2E), acessibilidade, compatibilidade e desempenho     |
+| Caio Victor Bezerra de Medeiros Souto  | 2313080109 | Testes de interface (E2E), acessibilidade, compatibilidade e desempenho complementar (k6) |
 
 ## Links
 
 | Item                               | Link                                                                                                                |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | Documento da Primeira Entrega (v1) | [Abrir documento](https://docs.google.com/document/d/1gPe3ZZ1SKLHZNjUpKB9JfoLutsSivFdgUMcqqpHd0t8/edit?usp=sharing) |
-| Documento da Entrega Final         | [Abrir documento](https://docs.google.com/document/d/1LmzfdOQGix9SQGbk-U1cW8DEZxOb-l1nYuPmnadueJk/edit?usp=sharing) |
+| Documento da Entrega Final         | [Abrir documento](https://docs.google.com/document/d/1wvdc1JWkM_0pmmUwtZSbryB4OmlLf9ONxG0e9x-8uCI/edit?usp=sharing) |
 | Casos de teste                     | [docs/casos-de-teste](docs/casos-de-teste/README.md)                                                                |
 | Sessões exploratórias              | [docs/exploratorios](docs/exploratorios/)                                                                           |
 | Matriz de rastreabilidade          | [docs/matriz-rastreabilidade.md](docs/matriz-rastreabilidade.md)                                                    |
@@ -31,7 +31,7 @@ Atuamos como a equipe de qualidade contratada pela **Clínica MedAgenda** para v
 | Entrega          | Data           | Conteúdo                                                                                                                                                                                                                         | Status       |
 | ---------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | Primeira Entrega | **14/11/2026** | Plano de testes (ISO/IEC/IEEE 29119-3): contexto, escopo, matriz de riscos, abordagem, critérios, ambiente, cronograma, gestão de defeitos e este README                                                                         | Entregue     |
-| Entrega Final    | **14/12/2026** | Plano de testes revisado; Parte A (50 ou mais casos com as 4 técnicas); Parte B (2 sessões exploratórias); Parte C (matriz de rastreabilidade); Parte D (teste de carga e teste de stress com o JMeter); referências e conclusão | Em andamento |
+| Entrega Final    | **14/12/2026** | Plano de testes revisado; Parte A (50 ou mais casos com as 4 técnicas); Parte B (2 sessões exploratórias); Parte C (matriz de rastreabilidade); Parte D (teste de carga e teste de stress com o JMeter); referências e conclusão | Concluída    |
 
 A entrega final é feita pelo **arquivo PDF** na tarefa Entrega 2 do Canvas, até **14/12/2026 às 23h59**.
 
@@ -62,6 +62,7 @@ A entrega final é feita pelo **arquivo PDF** na tarefa Entrega 2 do Canvas, at�
 │   ├── duvidas-especificacao.md  dúvidas sobre a especificação e interpretações adotadas
 │   └── automacao-medagenda.md    guia da automação complementar
 ├── jmeter/                       testes de carga e de stress (Parte D)
+│   ├── ANALISE-JMETER.md         análise dos resultados de carga e stress
 │   ├── usuarios.csv              contas usadas pelos usuários virtuais
 │   ├── carga.jmx                 plano do teste de carga
 │   ├── stress.jmx                plano do teste de stress
@@ -188,7 +189,7 @@ Regras da suíte:
 
 | Item                | Padrão                                                                              | Exemplo                                                          |
 | ------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| Caso de teste       | `CT-xxx` com requisito, técnica, resultado esperado, resultado obtido e evidência   | CT-021 · RN07 · partição de equivalência                         |
+| Caso de teste       | `CT-xxx` com requisito, técnica, resultado esperado, resultado obtido e evidência   | CT-010 · RN07 · partição de equivalência                         |
 | Sessão exploratória | `SE-xx` com charter "Explorar ... usando ... para descobrir ..."                    | SE-01 · assistente virtual                                       |
 | Defeito             | issue `DEF-xxx · o quê + onde + quando`                                             | DEF-004 · Paciente cancela consulta a 13h do horário pelo portal |
 | Labels de defeito   | `severidade: critica/alta/media/baixa`, `prioridade: alta/media/baixa`, `req: RNxx` | `severidade: alta` `req: RN12`                                   |

@@ -72,12 +72,16 @@ Valores do consolidado em `jmeter/relatorios/stress/statistics.json`.
 
 ### 4.3 Uso de recursos no Docker (docker stats)
 
-| Momento do teste | `medagenda-api-1` (CPU e RAM) | `medagenda-mongo-1` (CPU e RAM) | `medagenda-web-1` (CPU e RAM) |
-|---|---|---|---|
-| Minuto 8,5 (18h36 · 600 usuários) | 75,39% e 168,7 MiB (1,06%) | 21,59% e 306,5 MiB (1,92%) | 0,00% e 12,18 MiB (0,08%) |
-| Minuto 10,5 (18h37 · 800 usuários) | 101,81% e 196,4 MiB (1,23%) | 21,10% e 311,5 MiB (1,96%) | 0,00% e 12,18 MiB (0,08%) |
-| Minuto 11,0 (18h38 · pico em 800 usuários) | 89,85% e 226,7 MiB (1,42%) | 25,59% e 312,4 MiB (1,96%) | 0,00% e 12,18 MiB (0,08%) |
-| Minuto 12,5 (18h40 · recuperação em 50 usuários) | 10,83% e 137 MiB (0,86%) | 2,62% e 313 MiB (1,97%) | 0,00% e 12,18 MiB (0,08%) |
+Os minutos são contados a partir do primeiro registro do stress (18:27:43). As amostras saíram de `resultados/docker-stats-stress.txt`, e a das 18:39:47 é o print `docker-stats-pico.png`.
+
+| Amostra | Minuto | Cenário | `medagenda-api-1` (CPU / RAM) | `medagenda-mongo-1` (CPU / RAM) | `medagenda-web-1` (CPU / RAM) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| 18:36:26 | 8,7 | 600 usuários | 75,39% / 168,7 MiB (1,06%) | 21,59% / 306,5 MiB (1,92%) | 0,00% / 12,18 MiB (0,08%) |
+| 18:37:59 | 10,3 | 800 usuários | 101,81% / 196,4 MiB (1,23%) | 21,10% / 311,5 MiB (1,96%) | 0,00% / 12,18 MiB (0,08%) |
+| 18:38:30 | 10,8 | 800 usuários | 89,85% / 226,7 MiB (1,42%) | 25,59% / 312,4 MiB (1,96%) | 0,00% / 12,18 MiB (0,08%) |
+| 18:39:02 | 11,3 | 800 usuários (pico no log) | 104,23% / 207,2 MiB (1,30%) | 83,35% / 312,6 MiB (1,96%) | 0,00% / 12,18 MiB (0,08%) |
+| 18:39:47 | 12,1 | Fechamento de 800 (`docker-stats-pico.png`) | 107,50% / 203,8 MiB (1,28%) | 86,51% / 313,6 MiB (1,97%) | 0,00% / 12,18 MiB (0,08%) |
+| 18:40:04 | 12,3 | Recuperação (50 usuários) | 10,83% / 137 MiB (0,86%) | 2,62% / 313 MiB (1,97%) | 0,00% / 12,18 MiB (0,08%) |
 
 ## 5. Análise final e sugestões para o desenvolvimento
 
@@ -88,15 +92,16 @@ Olhando apenas para o RNF03 (horários livres e agenda do dia com p95 abaixo de 
 Pelo critério definido no plano (erros acima de 5% ou p95 acima de 5 segundos), a ruptura aconteceu por tempo de resposta na rota de login no degrau de 800 usuários, quando o p95 bateu 10,8 segundos, com picos de 11,6 segundos. No degrau anterior, de 600 usuários, o login já ficou no limite, com p95 de 4,9 segundos. Pelo critério de erros não houve ruptura: todas as 123.289 requisições voltaram HTTP 200 e nenhum contêiner caiu, porque o timeout de 30 segundos deu conta de segurar a fila.
 
 **3. A API se recuperou depois do pico?**  
-Sim, e sem precisar reiniciar nenhum contêiner. Nos três minutos finais, quando a carga caiu de volta para 50 usuários, o p95 das rotas de horários livres e agenda do dia voltou na hora para 6,0 ms e 7,0 ms, igual ao teste de carga. No `docker stats`, a CPU da API caiu do pico de 104,2% (101,8% no minuto 10,3) para 10,8%, e a memória baixou de 226,7 MiB para 137 MiB.
+Sim, e sem precisar reiniciar nenhum contêiner. Nos três minutos finais, quando a carga caiu de volta para 50 usuários, o p95 das rotas de horários livres e agenda do dia voltou na hora para 6,0 ms e 7,0 ms, igual ao teste de carga. No `docker stats`, a CPU da API caiu do pico de 107,50% (print das 18:39:47) para 10,83%, e a memória baixou de 226,7 MiB para 137 MiB.
 
 **4. Onde está o gargalo e por quê?**  
-O gargalo está na CPU do contêiner da API (`medagenda-api-1`), não na memória. No pico de 800 usuários a API bateu 101,8% a 104,2% de CPU (saturando um núcleo inteiro do Node.js) usando apenas 1,23% a 1,42% de RAM, enquanto o MongoDB chegou a 83,4% de CPU no pico das 18h39. A primeira rota a piorar foi o login (p95 de 8,9 s no geral e 10,8 s em 800 usuários), seguida pelo painel inicial (p95 de 363 ms). Isso acontece porque a API valida senha com `bcryptjs` em JavaScript puro na thread principal do Node.js. Quando entram 200 usuários novos em 20 segundos, a checagem de senha prende o event loop e coloca na fila todas as outras requisições GET, que acabam esperando até 11,6 segundos.
+O gargalo está na CPU do contêiner da API (`medagenda-api-1`), não na memória. No fim do degrau de 800 usuários a API chegou a 104,23% de CPU às 18:39:02 e a 107,50% no print das 18:39:47, saturando um núcleo inteiro do Node.js, enquanto a RAM ficou entre 1,23% e 1,42% nas amostras da tabela. Nesse mesmo trecho o MongoDB subiu para 83,35% e 86,51% de CPU. A primeira rota a piorar foi o login (p95 de 8,9 s no geral e 10,8 s em 800 usuários), seguida pelo painel inicial (p95 de 363 ms). Isso acontece porque a API valida senha com `bcryptjs` em JavaScript puro na thread principal do Node.js. Quando entram 200 usuários novos em 20 segundos, a checagem de senha prende o event loop e coloca na fila todas as outras requisições GET, que acabam esperando até 11,6 segundos.
 
 **5. Que erros apareceram?**  
 Não apareceu nenhum erro HTTP. Foram 123.289 amostras e zero falhas. Todo o efeito da sobrecarga virou fila e lentidão, sem derrubar o serviço.
 
-**6. O que o time de desenvolvimento pode melhorar?**
+**6. O que o time de desenvolvimento pode melhorar?**  
+É preciso mudar alguma coisa para o desempenho melhorar? No curto prazo, não. Com os 50 usuários do RNF03 a API respondeu muito abaixo de 800 ms, então antes de liberar o sistema a prioridade é corrigir os 5 defeitos críticos funcionais e de privacidade. No médio prazo, se a clínica crescer ou tiver rajadas de login ao mesmo tempo, vale fazer estas quatro mudanças:
 - Trocar o `bcryptjs` em JavaScript puro pelo `bcrypt` nativo em C++ ou por `crypto.scrypt` em worker threads, para parar de travar o event loop do Node.js quando muita gente faz login ao mesmo tempo.
 - Rodar a API em mais de uma instância (usando cluster do Node, PM2 ou réplicas no Docker atrás do Nginx), aproveitando todos os núcleos da máquina em vez de ficar preso em um só.
 - Criar índices compostos no MongoDB nas consultas mais usadas (`{ medico: 1, inicio: 1, status: 1 }` e `{ paciente: 1, inicio: 1 }`) e colocar um cache curto, de cerca de 30 segundos, em `/api/medicos` e nos contadores de `/api/dashboard`, que foi a segunda rota mais pesada.
