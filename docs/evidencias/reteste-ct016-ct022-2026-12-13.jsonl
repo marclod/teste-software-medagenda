@@ -1,0 +1,17 @@
+{"hora":"13/12/2026, 01:29:06","ambiente":"Docker isolado, America/Sao_Paulo","paciente":"Miguel Duarte Neves","medica":"Dra. Helena Costa","semConsultaPosterior":true}
+{"hora":"13/12/2026, 01:29:06","teste":"preparo","metodo":"POST /api/consultas","tipo":"PRIMEIRA","dias":0,"inicio":"08/12/2026, 09:00:00","http":201,"id":"6b1e1f1202663d188b3fd93a","valor":200,"status":"AGENDADA"}
+{"hora":"13/12/2026, 01:29:06","metodo":"PATCH /api/consultas/6b1e1f1202663d188b3fd93a/confirmar","http":200,"status":"CONFIRMADA"}
+{"hora":"13/12/2026, 01:29:06","metodo":"PATCH /api/consultas/6b1e1f1202663d188b3fd93a/iniciar","http":200,"status":"EM_ATENDIMENTO"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":-1,"esperado":400,"http":200,"leitura":200,"gravado":-1}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":0,"esperado":200,"http":200,"leitura":200,"gravado":0}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":1,"esperado":200,"http":200,"leitura":200,"gravado":1}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":14,"esperado":200,"http":200,"leitura":200,"gravado":14}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":15,"esperado":200,"http":200,"leitura":200,"gravado":15}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-022","metodo":"PUT /api/consultas/6b1e1f1202663d188b3fd93a/prontuario","atestadoDias":16,"esperado":400,"http":400,"erro":"atestadoDias: de 0 a 15","leitura":200,"gravado":15}
+{"hora":"13/12/2026, 01:29:06","metodo":"PATCH /api/consultas/6b1e1f1202663d188b3fd93a/finalizar","http":200,"status":"REALIZADA"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-016 preco de primeira futura","metodo":"POST /api/consultas","tipo":"PRIMEIRA","dias":34,"inicio":"11/01/2027, 09:00:00","http":201,"id":"6b1e1f1202663d188b3fd986","valor":200,"status":"AGENDADA"}
+{"hora":"13/12/2026, 01:29:06","metodo":"PATCH /api/consultas/6b1e1f1202663d188b3fd986/cancelar","http":200,"status":"CANCELADA"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-016 controle sem intermediaria","metodo":"POST /api/consultas","tipo":"RETORNO","dias":31,"inicio":"08/01/2027, 09:00:00","http":422,"erro":"Retorno exige consulta realizada com o mesmo médico nos últimos 30 dias"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-016 limite","metodo":"POST /api/consultas","tipo":"RETORNO","dias":30,"inicio":"07/01/2027, 09:00:00","http":201,"id":"6b1e1f1202663d188b3fd9a5","valor":0,"status":"AGENDADA"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-016 com intermediaria AGENDADA","metodo":"POST /api/consultas","tipo":"RETORNO","dias":31,"inicio":"08/01/2027, 09:00:00","http":201,"id":"6b1e1f1202663d188b3fd9b5","valor":0,"status":"AGENDADA"}
+{"hora":"13/12/2026, 01:29:06","teste":"CT-016 verificacao final","consultas":[["08/12/2026, 09:00:00","PRIMEIRA",200,"REALIZADA"],["07/01/2027, 09:00:00","RETORNO",0,"AGENDADA"],["08/01/2027, 09:00:00","RETORNO",0,"AGENDADA"],["11/01/2027, 09:00:00","PRIMEIRA",200,"CANCELADA"]]}

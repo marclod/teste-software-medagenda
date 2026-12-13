@@ -1,8 +1,16 @@
-# Divisão dos casos de teste · MedAgenda (Segunda Entrega)
+# Casos de teste do MedAgenda
 
-Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título, Técnica, Pré-condições, Passos/entrada, Resultado esperado, Resultado obtido, Situação e Evidência. Um caso pode ter vários valores de entrada. No "Resultado obtido", registre o resultado de cada valor.
+Dos 65 casos executados, 25 passaram e 40 falharam. A [matriz de rastreabilidade](../matriz-rastreabilidade.md) reúne os resultados por requisito e relaciona cada defeito aos casos em que apareceu.
 
-**Legenda.** Técnica: **PE** partição de equivalência · **VL** valor limite · **TD** tabela de decisão · **TE** transição de estados · **SE** suposição de erro. Canal: **UI** interface · **API** · **Auto** com teste automatizado (o resultado vem do CI). **C.1** indica uma hipótese de defeito, que deve ser executada primeiro.
+Os casos seguem o modelo da seção 2.2 do guia da entrega final. Clique no ID para consultar as pré-condições, os passos, os resultados e as evidências. Nos casos de permissões, a referência à matriz 2.1 corresponde à seção 1.3.1 do guia final.
+
+**Técnicas**
+
+As tabelas usam as siglas PE (partição de equivalência), VL (valor limite), TD (tabela de decisão), TE (transição de estados) e SE (suposição de erro).
+
+**Canais**
+
+Usamos UI para os testes pela interface web, API para as chamadas diretas ao serviço e Auto para os testes automatizados. A marca na coluna “Hipótese” indica que o grupo já suspeitava de um defeito antes da execução.
 
 | Faixa | Responsável | Área | Casos |
 | --- | --- | --- | --- |
@@ -15,9 +23,9 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 
 ## Marcleidson · CT-001 a CT-027
 
-| ID | Req. | Título | Técnica | Canal | C.1 |
+| ID | Req. | Título | Técnica | Canal | Hipótese |
 | --- | --- | --- | --- | --- | --- |
-| [CT-001](CT-001-rn04-conta-inativa.md) | RN04 | Login de conta inativa (**já registrado e executado** em `CT-001-rn04-conta-inativa.md` · Falhou · DEF-001) | PE | UI + API | |
+| [CT-001](CT-001-rn04-conta-inativa.md) | RN04 | Login de conta inativa | PE | UI + API | |
 | [CT-002](CT-002-rn01-unico-admin-uma-conta-ficha.md) | RN01 | Não é possível criar outro administrador nem uma segunda conta para a mesma ficha | PE | API | |
 | [CT-003](CT-003-rn02-email-unico-maiusculas.md) | RN02 | E-mail repetido com maiúsculas é recusado (409) e o login com maiúsculas funciona | SE | UI + API | |
 | [CT-004](CT-004-rn03-forca-senha-criacao-redefinicao.md) | RN03 | Força da senha na criação e na redefinição: 7 caracteres, sem maiúscula, sem minúscula, sem número e válida com 8 | PE + VL | API | |
@@ -38,7 +46,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-019](CT-019-rn11-iniciar-fora-dia-falta-finalizar.md) | RN11 | Atendimento fora do dia, falta antes do horário e finalizar sem diagnóstico | TE | API | ✔ |
 | [CT-020](CT-020-rn12-cancelamento-24h-paciente.md) | RN12 | Paciente cancela 23h59 antes (recusado) e 24h01 antes (aceito); recepção cancela | VL | UI + API | ✔ |
 | [CT-021](CT-021-rn13-prontuario-outro-medico.md) | RN13 | Outro médico registra o prontuário; prontuário fora do atendimento | SE | API | ✔ |
-| [CT-022](CT-022-rn13-atestado-valores-limite.md) | RN13 | Atestado com -1, 0, 15 e 16 dias | VL | API | ✔ |
+| [CT-022](CT-022-rn13-atestado-valores-limite.md) | RN13 | Atestado com -1, 0, 1, 14, 15 e 16 dias | VL | API | ✔ |
 | [CT-023](CT-023-rn15-lembrete-24h-consulta-cancelada.md) | RN15/RF12 | Lembrete de 24h só para consulta ativa (não para cancelada) | SE | API | ✔ |
 | [CT-024](CT-024-rn15-notificacoes-marcar-todas-lidas.md) | RN15/RF11 | Notificações por evento e "marcar todas como lidas" zera o sino | PE | UI + API | |
 | [CT-025](CT-025-rn18-assistente-urgencia-samu.md) | RN18 | Urgência em minúsculas, MAIÚSCULAS e sem acento orienta o SAMU (192) | PE | UI + API | ✔ |
@@ -47,7 +55,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 
 ## Severino · CT-028 a CT-042
 
-| ID | Req. | Título | Técnica | Canal | C.1 |
+| ID | Req. | Título | Técnica | Canal | Hipótese |
 | --- | --- | --- | --- | --- | --- |
 | [CT-028](CT-028-permissoes-gestao-de-contas.md) | 2.1 L1–L2 | Criar, editar, ativar/desativar contas e redefinir senha × 4 perfis | TD | UI + API | |
 | [CT-029](CT-029-permissoes-de-fichas.md) | 2.1 L3–L4 | Cadastrar, editar e ver fichas × 4 perfis | TD | UI + API | |
@@ -78,9 +86,9 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-049](CT-049-rnf06-duplo-clique-recarregar.md) | RNF06 | Duplo clique e recarregar não duplicam a consulta | SE | UI |
 | [CT-050](CT-050-rnf07-mensagens-erro-portugues.md) | RNF07 | Mensagens de erro em português, perto do campo | PE | UI |
 | [CT-051](CT-051-rf06-rf07-e2e-paciente-agenda-cancela.md) | RF06/RF07 | E2E 1: paciente agenda e cancela | TE | UI |
-| [CT-052](CT-052-rf05-rf07-e2e-recepcao-agenda-confirma.md) | RF05/RF07 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | TE + PE | UI |
-| [CT-053](CT-053-rf08-rf09-e2e-medico-atende-receita.md) | RF08/RF09 | E2E 3: médico atende e emite receita | TE | UI |
-| [CT-054](CT-054-rf02-e2e-admin-cria-conta.md) | RF02 | E2E 4: administrador cria uma conta | TD | UI |
+| [CT-052](CT-052-rf05-rf07-e2e-recepcao-agenda-confirma.md) | RF05/RF07/RN11 | E2E 2: recepção agenda (horário livre e encaixe) e confirma | TE + PE | UI |
+| [CT-053](CT-053-rf08-rf09-e2e-medico-atende-receita.md) | RF08/RF09/RN11/RN13/RN14 | E2E 3: médico atende e emite receita | TE | UI |
+| [CT-054](CT-054-rf02-e2e-admin-cria-conta.md) | RF02/RN01/RN03 | E2E 4: administrador cria uma conta | TD | UI |
 | [CT-055](CT-055-rf15-e2e-exporta-relatorio.md) | RF15 | E2E 5: exportação de relatório | PE | UI |
 | [CT-056](CT-056-rf01-rf10-rf11-login-painel-sino.md) | RF01/RF10/RF11 | Login e logout, painel de cada perfil e sino de não lidas | PE | UI |
 | [CT-057](CT-057-rf13-rf14-assistente-meu-perfil.md) | RF13/RF14 | Assistente pela interface e Meu perfil | PE | UI |
@@ -104,9 +112,3 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 - **RN01–RN19:** CT-001 a CT-027 e CT-037 a CT-040.
 - **RNF01–RNF07:** CT-043 a CT-050.
 - **Matriz 2.1:** as 16 linhas (CT-028 a CT-035) e o dono do recurso (CT-036).
-
-## Prazos
-
-- **Seg 07:** casos escritos, com "Resultado obtido" em branco. Marcleidson revisa a cobertura.
-- **Ter 08:** execução, começando pelos casos C.1 e pelos riscos altos (R01–R09).
-- Cada falha vira uma issue DEF-xxx. Marcleidson abre a issue e avisa o Severino e o Caio para marcarem o teste automatizado.
