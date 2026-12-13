@@ -38,7 +38,7 @@ Cada integrante escreve os próprios casos no modelo 7.1: ID, Requisito, Título
 | [CT-019](CT-019-rn11-iniciar-fora-dia-falta-finalizar.md) | RN11 | Atendimento fora do dia, falta antes do horário e finalizar sem diagnóstico | TE | API | ✔ |
 | [CT-020](CT-020-rn12-cancelamento-24h-paciente.md) | RN12 | Paciente cancela 23h59 antes (recusado) e 24h01 antes (aceito); recepção cancela | VL | UI + API | ✔ |
 | [CT-021](CT-021-rn13-prontuario-outro-medico.md) | RN13 | Outro médico registra o prontuário; prontuário fora do atendimento | SE | API | ✔ |
-| [CT-022](CT-022-rn13-atestado-valores-limite.md) | RN13 | Atestado com -1, 0, 15 e 16 dias | VL | API | ✔ |
+| [CT-022](CT-022-rn13-atestado-valores-limite.md) | RN13 | Atestado com -1, 0, 1, 14, 15 e 16 dias | VL | API | ✔ |
 | [CT-023](CT-023-rn15-lembrete-24h-consulta-cancelada.md) | RN15/RF12 | Lembrete de 24h só para consulta ativa (não para cancelada) | SE | API | ✔ |
 | [CT-024](CT-024-rn15-notificacoes-marcar-todas-lidas.md) | RN15/RF11 | Notificações por evento e "marcar todas como lidas" zera o sino | PE | UI + API | |
 | [CT-025](CT-025-rn18-assistente-urgencia-samu.md) | RN18 | Urgência em minúsculas, MAIÚSCULAS e sem acento orienta o SAMU (192) | PE | UI + API | ✔ |
